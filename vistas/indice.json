@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 599,
+  "fisicos": 598,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-28T20:15:00Z",
+  "revision": "2026-11-28T21:15:41Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -228,15 +228,6 @@
       "slug": "dead-cells"
     },
     {
-      "juego": "Digimon Story Time Stranger",
-      "linea": "⚪ <b>Digimon Story Time Stranger</b> — 📦 1 desde $79.990",
-      "nombres": [
-        "digimon story time stranger"
-      ],
-      "orden": 4,
-      "slug": "digimon-story-time-stranger"
-    },
-    {
       "juego": "Donkey Kong",
       "linea": "🟢 <b>Donkey Kong</b> — 📦 4 desde $44.000 · 🎮 1 desde US$41.35\n   🟢 Donkey Kong Bananza −8%",
       "nombres": [
@@ -276,7 +267,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 16 desde $34.990\n   🟢 DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition −24%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 15 desde $34.990\n   🟢 DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition −24%",
       "nombres": [
         "dragon quest builders",
         "dragon quest builders 2",
@@ -1357,5 +1348,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 664
+  "total": 662
 }
