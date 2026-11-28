@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 600,
+  "fisicos": 599,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-28T19:16:16Z",
+  "revision": "2026-11-28T20:15:00Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -81,12 +81,11 @@
     },
     {
       "juego": "Batman",
-      "linea": "🟢 <b>Batman</b> — 📦 1 desde $59.000 · 🎮 3 desde US$7.30\n   🟢 Batman: Arkham Asylum −60%",
+      "linea": "🟢 <b>Batman</b> — 🎮 3 desde US$7.30\n   🟢 Batman: Arkham Asylum −60%",
       "nombres": [
         "batman arkham asylum",
         "batman arkham city",
-        "batman arkham knight",
-        "lego batman legacy of the dark knight"
+        "batman arkham knight"
       ],
       "orden": 1,
       "slug": "batman"
@@ -1358,5 +1357,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 665
+  "total": 664
 }
