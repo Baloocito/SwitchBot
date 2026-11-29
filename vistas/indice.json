@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 596,
+  "fisicos": 598,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-29T22:15:28Z",
+  "revision": "2026-11-29T23:16:00Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -202,7 +202,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $49.000\n   🟢 DAVE THE DIVER −18%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 2 desde $30.000\n   🟢 DAVE THE DIVER −18%",
       "nombres": [
         "dave the diver"
       ],
@@ -674,7 +674,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 2 desde $34.990 · 🎮 1 desde US$8.67\n   🟢 OKAMI HD −50%",
+      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990 · 🎮 1 desde US$8.67\n   🟢 OKAMI HD −50%",
       "nombres": [
         "okami hd"
       ],
@@ -1047,10 +1047,11 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 2 desde US$8.60\n   🟢 Shantae and the Pirate's Curse −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$8.60\n   🟢 Shantae and the Pirate's Curse −50%",
       "nombres": [
         "shantae and the pirates curse",
         "shantae and the seven sirens",
+        "shantae half genie hero",
         "shantae half genie hero ultimate edition"
       ],
       "orden": 1,
@@ -1323,7 +1324,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 12 desde $44.990\n   🟢 The Legend of Zelda: Tears of the Kingdom −18%",
+      "linea": "🟢 <b>Zelda</b> — 📦 13 desde $44.990\n   🟢 The Legend of Zelda: Tears of the Kingdom −18%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "horipad turbo the legend of zelda",
@@ -1331,6 +1332,7 @@
         "the legend of zelda 40th anniversary edition bundle tomodachi life game card",
         "the legend of zelda breath of the wild",
         "the legend of zelda echoes of wisdom",
+        "the legend of zelda links awakening",
         "the legend of zelda ocarina of time",
         "the legend of zelda tears of the kingdom"
       ],
@@ -1338,5 +1340,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 660
+  "total": 662
 }
