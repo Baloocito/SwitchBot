@@ -4367,19 +4367,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-co/store/products/best-hits-fun-collection-10-in-1-bundle-switch/"
   },
-  "173217c301": {
-    "clave": "shantae half genie hero|Switch",
-    "juego": "Shantae",
-    "min": 44990.0,
-    "moneda": "CLP",
-    "nombre": "Shantae: Half-Genie Hero",
-    "plataforma": "Switch",
-    "precio": 44990.0,
-    "saga": "shantae",
-    "tienda": "Falabella",
-    "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/112784216/Shantae-Half-genie-Hero-Ult-Switch-Fisico-Sniper/112784217"
-  },
   "174c16f361": {
     "clave": "70010000065289",
     "juego": "🔍 Otros juegos",
@@ -4512,13 +4499,13 @@
   },
   "1785243745": {
     "clave": "cuphead|Switch",
-    "juego": "Cuphead",
+    "juego": "🔍 Otros juegos",
     "min": 28000.0,
     "moneda": "CLP",
     "nombre": "Cuphead",
     "plataforma": "Switch",
     "precio": 29000.0,
-    "saga": "cuphead",
+    "saga": "otros-juegos",
     "tienda": "TodoJuegos",
     "tipo": "fisico",
     "url": "https://www.todojuegos.cl/Productos/NSWI/Cuphead/?ref=buscador"
@@ -5297,11 +5284,11 @@
     "moneda": "CLP",
     "nombre": "Pokémon Shining Pearl",
     "plataforma": "Switch",
-    "precio": 53990.0,
+    "precio": 54990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "8 Bits",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/154302943/pokemon-shining-pearl-nintendo-switch"
+    "url": "https://8-bits.cl/products/pokemon-shining-pearl-nsw"
   },
   "1b7b064613": {
     "clave": "70010000074997",
@@ -7125,13 +7112,13 @@
   },
   "2482bbe4a4": {
     "clave": "the legend of zelda links awakening|Switch",
-    "juego": "Zelda",
+    "juego": "🔍 Otros juegos",
     "min": 49000.0,
     "moneda": "CLP",
     "nombre": "The Legend of Zelda: Link’s Awakening",
     "plataforma": "Switch",
     "precio": 54900.0,
-    "saga": "zelda",
+    "saga": "otros-juegos",
     "tienda": "TodoJuegos",
     "tipo": "fisico",
     "url": "https://www.todojuegos.cl/Productos/NSWI/Zelda-Links-Awakening/?ref=buscador"
@@ -22996,6 +22983,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/pulling-no-punches-switch/"
   },
+  "7041247924": {
+    "clave": "70010000020708",
+    "juego": "🔍 Otros juegos",
+    "min": 2.02,
+    "moneda": "USD",
+    "nombre": "Miner Warfare",
+    "plataforma": "Switch",
+    "precio": 1.92,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/miner-warfare-switch/"
+  },
   "7057d13821": {
     "clave": "doom 64|Switch|limited",
     "juego": "Doom",
@@ -30339,7 +30339,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148485961/Destroy-All-Humans-Nintendo-Switch-Sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/150388284/destroy-all-humans-nintendo-switch-sniper"
   },
   "94b5f9d9a9": {
     "clave": "70010000079367",
@@ -32352,9 +32352,9 @@
     "plataforma": "Switch",
     "precio": 49990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/155790279/batman-arkham-trilogy-nintendo-switch-sniper"
+    "url": "https://www.paris.cl/batman-arkham-trilogy-nintendo-switch-sniper-MK2Q8CNPYO.html"
   },
   "9e9e22145a": {
     "clave": "70010000052587",
@@ -35010,13 +35010,13 @@
   },
   "ad5d051aff": {
     "clave": "okami hd|Switch",
-    "juego": "🔍 Otros juegos",
+    "juego": "Okami",
     "min": 34990.0,
     "moneda": "CLP",
     "nombre": "OKAMI HD",
     "plataforma": "Switch",
     "precio": 34990.0,
-    "saga": "otros-juegos",
+    "saga": "okami",
     "tienda": "Sniper",
     "tipo": "fisico",
     "url": "https://sniper.cl/products/okami-hd-juego-fisico-switch-sniper-game"
@@ -36306,7 +36306,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/155493250/absolum-nintendo-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/155493252/absolum-nintendo-switch"
   },
   "b2f3e7525e": {
     "clave": "overwatch legendary|Switch",
@@ -41188,7 +41188,7 @@
     "juego": "🔍 Otros juegos",
     "min": 22000.0,
     "moneda": "CLP",
-    "nombre": "Star Wars Jedi Knight Collection",
+    "nombre": "Star wars Jedi Knight Collection",
     "plataforma": "Switch",
     "precio": 24000.0,
     "saga": "otros-juegos",
@@ -44624,9 +44624,9 @@
     "plataforma": "Switch",
     "precio": 69990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/146187214/Patapon-1-+-2-Nintendo-Switch-Snipercl"
+    "url": "https://www.paris.cl/patapon-1-2-nintendo-switch-snipercl-MKRCWNPW43.html"
   },
   "da30b3ba48": {
     "clave": "street fighter 30th anniversary collection|Switch",
@@ -45881,13 +45881,13 @@
     "juego": "🔍 Otros juegos",
     "min": 79990.0,
     "moneda": "CLP",
-    "nombre": "Ultra Kaiiju Monster Rancher - SniperCL",
+    "nombre": "Ultra Kaiiju Monster Rancher",
     "plataforma": "Switch",
     "precio": 79990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/ultra-kaiiju-monster-rancher-nintendo-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/143194965/Ultra-Kaiiju-Monster-Rancher-Nintendo-Switch"
   },
   "e043a8067f": {
     "clave": "70070000028186",
@@ -50277,11 +50277,11 @@
     "moneda": "CLP",
     "nombre": "Tomb Raider IV-VI Remastered",
     "plataforma": "Switch",
-    "precio": 50000.0,
+    "precio": 54990.0,
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/158895035/tomb-raider-iv-vi-remastered-nintendo-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/155641565/tomb-raider-iv-v-vi-remastered-nintendo-switch"
   },
   "f89411f240": {
     "clave": "70010000126199",
@@ -51007,9 +51007,9 @@
     "plataforma": "Switch",
     "precio": 44990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/145293667/Hunting-Simulator-2-Standard-Edition-Nintendo-Switch"
+    "url": "https://www.paris.cl/hunting-simulator-2-standard-edition-nintendo-switch-MKCZW569KD.html"
   },
   "fc736c30d2": {
     "clave": "70010000052187",
@@ -51165,7 +51165,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/158466506/peppa-pig-world-adventures-nintendo-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/150606960/peppa-pig-world-adventures-nintendo-switch"
   },
   "fd558855b7": {
     "clave": "70010000081123",
