@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 595,
+  "fisicos": 599,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-29T19:15:29Z",
+  "revision": "2026-11-29T20:16:00Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -52,9 +52,8 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $22.000 · 🎮 2 desde US$9.93\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 2 desde $22.000 · 🎮 2 desde US$9.93\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
       "nombres": [
-        "assassins creed iii remastered",
         "assassins creed shadows",
         "assassins creed the ezio collection",
         "assassins creed the rebel collection"
@@ -684,7 +683,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 2 desde $34.990 · 🎮 1 desde US$8.67\n   🟢 OKAMI HD −50%",
+      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990 · 🎮 1 desde US$8.67\n   🟢 OKAMI HD −50%",
       "nombres": [
         "okami hd"
       ],
@@ -704,7 +703,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $24.000 · 🎮 186 desde US$1.91\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $24.000 · 🎮 191 desde US$1.91\n   🟢 The Survivalists −90%",
       "nombres": [
         "13 sentinels aegis rim",
         "adventure academia the fractured continent",
@@ -779,6 +778,7 @@
         "giana sisters twisted dreams owltimate edition",
         "golf with your friends",
         "gris neva bundle",
+        "ground divers",
         "gun gun pixies",
         "gunbrella",
         "happys humble burger farm",
@@ -789,6 +789,7 @@
         "hello neighbor hide and seek",
         "hellpoint",
         "heretic hexen",
+        "heroland",
         "it takes two",
         "justice sucks",
         "kamiwaza way of the thief",
@@ -796,6 +797,7 @@
         "klonoa phantasy reverie series",
         "kotodama the 7 mysteries of fujisawa",
         "labyrinth legend",
+        "library of ruina",
         "little nightmares i ii bundle",
         "lost in random",
         "lunark",
@@ -829,6 +831,7 @@
         "prince of persia new era bundle",
         "prinny presents nis classics volume 2 makai kingdom reclaimed and rebound zhp unlosing ranger vs darkdeath evilman",
         "punch club 2 fast forward",
+        "qliphah in providences shadow",
         "quake quake ii enhanced bundle",
         "quickspot",
         "raging loop",
@@ -857,6 +860,7 @@
         "steamworld heist complete bundle",
         "steamworld heist ii steamworld build bundle",
         "steamworld heist ultimate edition",
+        "story of seasons grand bazaar super digital deluxe edition",
         "suikoden i ii hd remaster for nintendo switch 2 gate rune and dunan unification wars",
         "suikoden i ii hd remaster gate rune and dunan unification wars",
         "super mega baseball 4",
@@ -1345,5 +1349,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 659
+  "total": 662
 }
