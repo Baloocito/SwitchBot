@@ -6,12 +6,11 @@
     "nota": "fechas estimadas según 2025"
   },
   "fallos": {
-    "Lider": 1,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 596,
+  "fisicos": 598,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -19,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-29T01:15:23Z",
+  "revision": "2026-11-29T02:15:55Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -53,8 +52,9 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 2 desde $22.000 · 🎮 2 desde US$9.93\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $22.000 · 🎮 2 desde US$9.93\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
       "nombres": [
+        "assassins creed iii remastered",
         "assassins creed shadows",
         "assassins creed the ezio collection",
         "assassins creed the rebel collection"
@@ -227,6 +227,15 @@
       ],
       "orden": 1,
       "slug": "dead-cells"
+    },
+    {
+      "juego": "Diablo",
+      "linea": "🟢 <b>Diablo</b> — 📦 1 desde $49.990\n   🟢 Diablo III: Eternal Collection",
+      "nombres": [
+        "diablo iii eternal collection"
+      ],
+      "orden": 1,
+      "slug": "diablo"
     },
     {
       "juego": "Donkey Kong",
@@ -1330,7 +1339,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 12 desde $44.990\n   🟢 The Legend of Zelda: Breath of the Wild −8%",
+      "linea": "🟢 <b>Zelda</b> — 📦 13 desde $44.990\n   🟢 The Legend of Zelda: Tears of the Kingdom −18%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "horipad turbo the legend of zelda",
@@ -1346,5 +1355,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 659
+  "total": 662
 }
