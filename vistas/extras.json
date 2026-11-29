@@ -100,7 +100,7 @@
         }
       ],
       "marca": "redragon",
-      "min_hist": 36990.0,
+      "min_hist": 32990.0,
       "nombre": "Audífono Gamer Lamia H320",
       "pct": 0,
       "precio": 32990.0,
@@ -228,7 +228,7 @@
       "marca": "redragon",
       "min_hist": 44990.0,
       "nombre": "Audífono Headset Inalambrico H84X",
-      "pct": 18.2,
+      "pct": 10.0,
       "precio": 44990.0,
       "ref_tipo": "tipico",
       "tienda": "Falabella",
@@ -282,9 +282,9 @@
       "marca": "redragon",
       "min_hist": 49990.0,
       "nombre": "Audífono Headset H510W RGB Zeus X White",
-      "pct": 0,
+      "pct": 0.0,
       "precio": 49990.0,
-      "ref_tipo": null,
+      "ref_tipo": "tipico",
       "tienda": "Falabella",
       "url": "https://www.falabella.com/falabella-cl/product/17292990/Audifono-Headset-Redragon-H510W-RGB-Zeus-X-White"
     },
@@ -377,6 +377,24 @@
       "ref_tipo": "tipico",
       "tienda": "Falabella",
       "url": "https://www.falabella.com/falabella-cl/product/17293003/Audifono-Headset-Inalambrico-H848GX-Redragon"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 59990.0,
+          "tarjeta": 54990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80801277/audifonos-over-ear-inzone-h3-mdr-g300-negro-sony"
+        }
+      ],
+      "marca": "sony",
+      "min_hist": null,
+      "nombre": "Audífonos Over-Ear Inzone H3 Mdr G300 Negro",
+      "pct": 0,
+      "precio": 59990.0,
+      "ref_tipo": null,
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/80801277/audifonos-over-ear-inzone-h3-mdr-g300-negro-sony"
     },
     {
       "avisos": [
@@ -692,10 +710,10 @@
         }
       ],
       "bundle": true,
-      "min_hist": 619990.0,
+      "min_hist": 549990.0,
       "modelo": "Switch 2",
       "nombre": "Consola Switch 2 + Juego Descargable EA Sports FC 27",
-      "pct": 19.1,
+      "pct": 15.7,
       "precio": 549990.0,
       "tienda": "Falabella",
       "url": "https://www.falabella.com/falabella-cl/product/80872528/consola-nintendo-switch-2-bundle"
@@ -725,13 +743,30 @@
     {
       "avisos": [
         {
+          "precio": 589990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 639990.0,
+      "modelo": "Switch 2",
+      "nombre": "Consola Nintendo Switch 2 + Mario Kart World + 3 Meses Nintendo Switch Online",
+      "pct": 14.5,
+      "precio": 589990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
+    },
+    {
+      "avisos": [
+        {
           "precio": 599990.0,
           "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
         }
       ],
       "bundle": true,
-      "min_hist": 609990.0,
+      "min_hist": 599990.0,
       "modelo": "Switch 2",
       "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
       "pct": 10.4,
@@ -760,23 +795,6 @@
       "precio": 629900.0,
       "tienda": "TodoJuegos",
       "url": "https://www.todojuegos.cl/Productos/NS2/Consola-Nintendo-Switch-2/?ref=buscador"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 639990.0,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 639990.0,
-      "modelo": "Switch 2",
-      "nombre": "Consola Nintendo Switch 2 + Mario Kart World + 3 Meses Nintendo Switch Online",
-      "pct": 7.2,
-      "precio": 639990.0,
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
     },
     {
       "avisos": [
@@ -858,7 +876,7 @@
       "min_hist": 329990.0,
       "modelo": "Switch OLED",
       "nombre": "Consola Nintendo Switch Oled + Super Mario Bros Wonder + 3 meses NSO",
-      "pct": 16.5,
+      "pct": 15.4,
       "precio": 329990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
@@ -1034,7 +1052,7 @@
       "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
     }
   ],
-  "revision": "2026-11-29T02:27:09Z",
+  "revision": "2026-11-29T04:18:29Z",
   "seguimientos": [
     {
       "avisos": [
