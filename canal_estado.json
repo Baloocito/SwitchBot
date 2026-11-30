@@ -5,17 +5,6 @@
   },
   "cola": {},
   "dias": {
-    "2026-11-16": {
-      "bombazos": 2,
-      "posts": 7,
-      "slots": [
-        "top",
-        "pack",
-        "tarde",
-        "fisicos",
-        "ultima"
-      ]
-    },
     "2026-11-17": {
       "bombazos": 2,
       "posts": 7,
@@ -164,21 +153,14 @@
         "fisicos",
         "ultima"
       ]
+    },
+    "2026-11-30": {
+      "bombazos": 1,
+      "posts": 1,
+      "slots": []
     }
   },
   "posts": [
-    {
-      "fecha": "2026-10-31T09:05-03:00",
-      "ids": [
-        "d1b6eb8d5f",
-        "1e1bfb9e0a",
-        "a600896585",
-        "9a5696fea1",
-        "cedf04d79d"
-      ],
-      "message_id": 83,
-      "slot": "top"
-    },
     {
       "fecha": "2026-10-31T13:35-03:00",
       "ids": [],
@@ -1946,6 +1928,14 @@
       ],
       "message_id": 288,
       "slot": "ultima"
+    },
+    {
+      "fecha": "2026-11-30T08:35-03:00",
+      "ids": [
+        "68949691fc"
+      ],
+      "message_id": 289,
+      "slot": "bombazo"
     }
   ],
   "publicados": {
@@ -2044,11 +2034,6 @@
       "precio": 10750,
       "slot": "bombazo"
     },
-    "1753c6089f": {
-      "fecha": "2026-10-30",
-      "precio": 13170,
-      "slot": "pack"
-    },
     "17644643e7": {
       "fecha": "2026-11-26",
       "precio": 5560,
@@ -2124,11 +2109,6 @@
       "precio": 22350,
       "slot": "top"
     },
-    "231344c5e0": {
-      "fecha": "2026-10-30",
-      "precio": 11240,
-      "slot": "top"
-    },
     "25015adb40": {
       "fecha": "2026-11-18",
       "precio": 4450,
@@ -2137,16 +2117,6 @@
     "251ec99770": {
       "fecha": "2026-11-23",
       "precio": 2850,
-      "slot": "pack"
-    },
-    "283a071912": {
-      "fecha": "2026-10-30",
-      "precio": 5000,
-      "slot": "top"
-    },
-    "2b0a53aa90": {
-      "fecha": "2026-10-30",
-      "precio": 7770,
       "slot": "pack"
     },
     "2b5ee4abc2": {
@@ -2324,11 +2294,6 @@
       "precio": 5600,
       "slot": "pack"
     },
-    "5968d5c4b8": {
-      "fecha": "2026-10-30",
-      "precio": 13200,
-      "slot": "top"
-    },
     "599ab4ca52": {
       "fecha": "2026-11-02",
       "precio": 58000.0,
@@ -2404,10 +2369,10 @@
       "precio": 14100,
       "slot": "top"
     },
-    "68aed1e32e": {
-      "fecha": "2026-10-30",
-      "precio": 9000,
-      "slot": "pack"
+    "68949691fc": {
+      "fecha": "2026-11-30",
+      "precio": 1990,
+      "slot": "bombazo"
     },
     "68ec53f054": {
       "fecha": "2026-11-25",
@@ -2539,20 +2504,10 @@
       "precio": 39900.0,
       "slot": "fisicos"
     },
-    "89b5ba451f": {
-      "fecha": "2026-10-30",
-      "precio": 2240,
-      "slot": "pack"
-    },
     "8b9c84f3ee": {
       "fecha": "2026-11-25",
       "precio": 1990,
       "slot": "pack"
-    },
-    "8bc378b02e": {
-      "fecha": "2026-10-30",
-      "precio": 28000.0,
-      "slot": "fisicos"
     },
     "8c22fa5457": {
       "fecha": "2026-11-23",
@@ -3199,11 +3154,6 @@
       "precio": 19000,
       "slot": "ultima"
     },
-    "18db13d31a": {
-      "fecha": "2026-10-30",
-      "precio": 13970,
-      "slot": "ultima"
-    },
     "19c3c30995": {
       "fecha": "2026-11-06",
       "precio": 4800,
@@ -3232,11 +3182,6 @@
     "3017cc66b0": {
       "fecha": "2026-11-12",
       "precio": 16080,
-      "slot": "ultima"
-    },
-    "30d6d0749b": {
-      "fecha": "2026-10-30",
-      "precio": 15870,
       "slot": "ultima"
     },
     "33a040fa8f": {
@@ -3419,11 +3364,6 @@
       "precio": 15960,
       "slot": "ultima"
     },
-    "a147475980": {
-      "fecha": "2026-10-30",
-      "precio": 7000,
-      "slot": "ultima"
-    },
     "a3254eb42f": {
       "fecha": "2026-11-17",
       "precio": 2600,
@@ -3529,11 +3469,6 @@
       "precio": 11120,
       "slot": "ultima"
     },
-    "cfc5745303": {
-      "fecha": "2026-10-30",
-      "precio": 2250,
-      "slot": "ultima"
-    },
     "cfeae26fe0": {
       "fecha": "2026-11-02",
       "precio": 4870,
@@ -3594,11 +3529,6 @@
       "precio": 23200,
       "slot": "ultima"
     },
-    "e8cc79647d": {
-      "fecha": "2026-10-30",
-      "precio": 3830,
-      "slot": "ultima"
-    },
     "ebbfb6b5a4": {
       "fecha": "2026-11-04",
       "precio": 6150,
@@ -3645,5 +3575,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-11-29T21:05:38.212117-03:00"
+  "ultimo_post": "2026-11-30T08:35:32.755978-03:00"
 }
