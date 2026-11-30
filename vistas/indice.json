@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 612,
+  "fisicos": 610,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-30T17:17:31Z",
+  "revision": "2026-11-30T18:17:27Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -52,8 +52,9 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 2 desde $22.000 · 🎮 2 desde US$10.01\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $22.000 · 🎮 2 desde US$10.01\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
       "nombres": [
+        "assassins creed iii remastered",
         "assassins creed shadows",
         "assassins creed the ezio collection",
         "assassins creed the rebel collection"
@@ -450,8 +451,9 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $19.000 · 🎮 6 desde US$1.92\n   🟢 LEGO NINJAGO Movie Video Game −95%",
+      "linea": "🟢 <b>LEGO</b> — 📦 7 desde $15.000 · 🎮 6 desde US$1.92\n   🟢 LEGO NINJAGO Movie Video Game −95%",
       "nombres": [
+        "lego brawls",
         "lego dc super villains",
         "lego harry potter collection",
         "lego horizon adventures",
@@ -924,7 +926,7 @@
     },
     {
       "juego": "Persona",
-      "linea": "🟢 <b>Persona</b> — 📦 5 desde $32.990 · 🎮 4 desde US$8.43\n   🟢 Persona 5 Strikers −50%",
+      "linea": "🟢 <b>Persona</b> — 📦 5 desde $34.990 · 🎮 4 desde US$8.43\n   🟢 Persona 5 Strikers −50%",
       "nombres": [
         "persona 3 portable",
         "persona 3 reload",
@@ -1354,5 +1356,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 674
+  "total": 677
 }
