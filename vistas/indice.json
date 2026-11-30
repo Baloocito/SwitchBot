@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 613,
+  "fisicos": 612,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-30T15:16:18Z",
+  "revision": "2026-11-30T16:16:20Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -243,7 +243,7 @@
     },
     {
       "juego": "Dragon Ball",
-      "linea": "🟢 <b>Dragon Ball</b> — 📦 8 desde $19.000\n   🟢 DRAGON BALL XENOVERSE 2 for Nintendo Switch −36%",
+      "linea": "🟢 <b>Dragon Ball</b> — 📦 7 desde $19.000\n   🟢 DRAGON BALL XENOVERSE 2 for Nintendo Switch −36%",
       "nombres": [
         "dragon ball fighterz",
         "dragon ball xenoverse 2 for nintendo switch",
@@ -1227,7 +1227,7 @@
         "nintendo switch sports",
         "nintendo switch sports resort",
         "sports camp a 35 game adventure",
-        "sports party"
+        "sports party sniper game"
       ],
       "orden": 1,
       "slug": "switch-sports"
@@ -1355,5 +1355,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 676
+  "total": 675
 }
