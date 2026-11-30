@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 614,
+  "fisicos": 612,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-30T21:17:29Z",
+  "revision": "2026-11-30T22:19:17Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -52,9 +52,8 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $22.000 · 🎮 2 desde US$10.01\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 2 desde $22.000 · 🎮 2 desde US$10.01\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
       "nombres": [
-        "assassins creed iii remastered",
         "assassins creed shadows",
         "assassins creed the ezio collection",
         "assassins creed the rebel collection"
@@ -203,7 +202,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 2 desde $30.000\n   🟢 DAVE THE DIVER −18%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $49.000\n   🟢 DAVE THE DIVER −18%",
       "nombres": [
         "dave the diver"
       ],
@@ -450,9 +449,8 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 7 desde $15.000 · 🎮 6 desde US$1.92\n   🟢 LEGO NINJAGO Movie Video Game −95%",
+      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $19.000 · 🎮 6 desde US$1.92\n   🟢 LEGO NINJAGO Movie Video Game −95%",
       "nombres": [
-        "lego brawls",
         "lego dc super villains",
         "lego harry potter collection",
         "lego horizon adventures",
@@ -487,7 +485,7 @@
     },
     {
       "juego": "lollipop",
-      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990\n   🟢 LOLLIPOP CHAINSAW RePOP",
+      "linea": "🟢 <b>lollipop</b> — 📦 1 desde $69.990\n   🟢 LOLLIPOP CHAINSAW RePOP",
       "nombres": [
         "lollipop chainsaw repop"
       ],
@@ -505,7 +503,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 25 desde $26.000 · 🎮 1 desde US$11.31\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 24 desde $26.000 · 🎮 1 desde US$11.31\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -519,7 +517,6 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
-        "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario bros wonder meetup in bellabel park",
         "super mario odyssey",
@@ -927,7 +924,7 @@
     },
     {
       "juego": "Persona",
-      "linea": "🟢 <b>Persona</b> — 📦 5 desde $34.990 · 🎮 4 desde US$8.43\n   🟢 Persona 5 Strikers −50%",
+      "linea": "🟢 <b>Persona</b> — 📦 5 desde $32.990 · 🎮 4 desde US$8.43\n   🟢 Persona 5 Strikers −50%",
       "nombres": [
         "persona 3 portable",
         "persona 3 reload",
@@ -952,12 +949,11 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 9 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends",
         "pokemon legends z a",
         "pokemon legends za 2",
-        "pokemon lets go pikachu",
         "pokemon scarlet",
         "pokemon shield",
         "pokemon sword",
@@ -1237,7 +1233,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $24.000 · 🎮 4 desde US$1.92\n   🟢 Tales of Autumn −84%",
+      "linea": "🟢 <b>Tales of</b> — 📦 6 desde $24.000 · 🎮 4 desde US$1.92\n   🟢 Tales of Autumn −84%",
       "nombres": [
         "tales of aravorn seasons of the wolf",
         "tales of arise beyond the dawn edition",
@@ -1247,6 +1243,7 @@
         "tales of kenzera zau",
         "tales of symphonia remastered",
         "tales of the orient the rising sun",
+        "tales of the shire a the lord of the rings game",
         "tales of xillia remastered"
       ],
       "orden": 1,
@@ -1358,5 +1355,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 681
+  "total": 675
 }
