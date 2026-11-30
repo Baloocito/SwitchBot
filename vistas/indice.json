@@ -6,11 +6,12 @@
     "nota": "fechas estimadas según 2025"
   },
   "fallos": {
+    "Lider": 1,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 616,
+  "fisicos": 613,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +19,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-30T12:16:13Z",
+  "revision": "2026-11-30T13:17:34Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -258,7 +259,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 15 desde $34.990\n   🟢 DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition −24%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition −24%",
       "nombres": [
         "dragon quest builders",
         "dragon quest builders 2",
@@ -504,7 +505,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 26 desde $26.000 · 🎮 1 desde US$11.31\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 25 desde $26.000 · 🎮 1 desde US$11.31\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -521,7 +522,6 @@
         "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario bros wonder meetup in bellabel park",
-        "super mario galaxy 2",
         "super mario odyssey",
         "super mario party",
         "super mario party jamboree",
@@ -533,11 +533,11 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "🟢 <b>Mario Kart World</b> — 📦 1 desde $69.990\n   🟢 Mario Kart World −12%",
+      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.900",
       "nombres": [
         "mario kart world"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "mario-kart-world"
     },
     {
@@ -951,12 +951,11 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 9 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends",
         "pokemon legends z a",
         "pokemon legends za 2",
-        "pokemon lets go pikachu",
         "pokemon scarlet",
         "pokemon shield",
         "pokemon sword",
@@ -1357,5 +1356,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 679
+  "total": 676
 }
