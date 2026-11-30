@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-30T16:16:20Z",
+  "revision": "2026-11-30T17:17:31Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -606,12 +606,11 @@
     },
     {
       "juego": "Minecraft",
-      "linea": "🟢 <b>Minecraft</b> — 📦 4 desde $23.990\n   🟢 Minecraft −18%",
+      "linea": "🟢 <b>Minecraft</b> — 📦 3 desde $26.990\n   🟢 Minecraft −18%",
       "nombres": [
         "minecraft",
         "minecraft dungeons ii",
-        "minecraft legends",
-        "minecraft nintendo switch edition"
+        "minecraft legends"
       ],
       "orden": 1,
       "slug": "minecraft"
@@ -1355,5 +1354,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 675
+  "total": 674
 }
