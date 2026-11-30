@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 611,
+  "fisicos": 612,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-30T19:16:46Z",
+  "revision": "2026-11-30T20:15:52Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -52,7 +52,7 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 2 desde $22.000 · 🎮 2 desde US$10.01\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $22.000 · 🎮 2 desde US$10.01\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
       "nombres": [
         "assassins creed shadows",
         "assassins creed the ezio collection",
@@ -261,7 +261,6 @@
       "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition −24%",
       "nombres": [
         "dragon quest builders",
-        "dragon quest builders 2",
         "dragon quest i ii hd 2d remake",
         "dragon quest iii hd 2d remake",
         "dragon quest monsters the dark prince",
@@ -466,11 +465,12 @@
     },
     {
       "juego": "Like a Dragon / Yakuza",
-      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 6 desde $42.000\n   🟢 Yakuza Kiwami −37%",
+      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 7 desde $42.000\n   🟢 Yakuza Kiwami −37%",
       "nombres": [
         "yakuza 0 directora s cut",
         "yakuza kiwami",
-        "yakuza kiwami 2"
+        "yakuza kiwami 2",
+        "yakuza kiwami 3 dark ties"
       ],
       "orden": 1,
       "slug": "like-a-dragon-yakuza"
@@ -504,7 +504,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 24 desde $26.000 · 🎮 1 desde US$11.31\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 23 desde $26.000 · 🎮 1 desde US$11.31\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -692,7 +692,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $24.000 · 🎮 206 desde US$1.92\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 6 desde $24.000 · 🎮 207 desde US$1.92\n   🟢 The Survivalists −90%",
       "nombres": [
         "13 sentinels aegis rim",
         "adventure academia the fractured continent",
@@ -703,7 +703,6 @@
         "anonymous code digital deluxe edition",
         "ape out",
         "archetype arcadia",
-        "assassins creed shadows",
         "ball x pit",
         "ball x pit nintendo switch 2 edition",
         "batora lost haven",
@@ -901,6 +900,7 @@
         "valkyria chronicles 4",
         "virtua fighter 5 r e v o world stage 30th anniversary edition",
         "vitamin connection",
+        "wall world 2",
         "warborn",
         "worms w m d",
         "yakuza kiwami yakuza kiwami 2 bundle",
@@ -1062,11 +1062,10 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$8.60\n   🟢 Shantae and the Pirate's Curse −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 2 desde US$8.60\n   🟢 Shantae and the Pirate's Curse −50%",
       "nombres": [
         "shantae and the pirates curse",
         "shantae and the seven sirens",
-        "shantae half genie hero",
         "shantae half genie hero ultimate edition"
       ],
       "orden": 1,
@@ -1154,10 +1153,11 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 4 desde $29.000\n   🟢 Star Wars Racer And Commando Combo - N.",
+      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $29.000\n   🟢 STAR WARS™ Jedi Knight Collection (Europeo)",
       "nombres": [
         "monopoly star wars heroes vs villains",
         "star wars dark forces remaster",
+        "star wars jedi knight collection europeo",
         "star wars racer and commando combo n"
       ],
       "orden": 1,
@@ -1217,7 +1217,7 @@
     },
     {
       "juego": "Switch Sports",
-      "linea": "🟢 <b>Switch Sports</b> — 📦 10 desde $26.990\n   🟢 EA SPORTS FC26 −40%",
+      "linea": "🟢 <b>Switch Sports</b> — 📦 9 desde $26.990\n   🟢 EA SPORTS FC26 −40%",
       "nombres": [
         "40 sports games in 1 snipercl",
         "ea sports fc26",
