@@ -62,6 +62,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:957b9771e6",
+        "text": "⚙️ The Legend of Zelda: Ocarina … S2 · $119.990"
+      },
+      "id": "957b9771e6",
+      "nivel": "regular",
+      "nombre": "The Legend of Zelda: Ocarina of Time",
+      "pct": 7.7,
+      "texto": "🟠 <b>PRECIO REGULAR</b> · −8%\n<b>The Legend of Zelda: Ocarina of Time (eur)</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$119.990</b> en Falabella 🏪 <i>vende Mathogames</i>\n💡 Apenas 8% bajo la referencia\n   Ahorras $10.000 frente al «antes» que marca la tienda ($129.990)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $119.990 (30 nov, Falabella) · máximo $119.990\n   Historial recién empezando: en 7 días sabré su precio típico\n🎮 Digital: US$59.52 ≈ $61.774 en 🇧🇷 Brasil\n   ➜ El digital es $58.216 más barato, pero no se puede revender\n🔎 Confianza baja: una sola tienda y 1 día de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/160488387/the-legend-of-zelda-ocarina-of-time-sw2-foil-metalizado-eur\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:cfe2eac1dc",
         "text": "⚙️ The Legend of Zelda: Echoes o… · $49.990"
       },
@@ -117,7 +129,7 @@
       "nivel": "normal",
       "nombre": "The Legend of Zelda: Link’s Awakening",
       "pct": 0,
-      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>The Legend of Zelda: Link’s Awakening</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$54.900</b> en TodoJuegos\n💡 Está a su precio de siempre\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Zelda-Links-Awakening/?ref=buscador\">$54.900 TodoJuegos</a>\n   🥈 <a href=\"https://www.falabella.com/falabella-cl/product/158505561/the-legend-of-zelda-link-s-awakening-nintendo-switch\">$70.000 Falabella</a> 🏪 Tienda Retrogamers (+$15.100)\n📈 Mínimo $49.000 (27 oct, TodoJuegos) · típico $54.900 · máximo $70.000\n   ▁▁▁███████████████████████████  últimos 30 días\n🎮 Digital: US$59.52 ≈ $61.774 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $6.874 y además se puede revender\n📅 Mismo precio que antes de Black Friday eShop ($54.900): el descuento no es real\n⚠️ TodoJuegos subió este juego de $49.000 a $54.900 la semana antes del evento: ojo con el «descuento»\n🔎 Confianza media: 2 tiendas y 50 días de historial\n🛒 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Zelda-Links-Awakening/?ref=buscador\">Ir a comprar en TodoJuegos</a>",
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>The Legend of Zelda: Link’s Awakening</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$54.900</b> en TodoJuegos\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $49.000 (27 oct, TodoJuegos) · típico $54.900 · máximo $70.000\n   ▁▁▁███████████████████████████  últimos 30 días\n🎮 Digital: US$59.52 ≈ $61.774 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $6.874 y además se puede revender\n📅 Mismo precio que antes de Black Friday eShop ($54.900): el descuento no es real\n⚠️ TodoJuegos subió este juego de $49.000 a $54.900 la semana antes del evento: ojo con el «descuento»\n📦 <b>Se está agotando</b>: estaba en 3 tiendas, hoy en 1\n🔎 Confianza media: 1 tienda y 50 días de historial\n🛒 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Zelda-Links-Awakening/?ref=buscador\">Ir a comprar en TodoJuegos</a>",
       "tipo": "fisico"
     },
     {
@@ -158,5 +170,5 @@
     }
   ],
   "juego": "Zelda",
-  "revision": "2026-11-30T18:17:27Z"
+  "revision": "2026-11-30T19:16:46Z"
 }
