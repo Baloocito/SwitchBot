@@ -6,11 +6,12 @@
     "nota": "fechas estimadas según 2025"
   },
   "fallos": {
+    "Lider": 1,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 598,
+  "fisicos": 599,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +19,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-30T10:16:59Z",
+  "revision": "2026-11-30T11:16:16Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -608,8 +609,9 @@
     },
     {
       "juego": "Minecraft",
-      "linea": "🟢 <b>Minecraft</b> — 📦 2 desde $48.000\n   🟢 Minecraft Dungeons II −13%",
+      "linea": "🟢 <b>Minecraft</b> — 📦 3 desde $26.990\n   🟢 Minecraft −18%",
       "nombres": [
+        "minecraft",
         "minecraft dungeons ii",
         "minecraft legends"
       ],
@@ -933,9 +935,10 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends",
+        "pokemon legends z a",
         "pokemon legends za 2",
         "pokemon scarlet",
         "pokemon shield",
@@ -1337,5 +1340,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 659
+  "total": 661
 }
