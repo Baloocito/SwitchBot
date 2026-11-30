@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 595,
+  "fisicos": 599,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-30T02:16:15Z",
+  "revision": "2026-11-30T03:17:40Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -177,6 +177,15 @@
       "slug": "crash-spyro"
     },
     {
+      "juego": "Cuphead",
+      "linea": "🟠 <b>Cuphead</b> — 📦 1 desde $29.000",
+      "nombres": [
+        "cuphead"
+      ],
+      "orden": 3,
+      "slug": "cuphead"
+    },
+    {
       "juego": "Cyberpunk 2077",
       "linea": "🟢 <b>Cyberpunk 2077</b> — 📦 2 desde $39.990\n   🟢 Cyberpunk 2077: Ultimate Edition −16%",
       "nombres": [
@@ -202,7 +211,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $49.000\n   🟢 DAVE THE DIVER −18%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 2 desde $30.000\n   🟢 DAVE THE DIVER −18%",
       "nombres": [
         "dave the diver"
       ],
@@ -258,7 +267,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 15 desde $34.990\n   🟢 DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition −24%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition −24%",
       "nombres": [
         "dragon quest builders",
         "dragon quest builders 2",
@@ -478,7 +487,7 @@
     },
     {
       "juego": "Live A Live",
-      "linea": "🟢 <b>Live A Live</b> — 📦 1 desde $39.990\n   🟢 LIVE A LIVE −6%",
+      "linea": "🟢 <b>Live A Live</b> — 📦 1 desde $39.990\n   🟢 LIVE A LIVE",
       "nombres": [
         "live a live"
       ],
@@ -1100,7 +1109,7 @@
     },
     {
       "juego": "Soul Reaver",
-      "linea": "🟢 <b>Soul Reaver</b> — 📦 2 desde $28.000\n   🟢 Legacy of Kain Soul Reaver 1&amp;2 Remastered −20%",
+      "linea": "🟢 <b>Soul Reaver</b> — 📦 2 desde $28.000\n   🟢 Legacy of Kain Soul Reaver 1&amp;2 Remastered −15%",
       "nombres": [
         "legacy of kain soul reaver 1 2 remastered"
       ],
@@ -1339,5 +1348,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 661
+  "total": 662
 }
