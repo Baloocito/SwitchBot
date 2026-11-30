@@ -777,6 +777,33 @@
     {
       "avisos": [
         {
+          "precio": 64000.0,
+          "tienda": "TodoJuegos",
+          "titulo": "Micro Sd Express Switch 2 Samsung 256gb | NS2",
+          "url": "https://www.todojuegos.cl/Productos/NS2/Micro-SD-Express-Switch-2-Samsung-256gb/?ref=buscador"
+        },
+        {
+          "precio": 79990.0,
+          "tienda": "Bestmart",
+          "titulo": "Tarjeta microSD Express Samsung de 256GB para Nintendo Switch 2",
+          "url": "https://bestmart.cl/products/tarjeta-microsd-express-samsung-de-256gb-para-nintendo-switch-2"
+        }
+      ],
+      "gb": 256,
+      "marca": "Samsung",
+      "min_hist": 64000.0,
+      "nombre": "microSD Express 256 GB · Samsung",
+      "pct": 8.4,
+      "por_gb": 250,
+      "precio": 64000.0,
+      "ref_tipo": "tipico",
+      "tienda": "TodoJuegos",
+      "tipo": "express",
+      "url": "https://www.todojuegos.cl/Productos/NS2/Micro-SD-Express-Switch-2-Samsung-256gb/?ref=buscador"
+    },
+    {
+      "avisos": [
+        {
           "precio": 69900.0,
           "tienda": "TodoJuegos",
           "titulo": "Micro Sd Express Switch 2 Sandisk 256gb | NS2",
@@ -794,27 +821,6 @@
       "tienda": "TodoJuegos",
       "tipo": "express",
       "url": "https://www.todojuegos.cl/Productos/NS2/Micro-SD-Express-Switch-2-Sandisk-256gb/?ref=buscador"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 79990.0,
-          "tienda": "Bestmart",
-          "titulo": "Tarjeta microSD Express Samsung de 256GB para Nintendo Switch 2",
-          "url": "https://bestmart.cl/products/tarjeta-microsd-express-samsung-de-256gb-para-nintendo-switch-2"
-        }
-      ],
-      "gb": 256,
-      "marca": "Samsung",
-      "min_hist": 64000.0,
-      "nombre": "microSD Express 256 GB · Samsung",
-      "pct": -14.4,
-      "por_gb": 312,
-      "precio": 79990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Bestmart",
-      "tipo": "express",
-      "url": "https://bestmart.cl/products/tarjeta-microsd-express-samsung-de-256gb-para-nintendo-switch-2"
     },
     {
       "avisos": [
@@ -886,7 +892,7 @@
       "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
     }
   ],
-  "revision": "2026-11-30T06:28:08Z",
+  "revision": "2026-11-30T08:16:06Z",
   "seguimientos": [
     {
       "avisos": [
