@@ -6,12 +6,11 @@
     "nota": "fechas estimadas según 2025"
   },
   "fallos": {
-    "Lider": 1,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 599,
+  "fisicos": 616,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -19,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-30T11:16:16Z",
+  "revision": "2026-11-30T12:16:13Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -695,7 +694,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $24.000 · 🎮 189 desde US$1.92\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $24.000 · 🎮 206 desde US$1.92\n   🟢 The Survivalists −90%",
       "nombres": [
         "13 sentinels aegis rim",
         "adventure academia the fractured continent",
@@ -709,10 +708,14 @@
         "assassins creed shadows",
         "ball x pit",
         "ball x pit nintendo switch 2 edition",
+        "batora lost haven",
+        "before we leave",
         "black skylands",
         "blasphemous 2",
+        "blasphemous blasphemous 2 bundle",
         "boomerang x",
         "bpm bullets per minute",
+        "bravery and greed",
         "burnout paradise remastered",
         "card shark",
         "celestia chain of fate",
@@ -723,6 +726,7 @@
         "class of heroes 1 2 complete edition",
         "class of heroes 2g remaster edition",
         "class of heroes anniversary edition",
+        "coffee talk",
         "conscript",
         "cook serve delicious",
         "cook serve delicious 2",
@@ -751,6 +755,7 @@
         "dusk diver",
         "ea sports madden nfl 27",
         "enter x exit the gungeon",
+        "epic chef",
         "etrian odyssey origins collection",
         "ever 17 never 7 double pack",
         "ever 17 the out of infinity",
@@ -766,6 +771,7 @@
         "gal gun returns",
         "gato roboto",
         "giana sisters twisted dreams owltimate edition",
+        "going under",
         "golf with your friends",
         "gris neva bundle",
         "ground divers",
@@ -784,6 +790,8 @@
         "justice sucks",
         "kamiwaza way of the thief",
         "katana kami a way of the samurai story",
+        "killer frequency",
+        "king of seas",
         "klonoa phantasy reverie series",
         "kotodama the 7 mysteries of fujisawa",
         "labyrinth legend",
@@ -799,11 +807,13 @@
         "monopoly madness",
         "monster hunter stories collection",
         "moving out",
+        "moving out moving out 2 bundle",
         "mr driller drillland",
         "mudrunner american wilds",
         "my time at portia",
         "mysims cozy bundle",
         "namco museum archives vol 1",
+        "narita boy",
         "natsu mon 20th century summer kid",
         "need for speed hot pursuit remastered",
         "never 7 the end of infinity",
@@ -831,6 +841,7 @@
         "river city girls",
         "robotics notes dash",
         "robotics notes elite",
+        "rogue heroes ruins of tasos",
         "root letter last answer",
         "rwby arrowfell",
         "scott pilgrim vs the world the game complete edition",
@@ -869,11 +880,14 @@
         "the cruel king and the great hero",
         "the elder scrolls v skyrim",
         "the elder scrolls v skyrim anniversary edition fallout 4 anniversary edition bundle",
+        "the king of fighters xiii global match",
+        "the knight witch",
         "the legend of legacy hd remastered",
         "the legend of nayuta boundless trails",
         "the quintessential quintuplets double pack",
         "the quintessential quintuplets five memories spent with you",
         "the quintessential quintuplets memories of a quintessential summer",
+        "the serpent rogue",
         "the survivalists",
         "this war of mine complete edition",
         "tinykin",
@@ -890,7 +904,9 @@
         "virtua fighter 5 r e v o world stage 30th anniversary edition",
         "vitamin connection",
         "warborn",
+        "worms w m d",
         "yakuza kiwami yakuza kiwami 2 bundle",
+        "yokus island express",
         "yu no a girl who chants love at the bound of this world"
       ],
       "orden": 1,
@@ -935,11 +951,12 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 9 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends",
         "pokemon legends z a",
         "pokemon legends za 2",
+        "pokemon lets go pikachu",
         "pokemon scarlet",
         "pokemon shield",
         "pokemon sword",
@@ -1340,5 +1357,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 661
+  "total": 679
 }
