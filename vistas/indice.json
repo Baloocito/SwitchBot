@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-01T14:17:28Z",
+  "revision": "2026-12-01T15:18:19Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -489,7 +489,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 24 desde $26.000 · 🎮 1 desde US$11.38\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 25 desde $26.000 · 🎮 1 desde US$11.38\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -504,6 +504,7 @@
         "mario tennis fever",
         "mario vs donkey kong",
         "new super mario bros u deluxe",
+        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario bros wonder meetup in bellabel park",
         "super mario odyssey",
@@ -1123,11 +1124,10 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $29.000\n   🟢 Star Wars Racer And Commando Combo - N.",
+      "linea": "🟢 <b>Star Wars</b> — 📦 4 desde $29.000\n   🟢 Star Wars Racer And Commando Combo - N.",
       "nombres": [
         "monopoly star wars heroes vs villains",
         "star wars dark forces remaster",
-        "star wars heritage pack",
         "star wars racer and commando combo n"
       ],
       "orden": 1,
@@ -1161,13 +1161,12 @@
     },
     {
       "juego": "Street Fighter",
-      "linea": "🟢 <b>Street Fighter</b> — 📦 5 desde $26.000\n   🟢 Street Fighter 30th Anniversary Collection −26%",
+      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $26.000\n   🟢 Street Fighter 30th Anniversary Collection −26%",
       "nombres": [
         "street fighter 30 anniversary collection",
         "street fighter 30th anniversary collection",
         "street fighter 6",
-        "ultra street fighter 2 euro",
-        "ultra street fighter ii sniper game"
+        "ultra street fighter 2 euro"
       ],
       "orden": 1,
       "slug": "street-fighter"
@@ -1321,5 +1320,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 638
+  "total": 637
 }
