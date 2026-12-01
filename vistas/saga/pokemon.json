@@ -74,6 +74,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:53f3a19ed0",
+        "text": "⚙️ Pokemon Legends · $52.990"
+      },
+      "id": "53f3a19ed0",
+      "nivel": "bueno",
+      "nombre": "Pokemon Legends",
+      "pct": 15.9,
+      "texto": "🟡 <b>BUEN PRECIO</b> · −16%\n<b>Pokemon Legends</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$52.990</b> en Falabella\n💡 16% bajo su precio típico\n   Ahorras $10.000 frente a su precio típico ($62.990)\n🏷️ La tienda marca «antes $69.990» (−24%)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $49.990 (9 nov, Falabella) · típico $62.990 · máximo $62.990\n   ███████▁▁▁▁▁▁▁████████▃▃▃▃▃▃▃▃  últimos 30 días\n📅 Antes de Black Friday eShop estaba a $62.990: hoy está 16% más barato de verdad\n⚠️ Falabella subió este juego de $49.990 a $62.990 la semana antes del evento: ojo con el «descuento»\n📉 Precio bajó 16% en las últimas 2 semanas\n🔎 Confianza media: 1 tienda y 44 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/80626666/Juego%20Switch%20Pokemon%20Legends%20Nintendo\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:24a651d512",
         "text": "⚙️ Pokémon Scarlet · $49.000"
       },
@@ -86,5 +98,5 @@
     }
   ],
   "juego": "Pokémon",
-  "revision": "2026-12-01T17:16:49Z"
+  "revision": "2026-12-01T18:24:49Z"
 }

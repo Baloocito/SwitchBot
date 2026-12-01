@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-01T17:16:49Z",
+  "revision": "2026-12-01T18:24:49Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -232,10 +232,9 @@
     },
     {
       "juego": "Dragon Ball",
-      "linea": "🟢 <b>Dragon Ball</b> — 📦 7 desde $19.000\n   🟢 DRAGON BALL XENOVERSE 2 for Nintendo Switch −36%",
+      "linea": "🟢 <b>Dragon Ball</b> — 📦 6 desde $29.990\n   🟢 DRAGON BALL FighterZ",
       "nombres": [
         "dragon ball fighterz",
-        "dragon ball xenoverse 2 for nintendo switch",
         "dragon ball z kakarot",
         "dragon ball z kakarot a new power awakens set",
         "dragon ball z kakarot a new power awakes set sniper",
@@ -264,7 +263,7 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $29.900 · 🎮 2 desde US$26.90\n   🟢 EA SPORTS FC 27 −50%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $19.000 · 🎮 2 desde US$26.90\n   🟢 EA SPORTS FC 27 −50%",
       "nombres": [
         "ea sports fc 26",
         "ea sports fc 27"
@@ -683,7 +682,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $24.000 · 🎮 192 desde US$1.93\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 8 desde $19.000 · 🎮 192 desde US$1.93\n   🟢 The Survivalists −90%",
       "nombres": [
         "13 sentinels aegis rim",
         "adventure academia the fractured continent",
@@ -737,6 +736,7 @@
         "doom anthology",
         "dorfromantik",
         "dragon ball sparking zero",
+        "dragon ball xenoverse 2 for nintendo switch",
         "dragons dogma dark arisen",
         "dropsy",
         "dusk diver",
@@ -926,8 +926,9 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
+        "pokemon legends",
         "pokemon legends za 2",
         "pokemon scarlet",
         "pokemon shield",
@@ -1128,13 +1129,11 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $29.000 · 🎮 1 desde US$4.14\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 4 desde $29.000 · 🎮 1 desde US$4.14\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
         "star wars dark forces remaster",
-        "star wars heritage pack",
-        "star wars jedi knight collection europeo",
         "star wars racer and commando combo n"
       ],
       "orden": 1,
@@ -1327,5 +1326,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 649
+  "total": 648
 }
