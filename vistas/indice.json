@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 612,
+  "fisicos": 611,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-11-30T23:17:36Z",
+  "revision": "2026-12-01T00:17:09Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -52,9 +52,8 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $22.000 · 🎮 2 desde US$10.01\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 2 desde $22.000 · 🎮 2 desde US$9.98\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
       "nombres": [
-        "assassins creed iii remastered",
         "assassins creed shadows",
         "assassins creed the ezio collection",
         "assassins creed the rebel collection"
@@ -82,7 +81,7 @@
     },
     {
       "juego": "Batman",
-      "linea": "🟢 <b>Batman</b> — 🎮 3 desde US$7.32\n   🟢 Batman: Arkham Asylum −60%",
+      "linea": "🟢 <b>Batman</b> — 🎮 3 desde US$7.37\n   🟢 Batman: Arkham Asylum −60%",
       "nombres": [
         "batman arkham asylum",
         "batman arkham city",
@@ -133,7 +132,7 @@
     },
     {
       "juego": "Castlevania",
-      "linea": "🟢 <b>Castlevania</b> — 📦 9 desde $40.000 · 🎮 3 desde US$5.39\n   🟢 Castlevania Anniversary Collection −60%",
+      "linea": "🟢 <b>Castlevania</b> — 📦 9 desde $40.000 · 🎮 3 desde US$5.43\n   🟢 Castlevania Anniversary Collection −60%",
       "nombres": [
         "castlevania advance collection",
         "castlevania anniversary collection",
@@ -146,7 +145,7 @@
     },
     {
       "juego": "Celeste",
-      "linea": "🟢 <b>Celeste</b> — 📦 1 desde $79.990 · 🎮 1 desde US$2.53\n   🟢 Celeste −75%",
+      "linea": "🟢 <b>Celeste</b> — 📦 1 desde $79.990\n   🟢 Celeste",
       "nombres": [
         "celeste"
       ],
@@ -178,6 +177,15 @@
       "slug": "crash-spyro"
     },
     {
+      "juego": "Cuphead",
+      "linea": "🟠 <b>Cuphead</b> — 📦 1 desde $29.000",
+      "nombres": [
+        "cuphead"
+      ],
+      "orden": 3,
+      "slug": "cuphead"
+    },
+    {
       "juego": "Cyberpunk 2077",
       "linea": "🟢 <b>Cyberpunk 2077</b> — 📦 2 desde $39.990\n   🟢 Cyberpunk 2077: Ultimate Edition −16%",
       "nombres": [
@@ -189,7 +197,7 @@
     },
     {
       "juego": "Danganronpa",
-      "linea": "🟢 <b>Danganronpa</b> — 📦 3 desde $54.990 · 🎮 4 desde US$1.92\n   🟢 Danganronpa: Trigger Happy Havoc Anniversary Edition −79%",
+      "linea": "🟢 <b>Danganronpa</b> — 📦 3 desde $54.990 · 🎮 4 desde US$1.93\n   🟢 Danganronpa: Trigger Happy Havoc Anniversary Edition −79%",
       "nombres": [
         "danganronpa 2 goodbye despair anniversary edition",
         "danganronpa 2x2",
@@ -212,7 +220,7 @@
     },
     {
       "juego": "Dead Cells",
-      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$9.01\n   🟢 Dead Cells −50%",
+      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$8.99\n   🟢 Dead Cells −50%",
       "nombres": [
         "dead cells"
       ],
@@ -221,7 +229,7 @@
     },
     {
       "juego": "Donkey Kong",
-      "linea": "🟢 <b>Donkey Kong</b> — 📦 4 desde $44.000 · 🎮 1 desde US$41.66\n   🟢 Donkey Kong Bananza −8%",
+      "linea": "🟢 <b>Donkey Kong</b> — 📦 4 desde $44.000 · 🎮 1 desde US$41.55\n   🟢 Donkey Kong Bananza −8%",
       "nombres": [
         "donkey kong bananza",
         "donkey kong country returns hd",
@@ -232,7 +240,7 @@
     },
     {
       "juego": "Doom",
-      "linea": "🟢 <b>Doom</b> — 📦 4 desde $44.990 · 🎮 2 desde US$3.66\n   🟢 DOOM −80%",
+      "linea": "🟢 <b>Doom</b> — 📦 4 desde $44.990 · 🎮 2 desde US$3.68\n   🟢 DOOM −80%",
       "nombres": [
         "doom",
         "doom 64",
@@ -244,10 +252,9 @@
     },
     {
       "juego": "Dragon Ball",
-      "linea": "🟢 <b>Dragon Ball</b> — 📦 7 desde $19.000\n   🟢 DRAGON BALL XENOVERSE 2 for Nintendo Switch −36%",
+      "linea": "🟢 <b>Dragon Ball</b> — 📦 6 desde $29.990\n   🟢 DRAGON BALL FighterZ",
       "nombres": [
         "dragon ball fighterz",
-        "dragon ball xenoverse 2 for nintendo switch",
         "dragon ball z kakarot",
         "dragon ball z kakarot a new power awakens set",
         "dragon ball z kakarot a new power awakes set sniper",
@@ -276,7 +283,7 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $21.990 · 🎮 2 desde US$26.97\n   🟢 EA SPORTS FC 27 −50%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $21.990 · 🎮 2 desde US$26.90\n   🟢 EA SPORTS FC 27 −50%",
       "nombres": [
         "ea sports fc 26",
         "ea sports fc 27"
@@ -355,7 +362,7 @@
     },
     {
       "juego": "Hades",
-      "linea": "🟢 <b>Hades</b> — 📦 2 desde $44.000 · 🎮 1 desde US$9.67\n   🟢 Garden of the Greek Gods: Zeus, Poseidon &amp; Hades Love Story −60%",
+      "linea": "🟢 <b>Hades</b> — 📦 2 desde $44.000 · 🎮 1 desde US$9.73\n   🟢 Garden of the Greek Gods: Zeus, Poseidon &amp; Hades Love Story −60%",
       "nombres": [
         "garden of the greek gods zeus poseidon hades love story",
         "hades",
@@ -415,7 +422,7 @@
     },
     {
       "juego": "Katamari",
-      "linea": "🟢 <b>Katamari</b> — 📦 2 desde $34.990 · 🎮 3 desde US$5.54\n   🟢 Katamari Damacy REROLL −75%",
+      "linea": "🟢 <b>Katamari</b> — 📦 2 desde $34.990 · 🎮 3 desde US$5.58\n   🟢 Katamari Damacy REROLL −75%",
       "nombres": [
         "katamari damacy reroll",
         "once upon a katamari",
@@ -436,7 +443,7 @@
     },
     {
       "juego": "Kirby",
-      "linea": "🟢 <b>Kirby</b> — 📦 5 desde $49.990 · 🎮 2 desde US$41.66\n   🟢 Kirby Air Riders −11%",
+      "linea": "🟢 <b>Kirby</b> — 📦 5 desde $49.990 · 🎮 2 desde US$41.55\n   🟢 Kirby Air Riders −11%",
       "nombres": [
         "kirby air riders",
         "kirby and the forgotten land",
@@ -450,9 +457,8 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 7 desde $15.000 · 🎮 6 desde US$1.92\n   🟢 LEGO NINJAGO Movie Video Game −95%",
+      "linea": "🟢 <b>LEGO</b> — 📦 6 desde $15.000 · 🎮 6 desde US$1.93\n   🟢 LEGO NINJAGO Movie Video Game −95%",
       "nombres": [
-        "lego brawls",
         "lego dc super villains",
         "lego harry potter collection",
         "lego horizon adventures",
@@ -505,7 +511,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 24 desde $26.000 · 🎮 1 desde US$11.31\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 24 desde $26.000 · 🎮 1 desde US$11.38\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -532,11 +538,11 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "🟢 <b>Mario Kart World</b> — 📦 1 desde $69.990\n   🟢 Mario Kart World −12%",
+      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.900",
       "nombres": [
         "mario kart world"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "mario-kart-world"
     },
     {
@@ -550,7 +556,7 @@
     },
     {
       "juego": "Marvel",
-      "linea": "🟢 <b>Marvel</b> — 📦 1 desde $39.990 · 🎮 1 desde US$3.22\n   🟢 LEGO Marvel Super Heroes 2 −85%",
+      "linea": "🟢 <b>Marvel</b> — 📦 1 desde $39.990 · 🎮 1 desde US$3.24\n   🟢 LEGO Marvel Super Heroes 2 −85%",
       "nombres": [
         "lego marvel super heroes 2",
         "marvel vs capcom fighting collection arcade classics"
@@ -560,7 +566,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 6 desde $32.900 · 🎮 3 desde US$5.93\n   🟢 Mega Man Zero/ZX Legacy Collection −67%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 6 desde $32.900 · 🎮 3 desde US$5.94\n   🟢 Mega Man Zero/ZX Legacy Collection −67%",
       "nombres": [
         "mega man 11",
         "mega man legacy collection",
@@ -596,7 +602,7 @@
     },
     {
       "juego": "Metroid",
-      "linea": "🟢 <b>Metroid</b> — 📦 6 desde $34.990 · 🎮 1 desde US$41.66\n   🟢 Metroid Prime 4: Beyond −29%",
+      "linea": "🟢 <b>Metroid</b> — 📦 6 desde $34.990 · 🎮 1 desde US$41.55\n   🟢 Metroid Prime 4: Beyond −29%",
       "nombres": [
         "metroid dread",
         "metroid prime 4 beyond",
@@ -618,7 +624,7 @@
     },
     {
       "juego": "Monster Hunter",
-      "linea": "🟢 <b>Monster Hunter</b> — 📦 8 desde $17.990 · 🎮 3 desde US$9.07\n   🟢 Monster Hunter Stories 2: Wings of Ruin −75%",
+      "linea": "🟢 <b>Monster Hunter</b> — 📦 8 desde $17.990 · 🎮 3 desde US$9.12\n   🟢 Monster Hunter Stories 2: Wings of Ruin −75%",
       "nombres": [
         "monster hunter generations ultimate",
         "monster hunter rise",
@@ -632,7 +638,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $34.990 · 🎮 1 desde US$7.21\n   🟢 Mortal Kombat 11 −80%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $34.990 · 🎮 1 desde US$7.20\n   🟢 Mortal Kombat 11 −80%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat 11",
@@ -643,7 +649,7 @@
     },
     {
       "juego": "Naruto",
-      "linea": "🟢 <b>Naruto</b> — 📦 2 desde $26.000 · 🎮 1 desde US$12.33\n   🟢 NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 ROAD TO BORUTO −60%",
+      "linea": "🟢 <b>Naruto</b> — 📦 2 desde $26.000 · 🎮 1 desde US$12.41\n   🟢 NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 ROAD TO BORUTO −60%",
       "nombres": [
         "naruto shippuden ultimate ninja storm 4 road to boruto",
         "naruto shippuden ultimate ninja storm trilogy"
@@ -673,7 +679,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990 · 🎮 1 desde US$8.69\n   🟢 OKAMI HD −50%",
+      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990 · 🎮 1 desde US$8.75\n   🟢 OKAMI HD −50%",
       "nombres": [
         "okami hd"
       ],
@@ -682,7 +688,7 @@
     },
     {
       "juego": "One Piece",
-      "linea": "🟢 <b>One Piece</b> — 🎮 3 desde US$5.07\n   🟢 ONE PIECE ODYSSEY DELUXE EDITION −80%",
+      "linea": "🟢 <b>One Piece</b> — 🎮 3 desde US$5.06\n   🟢 ONE PIECE ODYSSEY DELUXE EDITION −80%",
       "nombres": [
         "one piece odyssey deluxe edition",
         "pirate anime quest one boys journey a piece of island love",
@@ -693,7 +699,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $24.000 · 🎮 207 desde US$1.92\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 8 desde $19.000 · 🎮 207 desde US$1.93\n   🟢 The Survivalists −90%",
       "nombres": [
         "13 sentinels aegis rim",
         "adventure academia the fractured continent",
@@ -749,6 +755,7 @@
         "doom anthology",
         "dorfromantik",
         "dragon ball sparking zero",
+        "dragon ball xenoverse 2 for nintendo switch",
         "dragons dogma dark arisen",
         "dropsy",
         "dusk diver",
@@ -914,7 +921,7 @@
     },
     {
       "juego": "Overcooked",
-      "linea": "🟢 <b>Overcooked</b> — 📦 2 desde $39.990 · 🎮 3 desde US$1.92\n   🟢 Overcooked Special Edition −87%",
+      "linea": "🟢 <b>Overcooked</b> — 📦 2 desde $39.990 · 🎮 3 desde US$1.93\n   🟢 Overcooked Special Edition −87%",
       "nombres": [
         "overcooked 2",
         "overcooked 2 nintendo switch 2 edition",
@@ -926,7 +933,7 @@
     },
     {
       "juego": "Persona",
-      "linea": "🟢 <b>Persona</b> — 📦 5 desde $34.990 · 🎮 4 desde US$8.43\n   🟢 Persona 5 Strikers −50%",
+      "linea": "🟢 <b>Persona</b> — 📦 5 desde $32.990 · 🎮 4 desde US$8.48\n   🟢 Persona 5 Strikers −50%",
       "nombres": [
         "persona 3 portable",
         "persona 3 reload",
@@ -951,12 +958,11 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 9 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends",
         "pokemon legends z a",
         "pokemon legends za 2",
-        "pokemon lets go pikachu",
         "pokemon scarlet",
         "pokemon shield",
         "pokemon sword",
@@ -967,7 +973,7 @@
     },
     {
       "juego": "Pokémon Mystery Dungeon / Snap",
-      "linea": "🟢 <b>Pokémon Mystery Dungeon / Snap</b> — 📦 2 desde $49.990 · 🎮 1 desde US$17.54\n   🟢 Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island −50%",
+      "linea": "🟢 <b>Pokémon Mystery Dungeon / Snap</b> — 📦 2 desde $49.990 · 🎮 1 desde US$17.51\n   🟢 Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island −50%",
       "nombres": [
         "chocobos mystery dungeon every buddy",
         "new pokemon snap",
@@ -1008,7 +1014,7 @@
     },
     {
       "juego": "Resident Evil",
-      "linea": "🟢 <b>Resident Evil</b> — 📦 7 desde $34.000 · 🎮 5 desde US$6.88\n   🟢 Resident Evil 0 −50%",
+      "linea": "🟢 <b>Resident Evil</b> — 📦 7 desde $34.000 · 🎮 5 desde US$6.92\n   🟢 Resident Evil 0 −50%",
       "nombres": [
         "resident evil",
         "resident evil 0",
@@ -1064,7 +1070,7 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$8.60\n   🟢 Shantae and the Pirate's Curse −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$8.58\n   🟢 Shantae and the Pirate's Curse −50%",
       "nombres": [
         "shantae and the pirates curse",
         "shantae and the seven sirens",
@@ -1076,7 +1082,7 @@
     },
     {
       "juego": "Shin Megami Tensei",
-      "linea": "🟢 <b>Shin Megami Tensei</b> — 📦 6 desde $19.990 · 🎮 1 desde US$15.72\n   🟢 Shin Megami Tensei V: Vengeance −70%",
+      "linea": "🟢 <b>Shin Megami Tensei</b> — 📦 6 desde $19.990 · 🎮 1 desde US$15.68\n   🟢 Shin Megami Tensei V: Vengeance −70%",
       "nombres": [
         "shin megami tensei iii nocturne hd remaster",
         "shin megami tensei v fall of man premium edition con detalles",
@@ -1097,7 +1103,7 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 9 desde $28.000 · 🎮 5 desde US$1.99\n   🟢 SONIC X SHADOW GENERATIONS −75%",
+      "linea": "🟢 <b>Sonic</b> — 📦 9 desde $28.000 · 🎮 5 desde US$2.01\n   🟢 SONIC X SHADOW GENERATIONS −75%",
       "nombres": [
         "sega ages sonic the hedgehog",
         "sonic classic collection",
@@ -1137,7 +1143,7 @@
     },
     {
       "juego": "Split Fiction / It Takes Two",
-      "linea": "🟢 <b>Split Fiction / It Takes Two</b> — 📦 2 desde $39.990 · 🎮 2 desde US$23.05\n   🟢 Split Fiction −40%",
+      "linea": "🟢 <b>Split Fiction / It Takes Two</b> — 📦 2 desde $39.990 · 🎮 2 desde US$23.20\n   🟢 Split Fiction −40%",
       "nombres": [
         "it takes two",
         "split fiction"
@@ -1176,7 +1182,7 @@
     },
     {
       "juego": "Story of Seasons",
-      "linea": "🟢 <b>Story of Seasons</b> — 📦 13 desde $29.990 · 🎮 6 desde US$6.26\n   🟢 STORY OF SEASONS: Friends of Mineral Town −75%",
+      "linea": "🟢 <b>Story of Seasons</b> — 📦 13 desde $29.990 · 🎮 6 desde US$6.30\n   🟢 STORY OF SEASONS: Friends of Mineral Town −75%",
       "nombres": [
         "doraemon story of seasons",
         "harvest moon home sweet home special edition",
@@ -1236,7 +1242,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $24.000 · 🎮 4 desde US$1.92\n   🟢 Tales of Autumn −84%",
+      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $24.000 · 🎮 4 desde US$1.93\n   🟢 Tales of Autumn −84%",
       "nombres": [
         "tales of aravorn seasons of the wolf",
         "tales of arise beyond the dawn edition",
@@ -1287,7 +1293,7 @@
     },
     {
       "juego": "Unicorn Overlord",
-      "linea": "🟢 <b>Unicorn Overlord</b> — 📦 1 desde $39.990 · 🎮 1 desde US$16.03\n   🟢 Unicorn Overlord −70%",
+      "linea": "🟢 <b>Unicorn Overlord</b> — 📦 1 desde $39.990 · 🎮 1 desde US$15.98\n   🟢 Unicorn Overlord −70%",
       "nombres": [
         "unicorn overlord"
       ],
@@ -1296,7 +1302,7 @@
     },
     {
       "juego": "Xenoblade",
-      "linea": "🟢 <b>Xenoblade</b> — 📦 8 desde $44.990 · 🎮 2 desde US$41.66\n   🟢 Xenoblade Chronicles 2: Torna ~ The Golden Country",
+      "linea": "🟢 <b>Xenoblade</b> — 📦 8 desde $44.990 · 🎮 2 desde US$41.55\n   🟢 Xenoblade Chronicles 2: Torna ~ The Golden Country",
       "nombres": [
         "xenoblade chronicles 2",
         "xenoblade chronicles 2 torna the golden country",
@@ -1329,7 +1335,7 @@
     },
     {
       "juego": "Ys",
-      "linea": "🟢 <b>Ys</b> — 📦 4 desde $54.990 · 🎮 1 desde US$33.72\n   🟢 Ys Ix: Monstrom Nox - Pact Edition - Sniper",
+      "linea": "🟢 <b>Ys</b> — 📦 4 desde $54.990 · 🎮 1 desde US$33.94\n   🟢 Ys Ix: Monstrom Nox - Pact Edition - Sniper",
       "nombres": [
         "ys ix monstrom nox pact edition sniper",
         "ys ix monstrum nox",
@@ -1357,5 +1363,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 678
+  "total": 675
 }
