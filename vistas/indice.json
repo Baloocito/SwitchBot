@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 611,
+  "fisicos": 612,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-01T00:17:09Z",
+  "revision": "2026-12-01T01:15:52Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -175,15 +175,6 @@
       ],
       "orden": 1,
       "slug": "crash-spyro"
-    },
-    {
-      "juego": "Cuphead",
-      "linea": "🟠 <b>Cuphead</b> — 📦 1 desde $29.000",
-      "nombres": [
-        "cuphead"
-      ],
-      "orden": 3,
-      "slug": "cuphead"
     },
     {
       "juego": "Cyberpunk 2077",
@@ -511,7 +502,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 24 desde $26.000 · 🎮 1 desde US$11.38\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 26 desde $26.000 · 🎮 1 desde US$11.38\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -525,8 +516,10 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
+        "new super mario bros u deluxe",
         "super mario bros wonder",
         "super mario bros wonder meetup in bellabel park",
+        "super mario galaxy 2",
         "super mario odyssey",
         "super mario party",
         "super mario party jamboree",
@@ -958,11 +951,12 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 9 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends",
         "pokemon legends z a",
         "pokemon legends za 2",
+        "pokemon lets go pikachu",
         "pokemon scarlet",
         "pokemon shield",
         "pokemon sword",
@@ -1363,5 +1357,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 675
+  "total": 677
 }
