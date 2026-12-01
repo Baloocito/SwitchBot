@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 574,
+  "fisicos": 575,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-01T10:17:19Z",
+  "revision": "2026-12-01T11:16:33Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -371,7 +371,7 @@
     },
     {
       "juego": "Hollow Knight",
-      "linea": "🟢 <b>Hollow Knight</b> — 📦 3 desde $36.990\n   🟢 Hollow Knight −12%",
+      "linea": "🟢 <b>Hollow Knight</b> — 📦 4 desde $35.000\n   🟢 Hollow Knight −12%",
       "nombres": [
         "hollow knight",
         "hollow knight silksong"
@@ -590,11 +590,12 @@
     },
     {
       "juego": "Minecraft",
-      "linea": "🟢 <b>Minecraft</b> — 📦 3 desde $30.990\n   🟢 Minecraft Dungeons II −13%",
+      "linea": "🟢 <b>Minecraft</b> — 📦 4 desde $23.990\n   🟢 Minecraft: Nintendo Switch Edition −14%",
       "nombres": [
         "minecraft",
         "minecraft dungeons ii",
-        "minecraft legends"
+        "minecraft legends",
+        "minecraft nintendo switch edition"
       ],
       "orden": 1,
       "slug": "minecraft"
@@ -919,11 +920,12 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 9 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 10 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends",
         "pokemon legends z a",
         "pokemon legends za 2",
+        "pokemon lets go pikachu",
         "pokemon scarlet",
         "pokemon shield",
         "pokemon sword",
@@ -1083,7 +1085,7 @@
     },
     {
       "juego": "Soul Reaver",
-      "linea": "🟢 <b>Soul Reaver</b> — 📦 2 desde $28.000\n   🟢 Legacy of Kain Soul Reaver 1&amp;2 Remastered −15%",
+      "linea": "🟢 <b>Soul Reaver</b> — 📦 1 desde $28.000\n   🟢 Legacy of Kain Soul Reaver 1&amp;2 Remastered −15%",
       "nombres": [
         "legacy of kain soul reaver 1 2 remastered"
       ],
@@ -1319,5 +1321,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 637
+  "total": 639
 }

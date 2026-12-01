@@ -2,6 +2,18 @@
   "items": [
     {
       "boton": {
+        "callback_data": "a:4144715be8",
+        "text": "⚙️ Minecraft: Nintendo Switch Ed… · $23.990"
+      },
+      "id": "4144715be8",
+      "nivel": "compra",
+      "nombre": "Minecraft: Nintendo Switch Edition",
+      "pct": 14.3,
+      "texto": "🟢 <b>COMPRA YA</b> · −14%\n<b>Minecraft: Nintendo Switch Edition</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$23.990</b> en Paris\n💡 Es el precio más bajo que he visto\n   Ahorras $4.010 frente a su precio típico ($28.000)\n🏷️ La tienda dice «antes $39.990», pero las demás lo venden cerca de $28.995: ese descuento está inflado\n🏬 <b>Comparación (5 tiendas)</b>\n   🥇 <a href=\"https://www.paris.cl/juego-nintendo-switch-minecraft-998830999.html\">$23.990 Paris</a>\n   🥈 <a href=\"https://www.falabella.com/falabella-cl/product/142775222/Juego-Minecraft-Nintendo-Switch\">$26.990 Falabella</a> 🏪 Bestmart (+$3.000)\n   🥉 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Minecraft/?ref=buscador\">$28.000 TodoJuegos</a> (+$4.010)\n   ▫️ <a href=\"https://8-bits.cl/products/minecraft-nsw\">$29.990 8 Bits</a> (+$6.000)\n   ▫️ <a href=\"https://megagames.cl/producto/switch/juegos-nsw/minecraft/\">$39.990 MegaGames</a> (+$16.000)\n📈 Mínimo $23.990 (9 nov, Paris) · típico $28.000 · máximo $29.990\n   ▆▆█████▁▁▁▁▁▁▁▁██▁▁▁▁▁▁▁▁▁▁▁▁▁  últimos 30 días\n🎮 Digital: US$21.01 ≈ $21.667 en 🇨🇦 Canadá\n   ➜ El digital es $2.323 más barato, pero no se puede revender\n📅 Antes de Black Friday eShop estaba a $28.000: hoy está 14% más barato de verdad\n⚠️ Paris subió este juego de $23.990 a $29.990 la semana antes del evento: ojo con el «descuento»\n💼 <b>Margen</b>: las otras tiendas lo venden a $29.990 → ~$6.000 (20%) de diferencia\n🔎 Confianza alta: 5 tiendas y 49 días de historial\n🛒 <a href=\"https://www.paris.cl/juego-nintendo-switch-minecraft-998830999.html\">Ir a comprar en Paris</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:6084ec0b89",
         "text": "⚙️ Minecraft Dungeons II · $48.000"
       },
@@ -38,5 +50,5 @@
     }
   ],
   "juego": "Minecraft",
-  "revision": "2026-12-01T10:17:19Z"
+  "revision": "2026-12-01T11:16:33Z"
 }
