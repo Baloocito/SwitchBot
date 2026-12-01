@@ -156,17 +156,13 @@
     },
     "2026-12-01": {
       "bombazos": 1,
-      "posts": 1,
-      "slots": []
+      "posts": 2,
+      "slots": [
+        "top"
+      ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-01T16:35-03:00",
-      "ids": [],
-      "message_id": 92,
-      "slot": "tarde"
-    },
     {
       "fecha": "2026-11-01T18:35-03:00",
       "ids": [
@@ -1945,6 +1941,18 @@
       ],
       "message_id": 296,
       "slot": "bombazo"
+    },
+    {
+      "fecha": "2026-12-01T09:05-03:00",
+      "ids": [
+        "5220f77e7e",
+        "4052f2bd16",
+        "d671a201a9",
+        "7da46cc36f",
+        "bb83dd5fce"
+      ],
+      "message_id": 297,
+      "slot": "top"
     }
   ],
   "publicados": {
@@ -2184,9 +2192,9 @@
       "slot": "top"
     },
     "4052f2bd16": {
-      "fecha": "2026-11-20",
+      "fecha": "2026-12-01",
       "precio": 11470,
-      "slot": "bombazo"
+      "slot": "top"
     },
     "40cf6487ce": {
       "fecha": "2026-11-06",
@@ -2269,9 +2277,9 @@
       "slot": "bombazo"
     },
     "5220f77e7e": {
-      "fecha": "2026-11-24",
+      "fecha": "2026-12-01",
       "precio": 9410,
-      "slot": "bombazo"
+      "slot": "top"
     },
     "530eacb745": {
       "fecha": "2026-11-18",
@@ -2474,9 +2482,9 @@
       "slot": "top"
     },
     "7da46cc36f": {
-      "fecha": "2026-11-23",
+      "fecha": "2026-12-01",
       "precio": 34990.0,
-      "slot": "fisicos"
+      "slot": "top"
     },
     "7ec5a3dfda": {
       "fecha": "2026-11-19",
@@ -2693,6 +2701,11 @@
       "precio": 4420,
       "slot": "pack"
     },
+    "bb83dd5fce": {
+      "fecha": "2026-12-01",
+      "precio": 9350,
+      "slot": "top"
+    },
     "bd9460e4b7": {
       "fecha": "2026-11-11",
       "precio": 31200,
@@ -2854,7 +2867,7 @@
       "slot": "fisicos"
     },
     "d671a201a9": {
-      "fecha": "2026-11-21",
+      "fecha": "2026-12-01",
       "precio": 10470,
       "slot": "top"
     },
@@ -3559,5 +3572,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-01T08:35:38.390483-03:00"
+  "ultimo_post": "2026-12-01T09:05:38.739544-03:00"
 }
