@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-01T15:18:19Z",
+  "revision": "2026-12-01T16:19:07Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -437,8 +437,9 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $19.000 · 🎮 1 desde US$9.45\n   🟢 LEGO Horizon Adventures −73%",
+      "linea": "🟢 <b>LEGO</b> — 📦 7 desde $15.000 · 🎮 1 desde US$9.45\n   🟢 LEGO Horizon Adventures −73%",
       "nombres": [
+        "lego brawls",
         "lego dc super villains",
         "lego horizon adventures",
         "lego the incredibles",
@@ -489,7 +490,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 25 desde $26.000 · 🎮 1 desde US$11.38\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 24 desde $26.000 · 🎮 1 desde US$11.38\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -504,7 +505,6 @@
         "mario tennis fever",
         "mario vs donkey kong",
         "new super mario bros u deluxe",
-        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario bros wonder meetup in bellabel park",
         "super mario odyssey",
@@ -617,9 +617,10 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $34.990\n   🟢 Mortal Kombat: Legacy Kollection −24%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 4 desde $34.990\n   🟢 Mortal Kombat: Legacy Kollection −24%",
       "nombres": [
         "mortal kombat 1",
+        "mortal kombat 11",
         "mortal kombat legacy kollection"
       ],
       "orden": 1,
@@ -921,10 +922,11 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 9 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends z a",
         "pokemon legends za 2",
+        "pokemon lets go pikachu",
         "pokemon scarlet",
         "pokemon shield",
         "pokemon sword",
@@ -1320,5 +1322,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 637
+  "total": 640
 }
