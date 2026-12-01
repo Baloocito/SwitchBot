@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 611,
+  "fisicos": 609,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-01T02:16:39Z",
+  "revision": "2026-12-01T03:19:51Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -111,7 +111,7 @@
     },
     {
       "juego": "Bravely Default",
-      "linea": "🟢 <b>Bravely Default</b> — 📦 4 desde $26.990\n   🟢 BRAVELY DEFAULT FLYING FAIRY HD Remaster −36%",
+      "linea": "🟢 <b>Bravely Default</b> — 📦 4 desde $26.990\n   🟢 BRAVELY DEFAULT FLYING FAIRY HD Remaster −33%",
       "nombres": [
         "bravely default 2",
         "bravely default flying fairy",
@@ -434,7 +434,7 @@
     },
     {
       "juego": "Kirby",
-      "linea": "🟢 <b>Kirby</b> — 📦 5 desde $49.990 · 🎮 2 desde US$41.55\n   🟢 Kirby Air Riders −11%",
+      "linea": "🟢 <b>Kirby</b> — 📦 5 desde $49.990 · 🎮 2 desde US$41.55\n   🟢 Kirby Air Riders −10%",
       "nombres": [
         "kirby air riders",
         "kirby and the forgotten land",
@@ -464,11 +464,9 @@
     },
     {
       "juego": "Like a Dragon / Yakuza",
-      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 8 desde $42.000\n   🟢 Yakuza Kiwami −37%",
+      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 6 desde $42.000\n   🟢 Yakuza Kiwami −37%",
       "nombres": [
-        "yakuza 0",
         "yakuza 0 directora s cut",
-        "yakuza 0 directors cut",
         "yakuza kiwami",
         "yakuza kiwami 2"
       ],
@@ -1126,7 +1124,7 @@
     },
     {
       "juego": "Splatoon",
-      "linea": "🟢 <b>Splatoon</b> — 📦 4 desde $49.990\n   🟢 Splatoon 2",
+      "linea": "🟢 <b>Splatoon</b> — 📦 3 desde $49.990\n   🟢 Splatoon 2",
       "nombres": [
         "splatoon 2",
         "splatoon 3",
@@ -1196,7 +1194,7 @@
     },
     {
       "juego": "Street Fighter",
-      "linea": "🟢 <b>Street Fighter</b> — 📦 5 desde $19.990\n   🟢 Street Fighter 30th Anniversary Collection −26%",
+      "linea": "🟢 <b>Street Fighter</b> — 📦 5 desde $26.000\n   🟢 Street Fighter 30th Anniversary Collection −26%",
       "nombres": [
         "street fighter 30 anniversary collection",
         "street fighter 30th anniversary collection",
@@ -1357,5 +1355,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 676
+  "total": 673
 }

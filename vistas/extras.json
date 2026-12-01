@@ -228,7 +228,7 @@
       "marca": "redragon",
       "min_hist": 49990.0,
       "nombre": "Audífono Headset H510 Rgb Zeus X",
-      "pct": 9.1,
+      "pct": 0.0,
       "precio": 49990.0,
       "ref_tipo": "tipico",
       "tienda": "Falabella",
@@ -269,24 +269,6 @@
       "ref_tipo": "tipico",
       "tienda": "Sniper",
       "url": "https://sniper.cl/products/headset-turtle-beach-ear-force-recon-60p-sniper-game"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 54990.0,
-          "tarjeta": 52990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/17186837/audifono-wired-gaming-headset-g335-logitech"
-        }
-      ],
-      "marca": "logitech g",
-      "min_hist": 54990.0,
-      "nombre": "Audífono Wired Gaming Headset G335",
-      "pct": 0.0,
-      "precio": 54990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/17186837/audifono-wired-gaming-headset-g335-logitech"
     },
     {
       "avisos": [
@@ -377,24 +359,6 @@
       "ref_tipo": "tipico",
       "tienda": "Falabella",
       "url": "https://www.falabella.com/falabella-cl/product/80748506/audifonos-gaming-negro-hyperx-cloud-iii"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 74990.0,
-          "tarjeta": 67990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/80716017/audifono-gamer-g321-logitech"
-        }
-      ],
-      "marca": "logitech g",
-      "min_hist": 74990.0,
-      "nombre": "Audífono Gamer G321",
-      "pct": 0.0,
-      "precio": 74990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/80716017/audifono-gamer-g321-logitech"
     },
     {
       "avisos": [
@@ -578,19 +542,19 @@
     {
       "avisos": [
         {
-          "precio": 549990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/80872528/consola-nintendo-switch-2-bundle"
+          "precio": 579990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
         }
       ],
       "bundle": true,
-      "min_hist": 549990.0,
+      "min_hist": 599990.0,
       "modelo": "Switch 2",
-      "nombre": "Consola Switch 2 + Juego Descargable EA Sports FC 27",
-      "pct": 12.0,
-      "precio": 549990.0,
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/80872528/consola-nintendo-switch-2-bundle"
+      "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
+      "pct": 13.4,
+      "precio": 579990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
     },
     {
       "avisos": [
@@ -613,23 +577,6 @@
       "precio": 589990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 599990.0,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 599990.0,
-      "modelo": "Switch 2",
-      "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
-      "pct": 10.4,
-      "precio": 599990.0,
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
     },
     {
       "avisos": [
@@ -669,6 +616,23 @@
       "precio": 639990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 644990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80872528/consola-nintendo-switch-2-bundle"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 549990.0,
+      "modelo": "Switch 2",
+      "nombre": "Consola Switch 2 + Juego Descargable EA Sports FC 27",
+      "pct": -3.2,
+      "precio": 644990.0,
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/80872528/consola-nintendo-switch-2-bundle"
     },
     {
       "avisos": [
@@ -754,23 +718,6 @@
       "precio": 349990.0,
       "tienda": "Falabella",
       "url": "https://www.falabella.com/falabella-cl/product/80627204/Consola%20Switch%20Oled%20White%20Bu%20Nintendo"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 379990.0,
-          "tienda": "Bestmart",
-          "url": "https://bestmart.cl/products/pack-consola-nintendo-switch-oled-blanca-con-juego-minecraft"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 379990.0,
-      "modelo": "Switch OLED",
-      "nombre": "Pack Consola Nintendo Switch Oled Blanca con juego Minecraft",
-      "pct": 0.0,
-      "precio": 379990.0,
-      "tienda": "Bestmart",
-      "url": "https://bestmart.cl/products/pack-consola-nintendo-switch-oled-blanca-con-juego-minecraft"
     }
   ],
   "memorias": [
@@ -892,7 +839,7 @@
       "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
     }
   ],
-  "revision": "2026-12-01T02:16:39Z",
+  "revision": "2026-12-01T03:19:51Z",
   "seguimientos": [
     {
       "avisos": [
