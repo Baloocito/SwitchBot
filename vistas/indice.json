@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 629,
+  "fisicos": 630,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-02T02:16:09Z",
+  "revision": "2026-12-02T03:20:36Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -100,7 +100,7 @@
     },
     {
       "juego": "Bravely Default",
-      "linea": "🟢 <b>Bravely Default</b> — 📦 4 desde $26.990\n   🟢 BRAVELY DEFAULT FLYING FAIRY HD Remaster −33%",
+      "linea": "🟢 <b>Bravely Default</b> — 📦 4 desde $26.990\n   🟢 BRAVELY DEFAULT FLYING FAIRY HD Remaster −29%",
       "nombres": [
         "bravely default 2",
         "bravely default flying fairy",
@@ -293,7 +293,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990\n   🟢 FINAL FANTASY IX −24%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990\n   🟢 FINAL FANTASY IX −23%",
       "nombres": [
         "crisis core final fantasy vii reunion",
         "final fantasy",
@@ -373,7 +373,7 @@
     },
     {
       "juego": "Hollow Knight",
-      "linea": "🟢 <b>Hollow Knight</b> — 📦 3 desde $36.990\n   🟢 Hollow Knight −12%",
+      "linea": "🟢 <b>Hollow Knight</b> — 📦 4 desde $35.000\n   🟢 Hollow Knight −12%",
       "nombres": [
         "hollow knight",
         "hollow knight silksong"
@@ -425,7 +425,7 @@
     },
     {
       "juego": "Kirby",
-      "linea": "🟢 <b>Kirby</b> — 📦 5 desde $49.990 · 🎮 2 desde US$41.49\n   🟢 Kirby Air Riders −10%",
+      "linea": "🟢 <b>Kirby</b> — 📦 5 desde $49.990 · 🎮 2 desde US$41.49\n   🟢 Kirby Star Allies −9%",
       "nombres": [
         "kirby air riders",
         "kirby and the forgotten land",
@@ -456,7 +456,7 @@
     },
     {
       "juego": "Like a Dragon / Yakuza",
-      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 6 desde $42.000\n   🟢 Yakuza Kiwami −37%",
+      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 6 desde $42.000\n   🟢 Yakuza Kiwami −28%",
       "nombres": [
         "yakuza 0 directora s cut",
         "yakuza kiwami",
@@ -494,7 +494,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 23 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 22 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -521,11 +521,11 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "🟢 <b>Mario Kart World</b> — 📦 1 desde $69.990\n   🟢 Mario Kart World −12%",
+      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.900",
       "nombres": [
         "mario kart world"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "mario-kart-world"
     },
     {
@@ -681,7 +681,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $24.000 · 🎮 239 desde US$1.92\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 6 desde $24.000 · 🎮 239 desde US$1.92\n   🟢 The Survivalists −90%",
       "nombres": [
         "13 sentinels aegis rim",
         "adventure academia the fractured continent",
@@ -863,7 +863,6 @@
         "shuten order nintendo switch 2 edition",
         "slay the spire",
         "snk heroines tag team frenzy",
-        "sonic x shadow generations",
         "speedrunners",
         "spyro crash remastered game bundle",
         "steamworld build dig bundle",
@@ -970,9 +969,10 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 9 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends",
+        "pokemon legends z a",
         "pokemon legends za 2",
         "pokemon scarlet",
         "pokemon shield",
@@ -1249,7 +1249,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $24.000 · 🎮 3 desde US$1.92\n   🟢 Tales of Autumn −84%",
+      "linea": "🟢 <b>Tales of</b> — 📦 6 desde $24.000 · 🎮 3 desde US$1.92\n   🟢 Tales of Autumn −84%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of autumn",
@@ -1258,6 +1258,7 @@
         "tales of kenzera zau",
         "tales of symphonia remastered",
         "tales of the orient the rising sun",
+        "tales of the shire a the lord of the rings game",
         "tales of xillia remastered"
       ],
       "orden": 1,
@@ -1370,5 +1371,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 691
+  "total": 692
 }
