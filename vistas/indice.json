@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-02T15:19:01Z",
+  "revision": "2026-12-02T16:17:52Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -1276,10 +1276,9 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $49.990\n   🟢 Pro Controller edición Super Smash Bros",
+      "linea": "🟢 <b>Super Smash Bros</b> — 📦 1 desde $99.990\n   🟢 Pro Controller edición Super Smash Bros",
       "nombres": [
-        "pro controller edicion super smash bros",
-        "super smash bros ultimate"
+        "pro controller edicion super smash bros"
       ],
       "orden": 1,
       "slug": "super-smash-bros"
@@ -1433,5 +1432,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 735
+  "total": 734
 }
