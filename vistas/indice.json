@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 627,
+  "fisicos": 626,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-02T05:18:50Z",
+  "revision": "2026-12-02T06:18:19Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -494,7 +494,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 23 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 22 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -508,7 +508,6 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
-        "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario bros wonder meetup in bellabel park",
         "super mario odyssey",
@@ -1248,7 +1247,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 6 desde $24.000 · 🎮 3 desde US$1.92\n   🟢 Tales of Autumn −84%",
+      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $24.000 · 🎮 3 desde US$1.92\n   🟢 Tales of Autumn −84%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of autumn",
@@ -1257,7 +1256,6 @@
         "tales of kenzera zau",
         "tales of symphonia remastered",
         "tales of the orient the rising sun",
-        "tales of the shire a the lord of the rings game",
         "tales of xillia remastered"
       ],
       "orden": 1,
@@ -1370,5 +1368,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 690
+  "total": 688
 }
