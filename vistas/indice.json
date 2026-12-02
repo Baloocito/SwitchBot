@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 626,
+  "fisicos": 628,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-02T10:17:49Z",
+  "revision": "2026-12-02T11:18:26Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -166,15 +166,6 @@
       "slug": "crash-spyro"
     },
     {
-      "juego": "Cuphead",
-      "linea": "🟠 <b>Cuphead</b> — 📦 1 desde $29.000",
-      "nombres": [
-        "cuphead"
-      ],
-      "orden": 3,
-      "slug": "cuphead"
-    },
-    {
       "juego": "Cyberpunk 2077",
       "linea": "🟢 <b>Cyberpunk 2077</b> — 📦 2 desde $39.990\n   🟢 Cyberpunk 2077: Ultimate Edition −16%",
       "nombres": [
@@ -200,7 +191,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $49.000\n   🟢 DAVE THE DIVER −18%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 2 desde $30.000\n   🟢 DAVE THE DIVER −18%",
       "nombres": [
         "dave the diver"
       ],
@@ -241,7 +232,7 @@
     },
     {
       "juego": "Dragon Ball",
-      "linea": "🟢 <b>Dragon Ball</b> — 📦 7 desde $19.000\n   🟢 DRAGON BALL XENOVERSE 2 for Nintendo Switch −36%",
+      "linea": "🟢 <b>Dragon Ball</b> — 📦 8 desde $19.000\n   🟢 DRAGON BALL XENOVERSE 2 for Nintendo Switch −36%",
       "nombres": [
         "dragon ball fighterz",
         "dragon ball xenoverse 2 for nintendo switch",
@@ -485,7 +476,7 @@
     },
     {
       "juego": "lollipop",
-      "linea": "🟢 <b>lollipop</b> — 📦 1 desde $69.990\n   🟢 LOLLIPOP CHAINSAW RePOP",
+      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990\n   🟢 LOLLIPOP CHAINSAW RePOP",
       "nombres": [
         "lollipop chainsaw repop"
       ],
@@ -503,7 +494,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 22 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 23 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -517,6 +508,7 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
+        "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario bros wonder meetup in bellabel park",
         "super mario odyssey",
@@ -1182,11 +1174,12 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 4 desde $29.000 · 🎮 1 desde US$4.13\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $29.000 · 🎮 1 desde US$4.13\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
         "star wars dark forces remaster",
+        "star wars jedi knight collection europeo",
         "star wars racer and commando combo n"
       ],
       "orden": 1,
@@ -1379,5 +1372,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 690
+  "total": 694
 }
