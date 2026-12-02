@@ -155,28 +155,17 @@
     },
     "2026-12-02": {
       "bombazos": 2,
-      "posts": 6,
+      "posts": 7,
       "slots": [
         "top",
         "pack",
         "tarde",
-        "fisicos"
+        "fisicos",
+        "memorias"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-03T13:35-03:00",
-      "ids": [
-        "7c14001289",
-        "e60fb8bc9b",
-        "c1396d0512",
-        "73f87cfe71",
-        "babfe6e13d"
-      ],
-      "message_id": 104,
-      "slot": "pack"
-    },
     {
       "fecha": "2026-11-03T16:35-03:00",
       "ids": [],
@@ -1957,6 +1946,12 @@
       ],
       "message_id": 308,
       "slot": "fisicos"
+    },
+    {
+      "fecha": "2026-12-02T20:05-03:00",
+      "ids": [],
+      "message_id": 309,
+      "slot": "memorias"
     }
   ],
   "publicados": {
@@ -3625,5 +3620,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-02T18:35:32.726587-03:00"
+  "ultimo_post": "2026-12-02T20:05:33.699088-03:00"
 }
