@@ -155,22 +155,15 @@
     },
     "2026-12-02": {
       "bombazos": 2,
-      "posts": 4,
+      "posts": 5,
       "slots": [
         "top",
-        "pack"
+        "pack",
+        "tarde"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-03T08:35-03:00",
-      "ids": [
-        "e64eece765"
-      ],
-      "message_id": 102,
-      "slot": "bombazo"
-    },
     {
       "fecha": "2026-11-03T09:05-03:00",
       "ids": [
@@ -1959,6 +1952,12 @@
       ],
       "message_id": 306,
       "slot": "pack"
+    },
+    {
+      "fecha": "2026-12-02T16:35-03:00",
+      "ids": [],
+      "message_id": 307,
+      "slot": "tarde"
     }
   ],
   "publicados": {
@@ -3086,7 +3085,7 @@
   "relleno": {
     "clasicos": "2026-12-01",
     "memorias": "2026-11-29",
-    "proximos": "2026-11-30"
+    "proximos": "2026-12-02"
   },
   "relleno_juegos": {
     "039a569829": "2026-11-29",
@@ -3612,5 +3611,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-02T13:35:36.410559-03:00"
+  "ultimo_post": "2026-12-02T16:35:35.111753-03:00"
 }
