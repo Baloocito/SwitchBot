@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 630,
+  "fisicos": 633,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-02T00:16:43Z",
+  "revision": "2026-12-02T01:16:42Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -191,7 +191,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $49.000\n   🟢 DAVE THE DIVER −18%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 2 desde $30.000\n   🟢 DAVE THE DIVER −18%",
       "nombres": [
         "dave the diver"
       ],
@@ -439,9 +439,8 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 7 desde $15.000 · 🎮 5 desde US$2.80\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $19.000 · 🎮 5 desde US$2.80\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
-        "lego brawls",
         "lego city undercover",
         "lego dc super villains",
         "lego harry potter collection",
@@ -477,7 +476,7 @@
     },
     {
       "juego": "lollipop",
-      "linea": "🟢 <b>lollipop</b> — 📦 1 desde $69.990\n   🟢 LOLLIPOP CHAINSAW RePOP",
+      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990\n   🟢 LOLLIPOP CHAINSAW RePOP",
       "nombres": [
         "lollipop chainsaw repop"
       ],
@@ -509,7 +508,7 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
-        "new super mario bros u deluxe",
+        "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario bros wonder meetup in bellabel park",
         "super mario odyssey",
@@ -1083,10 +1082,11 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 2 desde US$8.59\n   🟢 Shantae and the Pirate's Curse −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$8.59\n   🟢 Shantae and the Pirate's Curse −50%",
       "nombres": [
         "shantae and the pirates curse",
         "shantae and the seven sirens",
+        "shantae half genie hero",
         "shantae half genie hero ultimate edition"
       ],
       "orden": 1,
@@ -1174,11 +1174,12 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 4 desde $29.000 · 🎮 1 desde US$4.13\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $29.000 · 🎮 1 desde US$4.13\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
         "star wars dark forces remaster",
+        "star wars jedi knight collection europeo",
         "star wars racer and commando combo n"
       ],
       "orden": 1,
@@ -1371,5 +1372,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 694
+  "total": 696
 }
