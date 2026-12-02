@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 626,
+  "fisicos": 625,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-02T06:18:19Z",
+  "revision": "2026-12-02T07:17:37Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -969,9 +969,8 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
-        "pokemon legends",
         "pokemon legends za 2",
         "pokemon scarlet",
         "pokemon shield",
@@ -1368,5 +1367,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 688
+  "total": 687
 }
