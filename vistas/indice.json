@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 653,
+  "fisicos": 649,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-02T17:18:00Z",
+  "revision": "2026-12-02T18:18:10Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -90,7 +90,7 @@
     },
     {
       "juego": "Bayonetta",
-      "linea": "🟢 <b>Bayonetta</b> — 📦 7 desde $39.990\n   🟢 Bayonetta 3 −23%",
+      "linea": "🟢 <b>Bayonetta</b> — 📦 7 desde $39.990\n   🟢 Bayonetta 3",
       "nombres": [
         "bayonetta",
         "bayonetta 2",
@@ -148,7 +148,7 @@
     },
     {
       "juego": "Celeste",
-      "linea": "🟢 <b>Celeste</b> — 📦 1 desde $79.990\n   🟢 Celeste",
+      "linea": "🟢 <b>Celeste</b> — 📦 2 desde $49.990\n   🟢 Celeste",
       "nombres": [
         "celeste"
       ],
@@ -234,7 +234,7 @@
     },
     {
       "juego": "Dead Cells",
-      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $32.900 · 🎮 1 desde US$8.98\n   🟢 Dead Cells −50%",
+      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$8.98\n   🟢 Dead Cells −50%",
       "nombres": [
         "dead cells"
       ],
@@ -438,7 +438,7 @@
     },
     {
       "juego": "Katamari",
-      "linea": "🟢 <b>Katamari</b> — 📦 2 desde $30.900 · 🎮 3 desde US$5.55\n   🟢 Katamari Damacy REROLL −75%",
+      "linea": "🟢 <b>Katamari</b> — 📦 2 desde $34.990 · 🎮 3 desde US$5.55\n   🟢 Katamari Damacy REROLL −75%",
       "nombres": [
         "katamari damacy reroll",
         "once upon a katamari",
@@ -449,7 +449,7 @@
     },
     {
       "juego": "Kingdom Hearts",
-      "linea": "🟢 <b>Kingdom Hearts</b> — 📦 3 desde $33.900\n   🟢 KINGDOM HEARTS Melody of Memory −15%",
+      "linea": "🟢 <b>Kingdom Hearts</b> — 📦 3 desde $39.720\n   🟢 Kingdom Hearts Collection I-III (Europeo) −10%",
       "nombres": [
         "kingdom hearts collection i iii",
         "kingdom hearts collection i iii europeo",
@@ -474,9 +474,8 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 7 desde $15.000 · 🎮 5 desde US$2.80\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $19.000 · 🎮 5 desde US$2.80\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
-        "lego brawls",
         "lego city undercover",
         "lego dc super villains",
         "lego harry potter collection",
@@ -561,11 +560,11 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "🟢 <b>Mario Kart World</b> — 📦 2 desde $69.990\n   🟢 Mario Kart World −12%",
+      "linea": "⚪ <b>Mario Kart World</b> — 📦 2 desde $79.900",
       "nombres": [
         "mario kart world"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "mario-kart-world"
     },
     {
@@ -625,7 +624,7 @@
     },
     {
       "juego": "Metroid",
-      "linea": "🟢 <b>Metroid</b> — 📦 5 desde $34.990 · 🎮 1 desde US$41.49\n   🟢 Metroid Dread −42%",
+      "linea": "🟢 <b>Metroid</b> — 📦 5 desde $34.990 · 🎮 1 desde US$41.49\n   🟢 Metroid Dread",
       "nombres": [
         "metroid dread",
         "metroid prime 4 beyond",
@@ -730,7 +729,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 8 desde $14.990 · 🎮 242 desde US$1.92\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $19.000 · 🎮 242 desde US$1.92\n   🟢 The Survivalists −90%",
       "nombres": [
         "13 sentinels aegis rim",
         "adventure academia the fractured continent",
@@ -821,7 +820,6 @@
         "graveyard keeper",
         "gravity heroes",
         "gris neva bundle",
-        "gta trilogy sniper",
         "gun gun pixies",
         "gunbrella",
         "happys humble burger farm",
@@ -1158,7 +1156,7 @@
     },
     {
       "juego": "Shovel Knight",
-      "linea": "🟢 <b>Shovel Knight</b> — 📦 1 desde $38.990\n   🟢 Shovel Knight: Treasure Trove −9%",
+      "linea": "🟢 <b>Shovel Knight</b> — 📦 1 desde $39.720\n   🟢 Shovel Knight: Treasure Trove −8%",
       "nombres": [
         "shovel knight treasure trove"
       ],
@@ -1196,7 +1194,7 @@
     },
     {
       "juego": "Splatoon",
-      "linea": "🟢 <b>Splatoon</b> — 📦 4 desde $47.990\n   🟢 Splatoon 2",
+      "linea": "🟢 <b>Splatoon</b> — 📦 4 desde $49.990\n   🟢 Splatoon 3",
       "nombres": [
         "splatoon 2",
         "splatoon 3",
@@ -1247,7 +1245,7 @@
     },
     {
       "juego": "Story of Seasons",
-      "linea": "🟢 <b>Story of Seasons</b> — 📦 12 desde $29.990\n   🟢 STORY OF SEASONS: A Wonderful Life −22%",
+      "linea": "🟢 <b>Story of Seasons</b> — 📦 12 desde $29.990\n   🟢 Harvest Moon: Mad Dash −14%",
       "nombres": [
         "harvest moon light of hope europeo",
         "harvest moon light of hope se complete snipercl",
@@ -1432,5 +1430,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 733
+  "total": 731
 }
