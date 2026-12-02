@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 630,
+  "fisicos": 627,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-02T03:20:36Z",
+  "revision": "2026-12-02T05:18:50Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -494,7 +494,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 22 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 23 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -508,6 +508,7 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
+        "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario bros wonder meetup in bellabel park",
         "super mario odyssey",
@@ -969,10 +970,9 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 9 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends",
-        "pokemon legends z a",
         "pokemon legends za 2",
         "pokemon scarlet",
         "pokemon shield",
@@ -1025,11 +1025,10 @@
     },
     {
       "juego": "Resident Evil",
-      "linea": "🟢 <b>Resident Evil</b> — 📦 7 desde $34.000 · 🎮 5 desde US$6.89\n   🟢 Resident Evil 0 −50%",
+      "linea": "🟢 <b>Resident Evil</b> — 📦 6 desde $34.000 · 🎮 5 desde US$6.89\n   🟢 Resident Evil 0 −50%",
       "nombres": [
         "resident evil",
         "resident evil 0",
-        "resident evil 3",
         "resident evil 4",
         "resident evil 5",
         "resident evil 6",
@@ -1332,7 +1331,7 @@
     },
     {
       "juego": "Yoshi",
-      "linea": "🟠 <b>Yoshi</b> — 📦 2 desde $64.990",
+      "linea": "🟠 <b>Yoshi</b> — 📦 2 desde $70.990",
       "nombres": [
         "sw yoshi",
         "yoshi and the mysterious book"
@@ -1354,7 +1353,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 13 desde $44.990\n   🟢 The Legend of Zelda: Breath of the Wild −8%",
+      "linea": "🟢 <b>Zelda</b> — 📦 12 desde $44.990\n   🟢 The Legend of Zelda: Breath of the Wild −8%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1371,5 +1370,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 692
+  "total": 690
 }
