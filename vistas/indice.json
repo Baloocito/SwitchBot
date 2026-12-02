@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 626,
+  "fisicos": 629,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-02T13:16:44Z",
+  "revision": "2026-12-02T14:18:32Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -311,15 +311,6 @@
       "slug": "final-fantasy"
     },
     {
-      "juego": "Final Fantasy VII Rebirth",
-      "linea": "⚪ <b>Final Fantasy VII Rebirth</b> — 📦 1 desde $69.990",
-      "nombres": [
-        "final fantasy vii rebirth"
-      ],
-      "orden": 4,
-      "slug": "final-fantasy-vii-rebirth"
-    },
-    {
       "juego": "Fire Emblem",
       "linea": "🟢 <b>Fire Emblem</b> — 📦 5 desde $19.990\n   🟢 Fire Emblem Warriors: Three Hopes −27%",
       "nombres": [
@@ -382,9 +373,10 @@
     },
     {
       "juego": "Hyrule Warriors",
-      "linea": "🟢 <b>Hyrule Warriors</b> — 📦 1 desde $79.990\n   🟢 Hyrule Warriors: Age of Imprisonment",
+      "linea": "🟢 <b>Hyrule Warriors</b> — 📦 3 desde $79.990\n   🟢 Hyrule Warriors: Age of Imprisonment −32%",
       "nombres": [
-        "hyrule warriors age of imprisonment"
+        "hyrule warriors age of imprisonment",
+        "hyrule warriors definitive edition"
       ],
       "orden": 1,
       "slug": "hyrule-warriors"
@@ -414,7 +406,7 @@
     },
     {
       "juego": "Kingdom Hearts",
-      "linea": "🟢 <b>Kingdom Hearts</b> — 📦 3 desde $39.720\n   🟢 Kingdom Hearts Collection I-III (Europeo) −10%",
+      "linea": "🟢 <b>Kingdom Hearts</b> — 📦 3 desde $33.900\n   🟢 KINGDOM HEARTS Melody of Memory −15%",
       "nombres": [
         "kingdom hearts collection i iii",
         "kingdom hearts collection i iii europeo",
@@ -476,7 +468,7 @@
     },
     {
       "juego": "lollipop",
-      "linea": "🟢 <b>lollipop</b> — 📦 1 desde $69.990\n   🟢 LOLLIPOP CHAINSAW RePOP",
+      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990\n   🟢 LOLLIPOP CHAINSAW RePOP",
       "nombres": [
         "lollipop chainsaw repop"
       ],
@@ -494,7 +486,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 22 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 23 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -508,6 +500,7 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
+        "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario bros wonder meetup in bellabel park",
         "super mario odyssey",
@@ -584,7 +577,7 @@
     },
     {
       "juego": "Metroid",
-      "linea": "🟢 <b>Metroid</b> — 📦 5 desde $34.990 · 🎮 1 desde US$41.49\n   🟢 Metroid Prime 4: Beyond −29%",
+      "linea": "🟢 <b>Metroid</b> — 📦 5 desde $34.990 · 🎮 1 desde US$41.49\n   🟢 Metroid Dread −42%",
       "nombres": [
         "metroid dread",
         "metroid prime 4 beyond",
@@ -1352,7 +1345,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 12 desde $44.990\n   🟢 The Legend of Zelda: Breath of the Wild −8%",
+      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Breath of the Wild −8%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1369,5 +1362,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 689
+  "total": 694
 }
