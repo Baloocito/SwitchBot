@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-02T19:26:27Z",
+  "revision": "2026-12-02T21:17:47Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -148,7 +148,7 @@
     },
     {
       "juego": "Celeste",
-      "linea": "🟢 <b>Celeste</b> — 📦 1 desde $79.990\n   🟢 Celeste",
+      "linea": "🟢 <b>Celeste</b> — 📦 2 desde $49.990\n   🟢 Celeste",
       "nombres": [
         "celeste"
       ],
@@ -225,7 +225,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 2 desde $30.000\n   🟢 DAVE THE DIVER −18%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $49.000\n   🟢 DAVE THE DIVER −18%",
       "nombres": [
         "dave the diver"
       ],
@@ -348,6 +348,15 @@
       "slug": "final-fantasy"
     },
     {
+      "juego": "Final Fantasy VII Rebirth",
+      "linea": "⚪ <b>Final Fantasy VII Rebirth</b> — 📦 1 desde $69.990",
+      "nombres": [
+        "final fantasy vii rebirth"
+      ],
+      "orden": 4,
+      "slug": "final-fantasy-vii-rebirth"
+    },
+    {
       "juego": "Fire Emblem",
       "linea": "🟢 <b>Fire Emblem</b> — 📦 7 desde $19.990\n   🟢 Fire Emblem: Three Houses −47%",
       "nombres": [
@@ -402,7 +411,7 @@
     },
     {
       "juego": "Hollow Knight",
-      "linea": "🟢 <b>Hollow Knight</b> — 📦 4 desde $35.000\n   🟢 Hollow Knight −12%",
+      "linea": "🟢 <b>Hollow Knight</b> — 📦 5 desde $35.000\n   🟢 Hollow Knight −12%",
       "nombres": [
         "hollow knight",
         "hollow knight silksong"
@@ -530,7 +539,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 29 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 27 desde $26.000 · 🎮 1 desde US$11.34\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -547,9 +556,7 @@
         "mario vs donkey kong",
         "paper mario",
         "paper mario the origami king",
-        "paper mario the thousand year door",
         "super mario bros wonder",
-        "super mario bros wonder meetup in bellabel park",
         "super mario odyssey",
         "super mario party",
         "super mario party jamboree",
@@ -985,7 +992,7 @@
     },
     {
       "juego": "Overcooked",
-      "linea": "🟢 <b>Overcooked</b> — 📦 2 desde $44.990 · 🎮 3 desde US$1.92\n   🟢 Overcooked Special Edition −87%",
+      "linea": "🟢 <b>Overcooked</b> — 📦 2 desde $39.990 · 🎮 3 desde US$1.92\n   🟢 Overcooked Special Edition −87%",
       "nombres": [
         "overcooked 2",
         "overcooked 2 nintendo switch 2 edition",
@@ -1022,7 +1029,7 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 6 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends za 2",
         "pokemon scarlet",
@@ -1225,12 +1232,11 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $29.000 · 🎮 1 desde US$4.13\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 4 desde $29.000 · 🎮 1 desde US$4.13\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
         "star wars dark forces remaster",
-        "star wars heritage pack",
         "star wars racer and commando combo n"
       ],
       "orden": 1,
@@ -1415,7 +1421,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Tears of the Kingdom −18%",
+      "linea": "🟢 <b>Zelda</b> — 📦 13 desde $44.990\n   🟢 The Legend of Zelda: Breath of the Wild −8%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1432,5 +1438,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 734
+  "total": 733
 }
