@@ -137,6 +137,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:fd7728593d",
+        "text": "⚙️ Dead Cell Return To Castlevan… · $139.990"
+      },
+      "id": "fd7728593d",
+      "nivel": "normal",
+      "nombre": "Dead Cell Return To Castlevania Signature Ed. - Sniper",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Dead Cell Return To Castlevania Signature Ed. - Sniper</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$139.990</b> en Paris 🏪 <i>vende SNIPERCL</i>\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $139.990 (2 dic, Paris) · máximo $139.990\n   Historial recién empezando: en 7 días sabré su precio típico\n🔎 Confianza baja: una sola tienda y 1 día de historial\n🛒 <a href=\"https://www.paris.cl/dead-cell-return-to-castlevania-signature-ed-switch-sniper-MK9AQ7B3WQ.html\">Ir a comprar en Paris</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:d4b52b06cf",
         "text": "⚙️ Castlevania Anniversary Colle… · $129.990"
       },
@@ -149,5 +161,5 @@
     }
   ],
   "juego": "Castlevania",
-  "revision": "2026-12-02T14:18:32Z"
+  "revision": "2026-12-02T15:19:01Z"
 }
