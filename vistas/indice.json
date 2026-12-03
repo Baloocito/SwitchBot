@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 311,
+  "fisicos": 310,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-03T15:16:20Z",
+  "revision": "2026-12-03T16:17:51Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -186,7 +186,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -314,9 +314,10 @@
     },
     {
       "juego": "Fire Emblem",
-      "linea": "🟢 <b>Fire Emblem</b> — 📦 5 desde $19.990\n   🟢 Fire Emblem Warriors: Three Hopes −27%",
+      "linea": "🟢 <b>Fire Emblem</b> — 📦 6 desde $19.990\n   🟢 Fire Emblem Warriors: Three Hopes −27%",
       "nombres": [
         "fire emblem 30th anniversary edition sniper",
+        "fire emblem engage",
         "fire emblem fortunes weave",
         "fire emblem three hopes se collector sniper",
         "fire emblem warriors",
@@ -482,7 +483,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 22 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 21 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -496,7 +497,6 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
-        "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario odyssey",
         "super mario party",
@@ -744,7 +744,7 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $54.900\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4 −6%",
       "nombres": [
         "pikmin 3 deluxe",
         "pikmin 4",
@@ -1079,6 +1079,15 @@
       "slug": "unicorn-overlord"
     },
     {
+      "juego": "Wario",
+      "linea": "⚪ <b>Wario</b> — 📦 1 desde $39.990",
+      "nombres": [
+        "wario ware move it sniper cl"
+      ],
+      "orden": 4,
+      "slug": "wario"
+    },
+    {
       "juego": "Xenoblade",
       "linea": "🟢 <b>Xenoblade</b> — 📦 8 desde $44.990\n   🟢 Xenoblade Chronicles 2: Torna ~ The Golden Country",
       "nombres": [
@@ -1141,5 +1150,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 444
+  "total": 443
 }
