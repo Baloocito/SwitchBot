@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 311,
+  "fisicos": 308,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-03T10:18:24Z",
+  "revision": "2026-12-03T11:18:52Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -52,28 +52,28 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 5 desde $29.990\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $29.990\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
       "nombres": [
         "assassins creed 3",
-        "assassins creed shadows",
-        "assassins creed the ezio collection",
-        "assassins creed the rebel collection"
+        "assassins creed the ezio collection"
       ],
       "orden": 1,
       "slug": "assassins-creed"
     },
     {
       "juego": "Atelier",
-      "linea": "🟢 <b>Atelier</b> — 📦 9 desde $39.990\n   🟢 Atelier Lulua ~The Scion of Arland~ −10%",
+      "linea": "🟢 <b>Atelier</b> — 📦 11 desde $39.990\n   🟢 Atelier Lulua ~The Scion of Arland~ −10%",
       "nombres": [
         "atelier dusk trilogy deluxe pack",
         "atelier lulua the scion of arland",
         "atelier mysterious trilogy sniper",
         "atelier resleriana the red alchemist the white guardian",
         "atelier ryza 2 lost legends the secret fairy dx",
+        "atelier ryza 3 alchemist of the end the secret key dx",
         "atelier ryza 3 sniper",
         "atelier sophie 2 el alquimista de un sueno misterioso",
-        "atelier sophie 2 the alchemist of the mysterious dream"
+        "atelier sophie 2 the alchemist of the mysterious dream",
+        "atelier yumia the alchemist of memories the envisioned land"
       ],
       "orden": 1,
       "slug": "atelier"
@@ -133,7 +133,7 @@
     },
     {
       "juego": "Celeste",
-      "linea": "🟢 <b>Celeste</b> — 📦 1 desde $79.990\n   🟢 Celeste",
+      "linea": "🟢 <b>Celeste</b> — 📦 2 desde $49.990\n   🟢 Celeste",
       "nombres": [
         "celeste"
       ],
@@ -165,15 +165,6 @@
       "slug": "crash-spyro"
     },
     {
-      "juego": "Cuphead",
-      "linea": "⚪ <b>Cuphead</b> — 📦 1 desde $32.900",
-      "nombres": [
-        "cuphead"
-      ],
-      "orden": 4,
-      "slug": "cuphead"
-    },
-    {
       "juego": "Cyberpunk 2077",
       "linea": "🟢 <b>Cyberpunk 2077</b> — 📦 2 desde $39.990\n   🟢 VA-11 Hall-A: Cyberpunk Bartender Action",
       "nombres": [
@@ -195,7 +186,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
       "nombres": [
         "dave the diver"
       ],
@@ -235,7 +226,7 @@
     },
     {
       "juego": "Dragon Ball",
-      "linea": "🟢 <b>Dragon Ball</b> — 📦 7 desde $29.990\n   🟢 DRAGON BALL FighterZ",
+      "linea": "🟢 <b>Dragon Ball</b> — 📦 6 desde $29.990\n   🟢 DRAGON BALL FighterZ",
       "nombres": [
         "dragon ball fighterz",
         "dragon ball z kakarot",
@@ -249,11 +240,9 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 19 desde $24.990\n   🟢 DRAGON QUEST BUILDERS 2",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 Dragon Quest Builders",
       "nombres": [
-        "dragon quest",
         "dragon quest builders",
-        "dragon quest builders 2",
         "dragon quest i ii hd 2d remake",
         "dragon quest iii hd 2d remake",
         "dragon quest monsters the dark prince",
@@ -367,7 +356,7 @@
     },
     {
       "juego": "Hogwarts Legacy",
-      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 3 desde $59.990 · 🎮 2 desde US$4.66\n   🟢 Hogwarts Legacy −90%",
+      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.66\n   🟢 Hogwarts Legacy −90%",
       "nombres": [
         "hogwarts legacy"
       ],
@@ -427,13 +416,12 @@
     },
     {
       "juego": "Kirby",
-      "linea": "⚪ <b>Kirby</b> — 📦 5 desde $54.990",
+      "linea": "⚪ <b>Kirby</b> — 📦 4 desde $54.990",
       "nombres": [
         "kirby air riders",
         "kirby and the forgotten land",
         "kirby and the forgotten land star crossed world",
-        "kirby star allies",
-        "kirbys return to dream land deluxe"
+        "kirby star allies"
       ],
       "orden": 4,
       "slug": "kirby"
@@ -456,11 +444,9 @@
     },
     {
       "juego": "Like a Dragon / Yakuza",
-      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 8 desde $44.990\n   🟢 Yakuza 0",
+      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 6 desde $44.990\n   🟢 Yakuza Kiwami 2",
       "nombres": [
-        "yakuza 0",
         "yakuza 0 directora s cut",
-        "yakuza 0 directors cut",
         "yakuza kiwami",
         "yakuza kiwami 2"
       ],
@@ -496,7 +482,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 20 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 21 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -510,6 +496,7 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
+        "super mario bros wonder",
         "super mario odyssey",
         "super mario party",
         "super mario party jamboree",
@@ -619,10 +606,9 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 4 desde $34.990 · 🎮 1 desde US$5.36\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $34.990 · 🎮 1 desde US$5.36\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
-        "mortal kombat 11",
         "mortal kombat legacy kollection"
       ],
       "orden": 1,
@@ -745,8 +731,11 @@
     },
     {
       "juego": "Persona",
-      "linea": "🟢 <b>Persona</b> — 📦 1 desde $34.990\n   🟢 Persona 5 Tactica",
+      "linea": "🟢 <b>Persona</b> — 📦 5 desde $32.990\n   🟢 Persona 5 Royal −8%",
       "nombres": [
+        "persona 3 reload",
+        "persona 5 royal",
+        "persona 5 strikers",
         "persona 5 tactica"
       ],
       "orden": 1,
@@ -1008,10 +997,9 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $54.900\n   🟢 Pro Controller edición Super Smash Bros",
+      "linea": "🟢 <b>Super Smash Bros</b> — 📦 1 desde $99.990\n   🟢 Pro Controller edición Super Smash Bros",
       "nombres": [
-        "pro controller edicion super smash bros",
-        "super smash bros ultimate"
+        "pro controller edicion super smash bros"
       ],
       "orden": 1,
       "slug": "super-smash-bros"
@@ -1034,15 +1022,13 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 7 desde $29.900 · 🎮 1 desde US$1.93\n   🟢 Tales of Autumn −84%",
+      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900 · 🎮 1 desde US$1.93\n   🟢 Tales of Autumn −84%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of autumn",
         "tales of berseria remastered",
         "tales of graces f remastered",
         "tales of symphonia remastered",
-        "tales of the shire a the lord of the rings game",
-        "tales of vesperia definitive edition",
         "tales of xillia remastered"
       ],
       "orden": 1,
@@ -1060,13 +1046,15 @@
     },
     {
       "juego": "Trails / Kiseki",
-      "linea": "🟢 <b>Trails / Kiseki</b> — 📦 6 desde $59.990\n   🟢 Legend of Heroes Trails to Azure Deluxe Ed - Sniper",
+      "linea": "🟢 <b>Trails / Kiseki</b> — 📦 8 desde $59.900\n   🟢 Legend of Heroes Trails to Azure Deluxe Ed - Sniper",
       "nombres": [
         "legend of heroes trails beyond horizon deluxe eu",
         "legend of heroes trails of cold steel iii sniper",
         "legend of heroes trails to azure deluxe ed sniper",
         "the legend of heroes trails from zero trails to azure deluxe edition",
-        "the legend of nayuta boundless trails deluxe ed sniper"
+        "the legend of heroes trails to azure",
+        "the legend of nayuta boundless trails deluxe ed sniper",
+        "trails in the sky 1st chapter"
       ],
       "orden": 1,
       "slug": "trails-kiseki"
@@ -1152,5 +1140,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 449
+  "total": 442
 }
