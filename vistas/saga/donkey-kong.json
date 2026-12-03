@@ -39,18 +39,6 @@
     },
     {
       "boton": {
-        "callback_data": "a:2a63a64f48",
-        "text": "⚙️ Donkey Kong · $57.990"
-      },
-      "id": "2a63a64f48",
-      "nivel": "regular",
-      "nombre": "Donkey Kong",
-      "pct": 24.0,
-      "texto": "🟠 <b>PRECIO REGULAR</b> · −24%\n<b>Donkey Kong</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$57.990</b> en Paris 🏪 <i>vende PROGAMING</i>\n💡 Apenas 24% bajo la referencia\n   Ahorras $18.300 frente al «antes» que marca la tienda ($76.290)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $57.990 (2 dic, Paris) · máximo $57.990\n   Historial recién empezando: en 7 días sabré su precio típico\n🔎 Confianza baja: una sola tienda y 1 día de historial\n🛒 <a href=\"https://www.paris.cl/juego-donkey-kong-nintendo-switch-MKRWG1W4NT.html\">Ir a comprar en Paris</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
         "callback_data": "a:262369b89b",
         "text": "⚙️ Donkey Kong Country Returns HD · $49.990"
       },
@@ -75,5 +63,5 @@
     }
   ],
   "juego": "Donkey Kong",
-  "revision": "2026-12-03T04:17:44Z"
+  "revision": "2026-12-03T05:17:41Z"
 }
