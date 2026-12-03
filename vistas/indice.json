@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 617,
+  "fisicos": 376,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-03T07:16:42Z",
+  "revision": "2026-12-03T08:16:54Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -52,11 +52,9 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 2 desde $29.990 · 🎮 2 desde US$9.92\n   🟢 Assassin’s Creed: The Rebel Collection −63%",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 2 desde $29.990\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
       "nombres": [
-        "assassins creed shadows",
-        "assassins creed the ezio collection",
-        "assassins creed the rebel collection"
+        "assassins creed the ezio collection"
       ],
       "orden": 1,
       "slug": "assassins-creed"
@@ -177,14 +175,10 @@
     },
     {
       "juego": "Danganronpa",
-      "linea": "🟢 <b>Danganronpa</b> — 📦 3 desde $54.990 · 🎮 4 desde US$1.93\n   🟢 Danganronpa: Trigger Happy Havoc Anniversary Edition −79%",
+      "linea": "🟢 <b>Danganronpa</b> — 📦 3 desde $54.990\n   🟢 Danganronpa 2x2",
       "nombres": [
-        "danganronpa 2 goodbye despair anniversary edition",
         "danganronpa 2x2",
-        "danganronpa decadence",
-        "danganronpa s ultimate summer camp",
-        "danganronpa trigger happy havoc anniversary edition",
-        "danganronpa v3 killing harmony anniversary edition"
+        "danganronpa decadence"
       ],
       "orden": 1,
       "slug": "danganronpa"
@@ -209,7 +203,7 @@
     },
     {
       "juego": "Donkey Kong",
-      "linea": "🟢 <b>Donkey Kong</b> — 📦 4 desde $44.000 · 🎮 1 desde US$41.32\n   🟢 Donkey Kong Bananza −8%",
+      "linea": "🟢 <b>Donkey Kong</b> — 📦 4 desde $44.000\n   🟢 Donkey Kong Bananza −8%",
       "nombres": [
         "donkey kong bananza",
         "donkey kong country returns hd",
@@ -220,12 +214,11 @@
     },
     {
       "juego": "Doom",
-      "linea": "🟢 <b>Doom</b> — 📦 4 desde $44.990 · 🎮 2 desde US$3.69\n   🟢 DOOM −80%",
+      "linea": "🟢 <b>Doom</b> — 📦 4 desde $44.990\n   🟢 DOOM 64",
       "nombres": [
         "doom",
         "doom 64",
-        "doom doom ii",
-        "my next life as a villainess all routes lead to doom pirates of the disturbance"
+        "doom doom ii"
       ],
       "orden": 1,
       "slug": "doom"
@@ -263,10 +256,9 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $19.000 · 🎮 2 desde US$26.75\n   🟢 EA SPORTS FC 27 −50%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $19.000\n   🟢 EA SPORTS FC 26 −5%",
       "nombres": [
-        "ea sports fc 26",
-        "ea sports fc 27"
+        "ea sports fc 26"
       ],
       "orden": 1,
       "slug": "ea-sports-fc"
@@ -363,7 +355,7 @@
     },
     {
       "juego": "Hogwarts Legacy",
-      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 3 desde $59.990 · 🎮 2 desde US$4.66\n   🟢 Hogwarts Legacy −90%",
+      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.66\n   🟢 Hogwarts Legacy −90%",
       "nombres": [
         "hogwarts legacy"
       ],
@@ -403,9 +395,8 @@
     },
     {
       "juego": "Katamari",
-      "linea": "🟢 <b>Katamari</b> — 📦 2 desde $34.990 · 🎮 3 desde US$5.59\n   🟢 Katamari Damacy REROLL −75%",
+      "linea": "🟢 <b>Katamari</b> — 📦 2 desde $34.990\n   🟢 Once Upon A KATAMARI",
       "nombres": [
-        "katamari damacy reroll",
         "once upon a katamari",
         "we love katamari reroll royal reverie"
       ],
@@ -424,11 +415,10 @@
     },
     {
       "juego": "Kirby",
-      "linea": "🟢 <b>Kirby</b> — 📦 5 desde $54.990 · 🎮 2 desde US$41.32\n   🟢 Kirby Air Riders −9%",
+      "linea": "🟢 <b>Kirby</b> — 📦 5 desde $54.990\n   🟢 Kirby Air Riders −9%",
       "nombres": [
         "kirby air riders",
         "kirby and the forgotten land",
-        "kirby and the forgotten land nintendo switch 2 edition star crossed world",
         "kirby and the forgotten land star crossed world",
         "kirby star allies",
         "kirbys return to dream land deluxe"
@@ -438,12 +428,11 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $19.000 · 🎮 5 desde US$2.82\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $19.000 · 🎮 4 desde US$2.82\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego city undercover",
         "lego dc super villains",
         "lego harry potter collection",
-        "lego horizon adventures",
         "lego jurassic world",
         "lego the incredibles",
         "lego worlds",
@@ -493,7 +482,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 21 desde $26.000 · 🎮 1 desde US$11.41\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 21 desde $26.000\n   🟢 Mario + Rabbids Kingdom Battle −48%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -582,7 +571,7 @@
     },
     {
       "juego": "Metroid",
-      "linea": "🟢 <b>Metroid</b> — 📦 5 desde $34.990 · 🎮 1 desde US$41.32\n   🟢 Metroid Dread",
+      "linea": "🟢 <b>Metroid</b> — 📦 5 desde $34.990\n   🟢 Metroid Dread",
       "nombres": [
         "metroid dread",
         "metroid prime 4 beyond",
@@ -628,7 +617,7 @@
     },
     {
       "juego": "Naruto",
-      "linea": "🟢 <b>Naruto</b> — 📦 2 desde $26.000 · 🎮 1 desde US$12.44\n   🟢 NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 ROAD TO BORUTO −60%",
+      "linea": "🟢 <b>Naruto</b> — 📦 2 desde $26.000\n   🟢 NARUTO SHIPPUDEN: Ultimate Ninja Storm Trilogy −35%",
       "nombres": [
         "naruto shippuden ultimate ninja storm 4 road to boruto",
         "naruto shippuden ultimate ninja storm trilogy"
@@ -658,7 +647,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 2 desde $34.990 · 🎮 1 desde US$8.77\n   🟢 OKAMI HD −50%",
+      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990 · 🎮 1 desde US$8.77\n   🟢 OKAMI HD −50%",
       "nombres": [
         "okami hd"
       ],
@@ -667,9 +656,8 @@
     },
     {
       "juego": "One Piece",
-      "linea": "🟢 <b>One Piece</b> — 🎮 3 desde US$5.09\n   🟢 ONE PIECE ODYSSEY DELUXE EDITION −80%",
+      "linea": "🟢 <b>One Piece</b> — 🎮 2 desde US$5.09\n   🟢 Pirate Anime Quest: One Girls' Journey, A Piece of Island Love −60%",
       "nombres": [
-        "one piece odyssey deluxe edition",
         "pirate anime quest one boys journey a piece of island love",
         "pirate anime quest one girls journey a piece of island love"
       ],
@@ -678,254 +666,59 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $19.000 · 🎮 241 desde US$1.93\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $19.000 · 🎮 44 desde US$1.93\n   🟢 The Survivalists −90%",
       "nombres": [
-        "13 sentinels aegis rim",
-        "adventure academia the fractured continent",
-        "ai the somnium files",
-        "ai the somnium files nirvana initiative",
         "amber isle",
-        "anonymous code",
-        "anonymous code digital deluxe edition",
-        "ape out",
-        "archetype arcadia",
         "assassins creed shadows",
-        "bakeru",
-        "ball x pit",
-        "ball x pit nintendo switch 2 edition",
         "batora lost haven",
         "before we leave",
-        "black skylands",
         "blasphemous 2",
         "blasphemous blasphemous 2 bundle",
-        "boomerang x",
         "bpm bullets per minute",
         "bravery and greed",
-        "burnout paradise remastered",
-        "call of cthulhu",
-        "card shark",
-        "celestia chain of fate",
-        "chaos child",
-        "chaos head noah",
-        "chaos head noah chaos child double pack",
-        "chicken police paint it red",
-        "ciel fledge a daughter raising simulator",
-        "class of heroes 1 2 complete edition",
-        "class of heroes 2g remaster edition",
-        "class of heroes anniversary edition",
-        "clustertruck",
         "coffee talk",
         "conscript",
-        "cook serve delicious",
-        "cook serve delicious 2",
-        "cook serve delicious 2 3 bundle",
-        "crash bandicoot quadrilogy bundle",
-        "crystar",
-        "curse of the dead gods",
-        "dark scrolls",
-        "dark souls remastered",
         "date everything",
-        "deadly premonition 2 a blessing in disguise",
-        "demon slayer kimetsu no yaiba sweep the board",
-        "despots game",
         "devil may cry",
         "devil may cry 2",
         "devil may cry 3 special edition",
-        "die after sunset",
-        "digimon survive",
-        "digimon world next order",
-        "disc room",
-        "disney dreamlight valley",
-        "disney dreamlight valley nintendo switch 2 edition",
-        "doom anthology",
         "dorfromantik",
         "dragon ball sparking zero",
         "dragon ball xenoverse 2 for nintendo switch",
         "dragons dogma dark arisen",
-        "dropsy",
-        "dusk diver",
-        "ea sports madden nfl 27",
-        "enter x exit the gungeon",
         "epic chef",
-        "etrian odyssey origins collection",
-        "ever 17 never 7 double pack",
-        "ever 17 the out of infinity",
-        "expeditions a mudrunner game",
-        "fae farm",
-        "fashion dreamer",
         "fatal frame ii crimson butterfly remake",
         "fatal frame mask of the lunar eclipse",
-        "fe",
-        "fitness circuit",
-        "forestrike",
-        "free lives collection",
-        "gal gun 2",
-        "gal gun double peace",
-        "gal gun returns",
-        "gato roboto",
-        "giana sisters twisted dreams owltimate edition",
         "going under",
         "golf with your friends",
-        "graveyard keeper",
-        "gravity heroes",
-        "gris neva bundle",
-        "gun gun pixies",
-        "gunbrella",
-        "happys humble burger farm",
         "headbangers rhythm royale",
-        "heave ho",
-        "hell warders",
-        "hello engineer",
-        "hello neighbor",
-        "hello neighbor 2",
-        "hello neighbor hide and seek",
-        "hellpoint",
-        "heretic hexen",
-        "invisible inc nintendo switch edition",
         "it takes two",
-        "justice sucks",
-        "kamiwaza way of the thief",
-        "katana kami a way of the samurai story",
-        "kill it with fire",
         "killer frequency",
         "king of seas",
-        "kingdom eighties",
-        "kingdom heritage bundle",
-        "kingdom new lands",
-        "klonoa phantasy reverie series",
-        "kotodama the 7 mysteries of fujisawa",
-        "labyrinth legend",
-        "lair land story",
-        "little nightmares i ii bundle",
-        "lost in random",
-        "lunark",
-        "made in abyss binary star falling into darkness",
-        "mark of the ninja remastered",
-        "mayhem in single valley",
-        "mcpixel 3",
         "mega man battle network legacy collection",
-        "mlb the show 26",
-        "monopoly madness",
         "monster hunter stories collection",
         "moving out",
         "moving out moving out 2 bundle",
-        "mr driller drillland",
-        "mudrunner american wilds",
-        "my time at portia",
-        "mysims cozy bundle",
-        "namco museum archives vol 1",
         "narita boy",
-        "natsu mon 20th century summer kid",
-        "need for speed hot pursuit remastered",
-        "never 7 the end of infinity",
         "nice day for fishing",
-        "nippon marathon",
-        "no sleep for kaname date from ai the somnium files",
-        "oddballers",
-        "one hand clapping",
-        "one two combo bundle punch club franchise",
-        "othercide",
-        "our world is ended",
-        "pac man world re pac",
-        "party hard 2",
-        "persona collection",
-        "pixeljunk monsters 2",
-        "plants vs zombies battle for neighborville complete edition",
-        "plants vs zombies replanted",
-        "platago super platform game maker",
-        "prince of persia new era bundle",
-        "prinny presents nis classics volume 2 makai kingdom reclaimed and rebound zhp unlosing ranger vs darkdeath evilman",
-        "punch club",
-        "punch club 2 fast forward",
-        "quake quake ii enhanced bundle",
-        "quantum replica",
-        "quickspot",
-        "raging loop",
-        "raiden iii x mikado maniax",
-        "razed",
-        "re zero starting life in another world the prophecy of the throne",
-        "reigns complete set",
-        "rhythm sprout",
-        "river city girls",
-        "robotics notes dash",
-        "robotics notes elite",
         "rogue heroes ruins of tasos",
         "romance of the three kingdoms 8 remake",
-        "root letter last answer",
-        "rpg maker with",
-        "rwby arrowfell",
-        "scott pilgrim vs the world the game complete edition",
-        "secret neighbor",
-        "shinobi art of vengeance",
         "ship of fools",
-        "shiren the wanderer the tower of fortune and the dice of fate",
-        "shuten order",
-        "shuten order digital deluxe edition",
-        "shuten order nintendo switch 2 edition",
-        "slay the spire",
-        "snk heroines tag team frenzy",
-        "speedrunners",
-        "spyro crash remastered game bundle",
-        "steamworld build dig bundle",
-        "steamworld heist complete bundle",
-        "steamworld heist ii steamworld build bundle",
-        "steamworld heist ultimate edition",
-        "streets of rogue",
         "suikoden i ii hd remaster for nintendo switch 2 gate rune and dunan unification wars",
         "suikoden i ii hd remaster gate rune and dunan unification wars",
-        "super mega baseball 4",
-        "super monkey ball banana blitz hd",
-        "super monkey ball banana rumble",
-        "super street racer",
-        "supermarket shriek",
-        "sword art online alicization lycoris",
-        "sword art online fatal bullet complete edition",
-        "sword art online hollow realization deluxe edition",
         "sworn",
-        "taiko no tatsujin rhythm festival deluxe edition",
         "taxi chaos eu",
         "tchia",
         "team sonic racing",
-        "tears of avia",
         "tengoku struggle strayside",
-        "the cruel king and the great hero",
-        "the dragoness command of the flame",
-        "the elder scrolls v skyrim",
-        "the elder scrolls v skyrim anniversary edition fallout 4 anniversary edition bundle",
-        "the final station",
         "the king of fighters xiii global match",
         "the knight witch",
-        "the legend of heroes trails through daybreak ii",
-        "the legend of legacy hd remastered",
-        "the legend of nayuta boundless trails",
-        "the plane effect",
-        "the quintessential quintuplets double pack",
-        "the quintessential quintuplets five memories spent with you",
-        "the quintessential quintuplets memories of a quintessential summer",
         "the serpent rogue",
         "the survivalists",
         "this war of mine complete edition",
-        "tinykin",
-        "tokyo school life",
-        "tony hawks pro skater 1 4 deluxe edition bundle",
-        "townsmen a kingdom rebuilt",
-        "trash sailors",
-        "undungeon",
-        "unravel two",
-        "valiant hearts coming home",
-        "valiant hearts the great war",
-        "valkyria chronicles 4",
-        "valthirian arc hero school story",
-        "valthirian arc hero school story 2",
-        "virtua fighter 5 r e v o world stage 30th anniversary edition",
-        "vitamin connection",
         "wall world 2",
-        "warborn",
-        "warhammer 40 000 boltgun",
         "worms w m d",
-        "yakuza kiwami yakuza kiwami 2 bundle",
-        "yokus island express",
-        "yu no a girl who chants love at the bound of this world"
+        "yokus island express"
       ],
       "orden": 1,
       "slug": "otros-juegos"
@@ -944,11 +737,9 @@
     },
     {
       "juego": "Persona",
-      "linea": "🟢 <b>Persona</b> — 📦 5 desde $32.990 · 🎮 4 desde US$8.50\n   🟢 Persona 5 Strikers −50%",
+      "linea": "🟢 <b>Persona</b> — 📦 5 desde $32.990\n   🟢 Persona 5 Royal −8%",
       "nombres": [
-        "persona 3 portable",
         "persona 3 reload",
-        "persona 4 golden",
         "persona 5 royal",
         "persona 5 strikers",
         "persona 5 tactica"
@@ -982,11 +773,10 @@
     },
     {
       "juego": "Pokémon Mystery Dungeon / Snap",
-      "linea": "🟢 <b>Pokémon Mystery Dungeon / Snap</b> — 📦 2 desde $49.990 · 🎮 1 desde US$17.55\n   🟢 Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island −50%",
+      "linea": "🟢 <b>Pokémon Mystery Dungeon / Snap</b> — 📦 2 desde $49.990\n   🟢 Chocobo's Mystery Dungeon EVERY BUDDY!",
       "nombres": [
         "chocobos mystery dungeon every buddy",
-        "new pokemon snap",
-        "shiren the wanderer the mystery dungeon of serpentcoil island"
+        "new pokemon snap"
       ],
       "orden": 1,
       "slug": "pokemon-mystery-dungeon-snap"
@@ -1078,10 +868,8 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$8.60\n   🟢 Shantae and the Pirate's Curse −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
       "nombres": [
-        "shantae and the pirates curse",
-        "shantae and the seven sirens",
         "shantae half genie hero",
         "shantae half genie hero ultimate edition"
       ],
@@ -1090,7 +878,7 @@
     },
     {
       "juego": "Shin Megami Tensei",
-      "linea": "🟢 <b>Shin Megami Tensei</b> — 📦 6 desde $19.990 · 🎮 1 desde US$15.77\n   🟢 Shin Megami Tensei V: Vengeance −70%",
+      "linea": "🟢 <b>Shin Megami Tensei</b> — 📦 6 desde $19.990\n   🟢 Shin Megami Tensei III Nocturne HD Remaster",
       "nombres": [
         "shin megami tensei iii nocturne hd remaster",
         "shin megami tensei v fall of man premium edition con detalles",
@@ -1111,20 +899,16 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 9 desde $28.000 · 🎮 5 desde US$2.01\n   🟢 SONIC X SHADOW GENERATIONS −75%",
+      "linea": "🟢 <b>Sonic</b> — 📦 9 desde $28.000\n   🟢 Sonic Frontiers - Definitive Edition −42%",
       "nombres": [
-        "sega ages sonic the hedgehog",
         "sonic classic collection",
-        "sonic colors ultimate",
         "sonic double pack",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
         "sonic modern collection",
         "sonic racing crossworlds",
-        "sonic superstars",
-        "sonic x shadow generations",
-        "team sonic racing"
+        "sonic superstars"
       ],
       "orden": 1,
       "slug": "sonic"
@@ -1151,7 +935,7 @@
     },
     {
       "juego": "Split Fiction / It Takes Two",
-      "linea": "🟢 <b>Split Fiction / It Takes Two</b> — 📦 2 desde $39.990 · 🎮 2 desde US$23.26\n   🟢 Split Fiction −40%",
+      "linea": "🟢 <b>Split Fiction / It Takes Two</b> — 📦 2 desde $39.990\n   🟢 It Takes Two",
       "nombres": [
         "it takes two",
         "split fiction"
@@ -1244,15 +1028,13 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $24.000 · 🎮 3 desde US$1.93\n   🟢 Tales of Autumn −84%",
+      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $24.000 · 🎮 1 desde US$1.93\n   🟢 Tales of Autumn −84%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of autumn",
         "tales of berseria remastered",
         "tales of graces f remastered",
-        "tales of kenzera zau",
         "tales of symphonia remastered",
-        "tales of the orient the rising sun",
         "tales of xillia remastered"
       ],
       "orden": 1,
@@ -1294,22 +1076,21 @@
     },
     {
       "juego": "Unicorn Overlord",
-      "linea": "🟢 <b>Unicorn Overlord</b> — 📦 1 desde $39.990 · 🎮 1 desde US$16.08\n   🟢 Unicorn Overlord −70%",
+      "linea": "⚪ <b>Unicorn Overlord</b> — 📦 1 desde $39.990",
       "nombres": [
         "unicorn overlord"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "unicorn-overlord"
     },
     {
       "juego": "Xenoblade",
-      "linea": "🟢 <b>Xenoblade</b> — 📦 8 desde $44.990 · 🎮 2 desde US$41.32\n   🟢 Xenoblade Chronicles 2: Torna ~ The Golden Country",
+      "linea": "🟢 <b>Xenoblade</b> — 📦 8 desde $44.990\n   🟢 Xenoblade Chronicles 2: Torna ~ The Golden Country",
       "nombres": [
         "xenoblade chronicles 2",
         "xenoblade chronicles 2 torna the golden country",
         "xenoblade chronicles 3",
         "xenoblade chronicles definitive edition",
-        "xenoblade chronicles definitive edition nintendo switch 2 edition",
         "xenoblade chroonicles 2"
       ],
       "orden": 1,
@@ -1336,7 +1117,7 @@
     },
     {
       "juego": "Ys",
-      "linea": "🟢 <b>Ys</b> — 📦 4 desde $54.990 · 🎮 1 desde US$34.02\n   🟢 Ys Ix: Monstrom Nox - Pact Edition - Sniper",
+      "linea": "🟢 <b>Ys</b> — 📦 4 desde $54.990\n   🟢 Ys Ix: Monstrom Nox - Pact Edition - Sniper",
       "nombres": [
         "ys ix monstrom nox pact edition sniper",
         "ys ix monstrum nox",
@@ -1365,5 +1146,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 688
+  "total": 447
 }
