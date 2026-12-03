@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 309,
+  "fisicos": 311,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-03T13:16:59Z",
+  "revision": "2026-12-03T14:16:01Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -52,10 +52,11 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $29.990\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 4 desde $29.990\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
       "nombres": [
         "assassins creed 3",
-        "assassins creed the ezio collection"
+        "assassins creed the ezio collection",
+        "assassins creed the rebel collection"
       ],
       "orden": 1,
       "slug": "assassins-creed"
@@ -77,6 +78,15 @@
       ],
       "orden": 1,
       "slug": "atelier"
+    },
+    {
+      "juego": "Batman",
+      "linea": "⚪ <b>Batman</b> — 📦 1 desde $69.900",
+      "nombres": [
+        "lego batman legacy of the dark knight"
+      ],
+      "orden": 4,
+      "slug": "batman"
     },
     {
       "juego": "Bayonetta",
@@ -240,7 +250,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 Dragon Quest Builders",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 Dragon Quest Builders",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -1140,5 +1150,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 440
+  "total": 443
 }
