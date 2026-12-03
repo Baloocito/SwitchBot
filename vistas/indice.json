@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 314,
+  "fisicos": 316,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-03T20:16:58Z",
+  "revision": "2026-12-03T21:17:03Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -201,6 +201,15 @@
       ],
       "orden": 1,
       "slug": "dead-cells"
+    },
+    {
+      "juego": "Digimon Story Time Stranger",
+      "linea": "⚪ <b>Digimon Story Time Stranger</b> — 📦 1 desde $74.990",
+      "nombres": [
+        "digimon story time stranger"
+      ],
+      "orden": 4,
+      "slug": "digimon-story-time-stranger"
     },
     {
       "juego": "Donkey Kong",
@@ -483,7 +492,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 20 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 23 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -497,6 +506,9 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
+        "paper mario the thousand year door",
+        "super mario bros wonder",
+        "super mario galaxy 2",
         "super mario odyssey",
         "super mario party",
         "super mario party jamboree",
@@ -751,9 +763,10 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $54.900\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4 −6%",
       "nombres": [
         "pikmin 3 deluxe",
+        "pikmin 4",
         "pikmin 4 dandori academy"
       ],
       "orden": 1,
@@ -1139,7 +1152,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 13 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −7%",
+      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −7%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1157,5 +1170,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 449
+  "total": 455
 }
