@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 640,
+  "fisicos": 643,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-03T03:17:48Z",
+  "revision": "2026-12-03T04:17:44Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -102,7 +102,7 @@
     },
     {
       "juego": "Borderlands",
-      "linea": "🟢 <b>Borderlands</b> — 📦 2 desde $24.990\n   🟢 Borderlands 3 Ultimate Edition",
+      "linea": "🟢 <b>Borderlands</b> — 📦 3 desde $24.990\n   🟢 Borderlands 3 Ultimate Edition",
       "nombres": [
         "borderlands 3 ch plays",
         "borderlands 3 ultimate edition"
@@ -225,7 +225,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $49.000\n   🟢 DAVE THE DIVER −18%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 2 desde $30.000\n   🟢 DAVE THE DIVER −18%",
       "nombres": [
         "dave the diver"
       ],
@@ -539,7 +539,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 27 desde $26.000 · 🎮 1 desde US$11.41\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 28 desde $26.000 · 🎮 1 desde US$11.41\n   🟢 MARIO + RABBIDS SPARKS OF HOPE −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -556,6 +556,7 @@
         "mario vs donkey kong",
         "paper mario",
         "paper mario the origami king",
+        "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario odyssey",
         "super mario party",
@@ -1437,5 +1438,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 731
+  "total": 734
 }
