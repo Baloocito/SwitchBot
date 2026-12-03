@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 649,
+  "fisicos": 640,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-03T02:16:36Z",
+  "revision": "2026-12-03T03:17:48Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -42,7 +42,7 @@
     },
     {
       "juego": "Animal Crossing",
-      "linea": "🟢 <b>Animal Crossing</b> — 📦 3 desde $37.990\n   🟢 Animal Crossing: New Horizons −8%",
+      "linea": "🟢 <b>Animal Crossing</b> — 📦 3 desde $54.990\n   🟢 Animal Crossing: New Horizons −8%",
       "nombres": [
         "animal crossing new horizons",
         "joypad color verde azul de animal crossing"
@@ -102,7 +102,7 @@
     },
     {
       "juego": "Borderlands",
-      "linea": "🟢 <b>Borderlands</b> — 📦 3 desde $24.990\n   🟢 Borderlands 3 Ultimate Edition",
+      "linea": "🟢 <b>Borderlands</b> — 📦 2 desde $24.990\n   🟢 Borderlands 3 Ultimate Edition",
       "nombres": [
         "borderlands 3 ch plays",
         "borderlands 3 ultimate edition"
@@ -500,7 +500,7 @@
     },
     {
       "juego": "Like a Dragon / Yakuza",
-      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 6 desde $42.000\n   🟢 Yakuza Kiwami −28%",
+      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 6 desde $42.000\n   🟢 Yakuza Kiwami −16%",
       "nombres": [
         "yakuza 0 directora s cut",
         "yakuza kiwami",
@@ -1163,11 +1163,11 @@
     },
     {
       "juego": "Shovel Knight",
-      "linea": "🟢 <b>Shovel Knight</b> — 📦 1 desde $39.720\n   🟢 Shovel Knight: Treasure Trove −8%",
+      "linea": "🟠 <b>Shovel Knight</b> — 📦 1 desde $39.720",
       "nombres": [
         "shovel knight treasure trove"
       ],
-      "orden": 1,
+      "orden": 3,
       "slug": "shovel-knight"
     },
     {
@@ -1231,12 +1231,11 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $29.000 · 🎮 1 desde US$4.11\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 4 desde $29.000 · 🎮 1 desde US$4.11\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
         "star wars dark forces remaster",
-        "star wars heritage pack",
         "star wars racer and commando combo n"
       ],
       "orden": 1,
@@ -1438,5 +1437,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 733
+  "total": 731
 }

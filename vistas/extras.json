@@ -102,9 +102,9 @@
       "marca": "redragon",
       "min_hist": 32990.0,
       "nombre": "Audífono Gamer Lamia H320",
-      "pct": 0,
+      "pct": 0.0,
       "precio": 32990.0,
-      "ref_tipo": null,
+      "ref_tipo": "tipico",
       "tienda": "Falabella",
       "url": "https://www.falabella.com/falabella-cl/product/14701302/Audifono-Gamer-Lamia-H320-Redragon"
     },
@@ -240,6 +240,24 @@
           "precio": 49990.0,
           "tarjeta": null,
           "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/17187842/Blacksharkv2-X-Wired-Gaming-Headset-Razer"
+        }
+      ],
+      "marca": "razer",
+      "min_hist": 49990.0,
+      "nombre": "Blacksharkv2 X Wired Gaming Headset",
+      "pct": 0.0,
+      "precio": 49990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/17187842/Blacksharkv2-X-Wired-Gaming-Headset-Razer"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 49990.0,
+          "tarjeta": null,
+          "tienda": "Falabella",
           "url": "https://www.falabella.com/falabella-cl/product/17292988/Audifono-Headset-Redragon-H510-Rgb-Zeus-X"
         }
       ],
@@ -287,6 +305,24 @@
       "ref_tipo": "tipico",
       "tienda": "Sniper",
       "url": "https://sniper.cl/products/headset-turtle-beach-ear-force-recon-60p-sniper-game"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 54990.0,
+          "tarjeta": 52990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/17186837/audifono-wired-gaming-headset-g335-logitech"
+        }
+      ],
+      "marca": "logitech g",
+      "min_hist": 54990.0,
+      "nombre": "Audífono Wired Gaming Headset G335",
+      "pct": 0.0,
+      "precio": 54990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/17186837/audifono-wired-gaming-headset-g335-logitech"
     },
     {
       "avisos": [
@@ -345,24 +381,6 @@
     {
       "avisos": [
         {
-          "precio": 59990.0,
-          "tarjeta": 54990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/80801277/audifonos-over-ear-inzone-h3-mdr-g300-negro-sony"
-        }
-      ],
-      "marca": "sony",
-      "min_hist": 59990.0,
-      "nombre": "Audífonos Over-Ear Inzone H3 Mdr G300 Negro",
-      "pct": 0,
-      "precio": 59990.0,
-      "ref_tipo": null,
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/80801277/audifonos-over-ear-inzone-h3-mdr-g300-negro-sony"
-    },
-    {
-      "avisos": [
-        {
           "precio": 60990.0,
           "tarjeta": null,
           "tienda": "Falabella",
@@ -377,6 +395,42 @@
       "ref_tipo": "tipico",
       "tienda": "Falabella",
       "url": "https://www.falabella.com/falabella-cl/product/80748506/audifonos-gaming-negro-hyperx-cloud-iii"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 74990.0,
+          "tarjeta": 67990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80716017/audifono-gamer-g321-logitech"
+        }
+      ],
+      "marca": "logitech g",
+      "min_hist": 74990.0,
+      "nombre": "Audífono Gamer G321",
+      "pct": 0.0,
+      "precio": 74990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/80716017/audifono-gamer-g321-logitech"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 79990.0,
+          "tarjeta": null,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80801277/audifonos-over-ear-inzone-h3-mdr-g300-negro-sony"
+        }
+      ],
+      "marca": "sony",
+      "min_hist": 59990.0,
+      "nombre": "Audífonos Over-Ear Inzone H3 Mdr G300 Negro",
+      "pct": 0,
+      "precio": 79990.0,
+      "ref_tipo": null,
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/80801277/audifonos-over-ear-inzone-h3-mdr-g300-negro-sony"
     },
     {
       "avisos": [
@@ -560,6 +614,23 @@
     {
       "avisos": [
         {
+          "precio": 579990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 579990.0,
+      "modelo": "Switch 2",
+      "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
+      "pct": 13.4,
+      "precio": 579990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
+    },
+    {
+      "avisos": [
+        {
           "precio": 589990.0,
           "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
@@ -578,23 +649,6 @@
       "precio": 589990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 599990.0,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 579990.0,
-      "modelo": "Switch 2",
-      "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
-      "pct": 10.4,
-      "precio": 599990.0,
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
     },
     {
       "avisos": [
@@ -868,7 +922,7 @@
       "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
     }
   ],
-  "revision": "2026-12-03T02:16:36Z",
+  "revision": "2026-12-03T03:17:48Z",
   "seguimientos": [
     {
       "avisos": [
@@ -887,7 +941,7 @@
       ],
       "item": "Redragon Zeus",
       "min_hist": 41700,
-      "nombre": "Audífono Headset H510P RGB Zeus X Pink",
+      "nombre": "Audífono Headset H510 Rgb Zeus X",
       "precio": 43990.0,
       "tarjeta": null,
       "tienda": "Bestmart",
