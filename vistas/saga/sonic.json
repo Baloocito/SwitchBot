@@ -74,6 +74,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:136b7c7bdd",
+        "text": "⚙️ SONIC FORCES · $22.900"
+      },
+      "id": "136b7c7bdd",
+      "nivel": "normal",
+      "nombre": "SONIC FORCES",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>SONIC FORCES</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$22.900</b> en TodoJuegos\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $20.000 (27 oct, TodoJuegos) · típico $22.900 · máximo $22.900\n   ██████████████████████▁▁▁▁▁▁▁▁  últimos 30 días\n🎮 Digital: US$14.29 ≈ $14.701 en 🇧🇷 Brasil\n   ➜ El digital es $8.199 más barato, pero no se puede revender\n📅 Mismo precio que antes de Black Friday eShop ($22.900): el descuento no es real\n⚠️ TodoJuegos subió este juego de $20.000 a $22.900 la semana antes del evento: ojo con el «descuento»\n📦 <b>Se está agotando</b>: estaba en 3 tiendas, hoy en 1\n🔎 Confianza media: 1 tienda y 46 días de historial\n🛒 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Sonic-Forces/?ref=buscador\">Ir a comprar en TodoJuegos</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:8d57c4a39b",
         "text": "⚙️ Sonic Frontiers - Definitive … S2 · $54.900"
       },
@@ -110,5 +122,5 @@
     }
   ],
   "juego": "Sonic",
-  "revision": "2026-12-03T16:17:51Z"
+  "revision": "2026-12-03T17:25:16Z"
 }
