@@ -4608,6 +4608,21 @@
     },
     {
       "boton": {
+        "callback_data": "a:77d0bfefa6",
+        "text": "⚙️ Metroid Prime 4: Beyond S2 · $59.990"
+      },
+      "id": "77d0bfefa6",
+      "juego": "Metroid",
+      "nivel": "regular",
+      "nombre": "Metroid Prime 4: Beyond",
+      "orden": 3,
+      "pct": 9.1,
+      "precio": 59990.0,
+      "texto": "🟠 <b>PRECIO REGULAR</b> · −9%\n<b>Metroid Prime 4: Beyond</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$59.990</b> en Falabella\n💡 Apenas 9% bajo la referencia\n   Ahorras $6.000 frente a su precio típico ($65.990)\n🏷️ La tienda marca «antes $82.990» (−28%)\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://www.falabella.com/falabella-cl/product/80659272/juego-switch-2-metroid-prime-4-nintendo\">$59.990 Falabella</a>\n   🥈 <a href=\"https://8-bits.cl/products/metroid-prime-4-beyond-nintendo-switch-2\">$69.990 8 Bits</a> (+$10.000)\n📈 Mínimo $49.990 (24 nov, Falabella) · típico $61.990 · máximo $69.990\n   █████▅▅▅▅▅▅▅▅█▅▅▅▅▅▅▁▁▁▁▁▁▁▁▁▅  últimos 30 días\n🎮 Digital: US$69.76 ≈ $71.766 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $11.776 y además se puede revender\n📅 Antes de Black Friday eShop estaba a $69.990: hoy está 14% más barato de verdad\n⚠️ Falabella subió este juego de $61.990 a $74.990 la semana antes del evento: ojo con el «descuento»\n💼 <b>Margen</b>: la otra tienda lo vende a $69.990 → ~$10.000 (14%) de diferencia\n🔎 Confianza media: 2 tiendas y 53 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/80659272/juego-switch-2-metroid-prime-4-nintendo\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:7b02474c57",
         "text": "⚙️ Mortal Kombat: Legacy Kollect… · $49.900"
       },
@@ -4697,5 +4712,5 @@
       "tipo": "fisico"
     }
   ],
-  "revision": "2026-12-03T12:18:51Z"
+  "revision": "2026-12-03T13:16:59Z"
 }
