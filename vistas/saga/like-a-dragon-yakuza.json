@@ -2,6 +2,18 @@
   "items": [
     {
       "boton": {
+        "callback_data": "a:1f1170f70b",
+        "text": "⚙️ Yakuza 0 S2 · $69.990"
+      },
+      "id": "1f1170f70b",
+      "nivel": "compra",
+      "nombre": "Yakuza 0",
+      "pct": 0,
+      "texto": "🟢 <b>COMPRA YA</b>\n<b>Yakuza 0</b>\n🕹️ Switch 2 · 📦 Físico · Like a Dragon / Yakuza\n💰 <b>$69.990</b> en Falabella 🏪 <i>vende Tienda Retrogamers</i>\n💡 Es el precio más bajo que he visto\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $69.990 (11 nov, Falabella) · típico $69.990 · máximo $69.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 23 días\n📅 Mismo precio que antes de Black Friday eShop ($69.990): el descuento no es real\n🔎 Confianza media: 1 tienda y 23 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/159905061/yakuza-0-nintendo-switch-2\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:3d54c161b7",
         "text": "⚙️ Yakuza Kiwami 2 S2 · $44.990"
       },
@@ -50,6 +62,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:19df41bc0a",
+        "text": "⚙️ Yakuza 0 Director's Cut S2 · $59.990"
+      },
+      "id": "19df41bc0a",
+      "nivel": "normal",
+      "nombre": "Yakuza 0 Director's Cut",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Yakuza 0 Director's Cut</b>\n🕹️ Switch 2 · 📦 Físico · Like a Dragon / Yakuza\n💰 <b>$59.990</b> en 8 Bits\n💡 Está a su precio de siempre\n🏬 <b>Comparación (4 tiendas)</b>\n   🥇 <a href=\"https://8-bits.cl/products/yakuza-0-director-s-cut-nintendo-switch-2\">$59.990 8 Bits</a>\n   🥈 <a href=\"https://www.paris.cl/yakuza-0-director-s-cut-nintendo-switch-2-MKQQDQ10HY.html\">$64.990 Paris</a> 🏪 Tienda RetroGamers (+$5.000)\n   🥉 <a href=\"https://www.falabella.com/falabella-cl/product/160545017/yakuza-0-directors-cut-switch\">$69.990 Falabella</a> 🏪 Kaiojuegos (+$10.000)\n   ▫️ <a href=\"https://megagames.cl/producto/switch/juegos-nsw/yakuza-0-directors-cut-nsw2/\">$74.990 MegaGames</a> (+$15.000)\n📈 Mínimo $51.990 (12 nov, Lider) · típico $59.990 · máximo $59.990\n   ████▂▂▂▂▁█████████████████████  últimos 30 días\n🎮 Digital: US$40.63 ≈ $41.798 en 🇨🇱 Chile\n   ➜ El digital es $18.192 más barato, pero no se puede revender\n📅 Mismo precio que antes de Black Friday eShop ($59.990): el descuento no es real\n💼 <b>Margen</b>: la otra tienda lo vende a $74.990 → ~$15.000 (20%) de diferencia\n🔎 Confianza alta: 4 tiendas y 51 días de historial\n🛒 <a href=\"https://8-bits.cl/products/yakuza-0-director-s-cut-nintendo-switch-2\">Ir a comprar en 8 Bits</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:5257865872",
         "text": "⚙️ Yakuza Kiwami 2 S2 · $49.900"
       },
@@ -74,5 +98,5 @@
     }
   ],
   "juego": "Like a Dragon / Yakuza",
-  "revision": "2026-12-03T09:16:56Z"
+  "revision": "2026-12-03T10:18:24Z"
 }
