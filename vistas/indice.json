@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 316,
+  "fisicos": 319,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-03T21:17:03Z",
+  "revision": "2026-12-03T22:16:57Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -52,9 +52,8 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $29.990\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 2 desde $29.990\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
       "nombres": [
-        "assassins creed 3",
         "assassins creed the ezio collection"
       ],
       "orden": 1,
@@ -249,7 +248,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 Dragon Quest Builders",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 DRAGON QUEST VII Reimagined −7%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -492,7 +491,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 23 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 21 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -506,9 +505,7 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
-        "paper mario the thousand year door",
         "super mario bros wonder",
-        "super mario galaxy 2",
         "super mario odyssey",
         "super mario party",
         "super mario party jamboree",
@@ -604,7 +601,7 @@
     },
     {
       "juego": "Monster Hunter",
-      "linea": "🟢 <b>Monster Hunter</b> — 📦 9 desde $17.990 · 🎮 3 desde US$9.15\n   🟢 Monster Hunter Stories 2: Wings of Ruin −75%",
+      "linea": "🟢 <b>Monster Hunter</b> — 📦 10 desde $17.990 · 🎮 3 desde US$9.15\n   🟢 Monster Hunter Stories 2: Wings of Ruin −75%",
       "nombres": [
         "monster hunter generations ultimate",
         "monster hunter rise",
@@ -677,7 +674,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 2 desde $29.990 · 🎮 52 desde US$1.93\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 2 desde $29.990 · 🎮 55 desde US$1.93\n   🟢 The Survivalists −90%",
       "nombres": [
         "amber isle",
         "batora lost haven",
@@ -689,6 +686,7 @@
         "coffee talk",
         "conscript",
         "cricket through the ages",
+        "crossing souls",
         "date everything",
         "devil may cry",
         "devil may cry 2",
@@ -701,10 +699,12 @@
         "going under",
         "golf with your friends",
         "headbangers rhythm royale",
+        "i hate running backwards",
         "karmazoo",
         "killer frequency",
         "king of seas",
         "mega man battle network legacy collection",
+        "minit",
         "monster hunter stories collection",
         "mother russia bleeds",
         "moving out",
@@ -1108,7 +1108,7 @@
     },
     {
       "juego": "Xenoblade",
-      "linea": "🟢 <b>Xenoblade</b> — 📦 8 desde $39.990\n   🟢 Xenoblade Chronicles 2: Torna ~ The Golden Country",
+      "linea": "🟢 <b>Xenoblade</b> — 📦 8 desde $34.990\n   🟢 Xenoblade Chronicles 2: Torna ~ The Golden Country",
       "nombres": [
         "xenoblade chronicles 2",
         "xenoblade chronicles 2 torna the golden country",
@@ -1170,5 +1170,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 455
+  "total": 456
 }
