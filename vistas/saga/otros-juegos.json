@@ -301,19 +301,6 @@
     },
     {
       "boton": {
-        "callback_data": "a:339c77b7c4",
-        "text": "⚙️ Olija · US$1.93"
-      },
-      "con_fisico": false,
-      "id": "339c77b7c4",
-      "nivel": "compra",
-      "nombre": "Olija",
-      "pct": 76.1,
-      "texto": "🟢 <b>COMPRA YA</b> · −76%\n<b>Olija</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$1.93</b> ≈ $1.986 en 🇨🇱 Chile\n   Precio en la tienda: $1.990 CLP\n💡 Oferta de −76% en la eShop\n🏷️ Normal US$8.07 → ahorras US$6.14 · ⏳ termina el 21 dic (en 18 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/olija-switch/\">US$1.93</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/olija-switch/\">US$1.96</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/olija-switch/\">US$1.99</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/olija-switch/\">US$2.15</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/olija-switch/\">US$2.15</a>\n   El más caro: 🇨🇴 US$2.50\n📈 Mínimo US$1.93 (3 dic en 🇨🇱 Chile)\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/olija-switch/\">Ver en la eShop de Chile</a>",
-      "tipo": "digital"
-    },
-    {
-      "boton": {
         "callback_data": "a:133e38a343",
         "text": "⚙️ I Hate Running Backwards · US$1.93"
       },
@@ -323,6 +310,19 @@
       "nombre": "I Hate Running Backwards",
       "pct": 76.1,
       "texto": "🟢 <b>COMPRA YA</b> · −76%\n<b>I Hate Running Backwards</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$1.93</b> ≈ $1.986 en 🇨🇱 Chile\n   Precio en la tienda: $1.990 CLP\n💡 Oferta de −76% en la eShop\n🏷️ Normal US$8.07 → ahorras US$6.14 · ⏳ termina el 21 dic (en 18 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/i-hate-running-backwards-switch/\">US$1.93</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/i-hate-running-backwards-switch/\">US$1.96</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/i-hate-running-backwards-switch/\">US$1.99</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/i-hate-running-backwards-switch/\">US$2.15</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/i-hate-running-backwards-switch/\">US$2.15</a>\n   El más caro: 🇨🇴 US$2.50\n📈 Mínimo US$1.93 (3 dic en 🇨🇱 Chile)\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/i-hate-running-backwards-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
+        "callback_data": "a:339c77b7c4",
+        "text": "⚙️ Olija · US$1.93"
+      },
+      "con_fisico": false,
+      "id": "339c77b7c4",
+      "nivel": "compra",
+      "nombre": "Olija",
+      "pct": 76.1,
+      "texto": "🟢 <b>COMPRA YA</b> · −76%\n<b>Olija</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$1.93</b> ≈ $1.986 en 🇨🇱 Chile\n   Precio en la tienda: $1.990 CLP\n💡 Oferta de −76% en la eShop\n🏷️ Normal US$8.07 → ahorras US$6.14 · ⏳ termina el 21 dic (en 18 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/olija-switch/\">US$1.93</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/olija-switch/\">US$1.96</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/olija-switch/\">US$1.99</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/olija-switch/\">US$2.15</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/olija-switch/\">US$2.15</a>\n   El más caro: 🇨🇴 US$2.50\n📈 Mínimo US$1.93 (3 dic en 🇨🇱 Chile)\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/olija-switch/\">Ver en la eShop de Chile</a>",
       "tipo": "digital"
     },
     {
@@ -374,7 +374,7 @@
       "nivel": "compra",
       "nombre": "Blasphemous 2",
       "pct": 75.0,
-      "texto": "🟢 <b>COMPRA YA</b> · −75%\n<b>Blasphemous 2</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$5.38</b> ≈ $5.535 en 🇵🇪 Perú\n   Precio en la tienda: S/18,73 PEN\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$21.53 → ahorras US$16.15 · ⏳ termina el 8 dic (en 5 días)\n🌎 <b>Por país</b>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/blasphemous-2-switch/\">US$5.38</a> ← el más barato\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/blasphemous-2-switch/\">US$5.75</a>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/blasphemous-2-switch/\">US$5.81</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/blasphemous-2-switch/\">US$6.84</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/blasphemous-2-switch/\">US$7.15</a>\n   El más caro: 🇨🇴 US$25.41\n📦 Físico: $54.990 en Sniper → el digital te ahorra $49.455\n📈 Mínimo US$5.38 (26 nov en 🇵🇪 Perú)\n   ▅▅▅███▆▆▅▅▄▂▂▁▂▃▂▂▁▁▁  últimos 21 días\n🛒 <a href=\"https://www.nintendo.com/es-pe/store/products/blasphemous-2-switch/\">Ver en la eShop de Perú</a>",
+      "texto": "🟢 <b>COMPRA YA</b> · −75%\n<b>Blasphemous 2</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$5.38</b> ≈ $5.535 en 🇵🇪 Perú\n   Precio en la tienda: S/18,73 PEN\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$21.53 → ahorras US$16.15 · ⏳ termina el 8 dic (en 5 días)\n🌎 <b>Por país</b>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/blasphemous-2-switch/\">US$5.38</a> ← el más barato\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/blasphemous-2-switch/\">US$5.75</a>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/blasphemous-2-switch/\">US$5.81</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/blasphemous-2-switch/\">US$6.84</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/blasphemous-2-switch/\">US$7.15</a>\n   El más caro: 🇨🇴 US$25.41\n📦 Físico: $54.990 en Paris → el digital te ahorra $49.455\n📈 Mínimo US$5.38 (26 nov en 🇵🇪 Perú)\n   ▅▅▅███▆▆▅▅▄▂▂▁▂▃▂▂▁▁▁  últimos 21 días\n🛒 <a href=\"https://www.nintendo.com/es-pe/store/products/blasphemous-2-switch/\">Ver en la eShop de Perú</a>",
       "tipo": "digital"
     },
     {
@@ -542,7 +542,7 @@
       "nivel": "compra",
       "nombre": "Taxi Chaos - Eu",
       "pct": 60.0,
-      "texto": "🟢 <b>COMPRA YA</b> · −60%\n<b>Taxi Chaos - Eu</b>\n🕹️ Switch 1 · 📦 Físico · 🔍 Otros juegos\n💰 <b>$29.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n   Ahorras $45.000 frente a su precio típico ($74.990)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $29.990 (11 nov, Sniper) · típico $52.490 · máximo $78.990\n   ███████▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁  últimos 30 días\n📅 Antes de Black Friday eShop estaba a $75.990: hoy está 61% más barato de verdad\n🔎 Confianza media: 1 tienda y 46 días de historial\n🛒 <a href=\"https://sniper.cl/products/taxi-chaos-nintendo-switch-eu\">Ir a comprar en Sniper</a>",
+      "texto": "🟢 <b>COMPRA YA</b> · −60%\n<b>Taxi Chaos - Eu</b>\n🕹️ Switch 1 · 📦 Físico · 🔍 Otros juegos\n💰 <b>$29.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n   Ahorras $45.000 frente a su precio típico ($74.990)\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://sniper.cl/products/taxi-chaos-nintendo-switch-eu\">$29.990 Sniper</a>\n   🥈 <a href=\"https://www.falabella.com/falabella-cl/product/159909320/taxi-chaos-nintendo-switch-eu\">$34.990 Falabella</a> 🏪 Sniper (+$5.000)\n📈 Mínimo $29.990 (11 nov, Sniper) · típico $52.490 · máximo $78.990\n   ███████▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁  últimos 30 días\n📅 Antes de Black Friday eShop estaba a $75.990: hoy está 61% más barato de verdad\n🔎 Confianza media: 2 tiendas y 46 días de historial\n🛒 <a href=\"https://sniper.cl/products/taxi-chaos-nintendo-switch-eu\">Ir a comprar en Sniper</a>",
       "tipo": "fisico"
     },
     {
@@ -741,5 +741,5 @@
     }
   ],
   "juego": "🔍 Otros juegos",
-  "revision": "2026-12-03T22:16:57Z"
+  "revision": "2026-12-03T23:17:17Z"
 }
