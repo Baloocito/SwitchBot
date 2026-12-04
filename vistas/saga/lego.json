@@ -10,7 +10,7 @@
       "nivel": "compra",
       "nombre": "The LEGO Movie 2 Videogame",
       "pct": 90.0,
-      "texto": "🟢 <b>COMPRA YA</b> · −90%\n<b>The LEGO Movie 2 Videogame</b>\n🕹️ Switch 1 · 🎮 Digital (eShop)\n💰 <b>US$3.24</b> ≈ $3.310 en 🇨🇱 Chile\n   Precio en la tienda: $3.310 CLP\n💡 Oferta de −90% en la eShop\n🏷️ Normal US$32.40 → ahorras US$29.16 · ⏳ termina el 31 dic (en 27 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/the-lego-movie-2-videogame-switch/\">US$3.24</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/the-lego-movie-2-videogame-switch/\">US$3.50</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/the-lego-movie-2-videogame-switch/\">US$3.56</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/the-lego-movie-2-videogame-switch/\">US$3.99</a>\n   🇨🇴 <a href=\"https://www.nintendo.com/es-co/store/products/the-lego-movie-2-videogame-switch/\">US$4.32</a>\n   El más caro: 🇲🇽 US$5.44\n📦 Físico: $29.990 en 8 Bits → el digital te ahorra $26.680\n📈 Mínimo US$3.20 (1 dic en 🇨🇱 Chile)\n   ██████████████████████████▁▁▁▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/the-lego-movie-2-videogame-switch/\">Ver en la eShop de Chile</a>",
+      "texto": "🟢 <b>COMPRA YA</b> · −90%\n<b>The LEGO Movie 2 Videogame</b>\n🕹️ Switch 1 · 🎮 Digital (eShop)\n💰 <b>US$3.24</b> ≈ $3.310 en 🇨🇱 Chile\n   Precio en la tienda: $3.310 CLP\n💡 Oferta de −90% en la eShop\n🏷️ Normal US$32.40 → ahorras US$29.16 · ⏳ termina el 31 dic (en 27 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/the-lego-movie-2-videogame-switch/\">US$3.24</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/the-lego-movie-2-videogame-switch/\">US$3.50</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/the-lego-movie-2-videogame-switch/\">US$3.56</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/the-lego-movie-2-videogame-switch/\">US$3.99</a>\n   🇨🇴 <a href=\"https://www.nintendo.com/es-co/store/products/the-lego-movie-2-videogame-switch/\">US$4.32</a>\n   El más caro: 🇲🇽 US$5.44\n📦 Físico: $29.450 en Sniper → el digital te ahorra $26.140\n📈 Mínimo US$3.20 (1 dic en 🇨🇱 Chile)\n   ██████████████████████████▁▁▁▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/the-lego-movie-2-videogame-switch/\">Ver en la eShop de Chile</a>",
       "tipo": "digital"
     },
     {
@@ -41,6 +41,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:c044b8d6ab",
+        "text": "⚙️ The LEGO Movie 2 Videogame · $29.450"
+      },
+      "id": "c044b8d6ab",
+      "nivel": "compra",
+      "nombre": "The LEGO Movie 2 Videogame",
+      "pct": 1.8,
+      "texto": "🟢 <b>COMPRA YA</b>\n<b>The LEGO Movie 2 Videogame</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$29.450</b> en Sniper\n💡 Es el precio más bajo que he visto\n   Ahorras $540 frente a su precio típico ($29.990)\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://sniper.cl/products/lego-movie-2-switch-sniper\">$29.450 Sniper</a>\n   🥈 <a href=\"https://8-bits.cl/products/the-lego-movie-2-videogame-nsw\">$29.990 8 Bits</a> (+$540)\n📈 Mínimo $29.450 (4 dic, Sniper) · típico $29.990 · máximo $29.990\n   █████████████████████████████▁  últimos 30 días\n🎮 Digital: US$3.24 ≈ $3.310 en 🇨🇱 Chile (−90%)\n   ➜ El digital es $26.140 más barato, pero no se puede revender\n🔎 Confianza media: 2 tiendas y 52 días de historial\n🛒 <a href=\"https://sniper.cl/products/lego-movie-2-switch-sniper\">Ir a comprar en Sniper</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:412960c9aa",
         "text": "⚙️ Nintendo Lego Horizon Aventur… · $49.990"
       },
@@ -61,18 +73,6 @@
       "nombre": "LEGO The Incredibles",
       "pct": 0,
       "texto": "🟢 <b>COMPRA YA</b>\n<b>LEGO The Incredibles</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$39.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $39.990 (19 oct, Falabella) · típico $39.990 · máximo $39.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$46.99 ≈ $48.001 en 🇨🇱 Chile\n   ➜ El físico te ahorra $8.011 y además se puede revender\n🔎 Confianza media: 1 tienda y 47 días de historial\n🛒 <a href=\"https://sniper.cl/products/lego-the-incredibles-switch-sniper\">Ir a comprar en Sniper</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
-        "callback_data": "a:c044b8d6ab",
-        "text": "⚙️ The LEGO Movie 2 Videogame · $29.990"
-      },
-      "id": "c044b8d6ab",
-      "nivel": "compra",
-      "nombre": "The LEGO Movie 2 Videogame",
-      "pct": 0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>The LEGO Movie 2 Videogame</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$29.990</b> en 8 Bits\n💡 Es el precio más bajo que he visto\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $29.990 (14 oct, 8 Bits) · típico $29.990 · máximo $29.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$3.24 ≈ $3.310 en 🇨🇱 Chile (−90%)\n   ➜ El digital es $26.680 más barato, pero no se puede revender\n🔎 Confianza media: 1 tienda y 52 días de historial\n🛒 <a href=\"https://8-bits.cl/products/the-lego-movie-2-videogame-nsw\">Ir a comprar en 8 Bits</a>",
       "tipo": "fisico"
     },
     {
@@ -102,6 +102,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:784ef5f3e3",
+        "text": "⚙️ LEGO Harry Potter Collection · $44.990"
+      },
+      "id": "784ef5f3e3",
+      "nivel": "normal",
+      "nombre": "LEGO Harry Potter Collection",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>LEGO Harry Potter Collection</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$44.990</b> en Sniper\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $44.990 (19 oct, Sniper) · máximo $44.990\n   ▄▄▄  últimos 3 días\n🎮 Digital: US$18.11 ≈ $18.500 en 🇨🇱 Chile\n   ➜ El digital es $26.490 más barato, pero no se puede revender\n🔎 Confianza baja: una sola tienda y 3 días de historial\n🛒 <a href=\"https://sniper.cl/products/lego-harry-potter-collection-switch-sniper\">Ir a comprar en Sniper</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:fdb55e430a",
         "text": "⚙️ LEGO Worlds · $29.990"
       },
@@ -114,5 +126,5 @@
     }
   ],
   "juego": "LEGO",
-  "revision": "2026-12-04T14:17:11Z"
+  "revision": "2026-12-04T20:18:13Z"
 }
