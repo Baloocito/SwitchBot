@@ -62,6 +62,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:957b9771e6",
+        "text": "⚙️ The Legend of Zelda: Ocarina … S2 · $119.990"
+      },
+      "id": "957b9771e6",
+      "nivel": "regular",
+      "nombre": "The Legend of Zelda: Ocarina of Time",
+      "pct": 7.7,
+      "texto": "🟠 <b>PRECIO REGULAR</b> · −8%\n<b>The Legend of Zelda: Ocarina of Time (eur)</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$119.990</b> en Falabella 🏪 <i>vende Mathogames</i>\n💡 Apenas 8% bajo la referencia\n   Ahorras $10.000 frente al «antes» que marca la tienda ($129.990)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $119.990 (30 nov, Falabella) · máximo $119.990\n   ▄▄  últimos 2 días\n🎮 Digital: US$58.74 ≈ $60.004 en 🇧🇷 Brasil\n   ➜ El digital es $59.986 más barato, pero no se puede revender\n🔎 Confianza baja: una sola tienda y 2 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/160488387/the-legend-of-zelda-ocarina-of-time-sw2-foil-metalizado-eur\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:176ba7b1e3",
         "text": "⚙️ Adventure Pack Legend Of Zeld… · $44.990"
       },
@@ -158,5 +170,5 @@
     }
   ],
   "juego": "Zelda",
-  "revision": "2026-12-04T08:17:46Z"
+  "revision": "2026-12-04T14:17:11Z"
 }

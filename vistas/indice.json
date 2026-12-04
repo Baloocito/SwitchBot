@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 2,
+    "Lider": 3,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 311,
+  "fisicos": 313,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-04T08:17:46Z",
+  "revision": "2026-12-04T14:17:11Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -261,7 +261,7 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $21.990\n   🟢 EA SPORTS FC 26 −56%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
       "nombres": [
         "ea sports fc 26"
       ],
@@ -758,9 +758,10 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 6 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends za 2",
+        "pokemon pokopia",
         "pokemon scarlet",
         "pokemon shield",
         "pokemon sword",
@@ -1135,7 +1136,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 13 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −7%",
+      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −7%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1153,5 +1154,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 448
+  "total": 450
 }
