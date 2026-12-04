@@ -10,7 +10,7 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 318,
+  "fisicos": 320,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -18,7 +18,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-03T23:17:17Z",
+  "revision": "2026-12-04T00:17:19Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -79,6 +79,15 @@
       "slug": "atelier"
     },
     {
+      "juego": "Batman",
+      "linea": "🟢 <b>Batman</b> — 📦 1 desde $49.990\n   🟢 Batman: Arkham Trilogy - Sniper",
+      "nombres": [
+        "batman arkham trilogy sniper"
+      ],
+      "orden": 1,
+      "slug": "batman"
+    },
+    {
       "juego": "Bayonetta",
       "linea": "🟢 <b>Bayonetta</b> — 📦 4 desde $39.990\n   🟢 Bayonetta 3",
       "nombres": [
@@ -120,7 +129,7 @@
     },
     {
       "juego": "Castlevania",
-      "linea": "🟢 <b>Castlevania</b> — 📦 9 desde $44.900 · 🎮 3 desde US$5.44\n   🟢 Castlevania Anniversary Collection −60%",
+      "linea": "🟢 <b>Castlevania</b> — 📦 9 desde $44.900 · 🎮 3 desde US$5.48\n   🟢 Castlevania Anniversary Collection −60%",
       "nombres": [
         "castlevania advance collection",
         "castlevania anniversary collection",
@@ -195,7 +204,7 @@
     },
     {
       "juego": "Dead Cells",
-      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$8.94\n   🟢 Dead Cells −50%",
+      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$8.90\n   🟢 Dead Cells −50%",
       "nombres": [
         "dead cells"
       ],
@@ -346,7 +355,7 @@
     },
     {
       "juego": "Hades",
-      "linea": "🟢 <b>Hades</b> — 📦 2 desde $44.990 · 🎮 1 desde US$9.76\n   🟢 Garden of the Greek Gods: Zeus, Poseidon &amp; Hades Love Story −60%",
+      "linea": "🟢 <b>Hades</b> — 📦 2 desde $44.990 · 🎮 1 desde US$9.82\n   🟢 Garden of the Greek Gods: Zeus, Poseidon &amp; Hades Love Story −60%",
       "nombres": [
         "garden of the greek gods zeus poseidon hades love story",
         "hades",
@@ -366,7 +375,7 @@
     },
     {
       "juego": "Hogwarts Legacy",
-      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.66\n   🟢 Hogwarts Legacy −90%",
+      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.70\n   🟢 Hogwarts Legacy −90%",
       "nombres": [
         "hogwarts legacy"
       ],
@@ -438,7 +447,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 6 desde $22.900 · 🎮 4 desde US$2.82\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 6 desde $22.900 · 🎮 4 desde US$2.84\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego brawls",
         "lego city undercover",
@@ -537,7 +546,7 @@
     },
     {
       "juego": "Marvel",
-      "linea": "🟢 <b>Marvel</b> — 📦 1 desde $39.990 · 🎮 1 desde US$4.37\n   🟢 LEGO Marvel Super Heroes −85%",
+      "linea": "🟢 <b>Marvel</b> — 📦 1 desde $39.990 · 🎮 1 desde US$4.40\n   🟢 LEGO Marvel Super Heroes −85%",
       "nombres": [
         "lego marvel super heroes",
         "marvel vs capcom fighting collection arcade classics"
@@ -547,7 +556,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 5 desde $34.900 · 🎮 3 desde US$5.90\n   🟢 Mega Man Zero/ZX Legacy Collection −67%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 5 desde $34.900 · 🎮 3 desde US$5.88\n   🟢 Mega Man Zero/ZX Legacy Collection −67%",
       "nombres": [
         "mega man 11",
         "mega man legacy collection",
@@ -603,7 +612,7 @@
     },
     {
       "juego": "Monster Hunter",
-      "linea": "🟢 <b>Monster Hunter</b> — 📦 10 desde $17.990 · 🎮 3 desde US$9.15\n   🟢 Monster Hunter Stories 2: Wings of Ruin −75%",
+      "linea": "🟢 <b>Monster Hunter</b> — 📦 10 desde $17.990 · 🎮 3 desde US$9.21\n   🟢 Monster Hunter Stories 2: Wings of Ruin −75%",
       "nombres": [
         "monster hunter generations ultimate",
         "monster hunter rise",
@@ -617,7 +626,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $34.990 · 🎮 1 desde US$5.36\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $34.990 · 🎮 1 desde US$5.33\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat legacy kollection"
@@ -657,7 +666,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990 · 🎮 1 desde US$8.77\n   🟢 OKAMI HD −50%",
+      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990 · 🎮 1 desde US$8.83\n   🟢 OKAMI HD −50%",
       "nombres": [
         "okami hd"
       ],
@@ -666,7 +675,7 @@
     },
     {
       "juego": "One Piece",
-      "linea": "🟢 <b>One Piece</b> — 🎮 2 desde US$5.09\n   🟢 Pirate Anime Quest: One Girls' Journey, A Piece of Island Love −60%",
+      "linea": "🟢 <b>One Piece</b> — 🎮 2 desde US$5.06\n   🟢 Pirate Anime Quest: One Girls' Journey, A Piece of Island Love −60%",
       "nombres": [
         "pirate anime quest one boys journey a piece of island love",
         "pirate anime quest one girls journey a piece of island love"
@@ -676,7 +685,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 2 desde $29.990 · 🎮 55 desde US$1.93\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 2 desde $29.990 · 🎮 55 desde US$1.95\n   🟢 The Survivalists −90%",
       "nombres": [
         "amber isle",
         "batora lost haven",
@@ -741,7 +750,7 @@
     },
     {
       "juego": "Overcooked",
-      "linea": "🟢 <b>Overcooked</b> — 📦 2 desde $44.990 · 🎮 3 desde US$1.93\n   🟢 Overcooked Special Edition −87%",
+      "linea": "🟢 <b>Overcooked</b> — 📦 2 desde $44.990 · 🎮 3 desde US$1.95\n   🟢 Overcooked Special Edition −87%",
       "nombres": [
         "overcooked 2",
         "overcooked 2 nintendo switch 2 edition",
@@ -829,7 +838,7 @@
     },
     {
       "juego": "Resident Evil",
-      "linea": "🟢 <b>Resident Evil</b> — 📦 6 desde $39.900 · 🎮 5 desde US$6.94\n   🟢 Resident Evil 0 −50%",
+      "linea": "🟢 <b>Resident Evil</b> — 📦 6 desde $39.900 · 🎮 5 desde US$6.99\n   🟢 Resident Evil 0 −50%",
       "nombres": [
         "resident evil",
         "resident evil 0",
@@ -970,7 +979,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 4 desde $34.990 · 🎮 1 desde US$4.11\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 4 desde $34.990 · 🎮 1 desde US$4.09\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1044,7 +1053,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900 · 🎮 1 desde US$1.93\n   🟢 Tales of Autumn −84%",
+      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900 · 🎮 1 desde US$1.95\n   🟢 Tales of Autumn −84%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of autumn",
@@ -1172,5 +1181,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 458
+  "total": 459
 }
