@@ -1,17 +1,12 @@
 {
-  "evento": {
-    "desde": "2026-11-19",
-    "hasta": "2026-12-03",
-    "nombre": "Black Friday eShop",
-    "nota": "fechas estimadas según 2025"
-  },
+  "evento": null,
   "fallos": {
-    "Lider": 1,
+    "Lider": 2,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 319,
+  "fisicos": 311,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -19,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-04T02:16:26Z",
+  "revision": "2026-12-04T08:17:46Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -294,7 +289,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990\n   🟢 FINAL FANTASY IX −23%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990\n   🟢 FINAL FANTASY IX −22%",
       "nombres": [
         "crisis core final fantasy vii reunion",
         "final fantasy",
@@ -346,9 +341,8 @@
     },
     {
       "juego": "Hades",
-      "linea": "🟢 <b>Hades</b> — 📦 2 desde $44.990 · 🎮 1 desde US$9.82\n   🟢 Garden of the Greek Gods: Zeus, Poseidon &amp; Hades Love Story −60%",
+      "linea": "🟢 <b>Hades</b> — 📦 2 desde $44.990\n   🟢 Hades II",
       "nombres": [
-        "garden of the greek gods zeus poseidon hades love story",
         "hades",
         "hades ii"
       ],
@@ -602,7 +596,7 @@
     },
     {
       "juego": "Monster Hunter",
-      "linea": "🟢 <b>Monster Hunter</b> — 📦 10 desde $17.990 · 🎮 3 desde US$9.21\n   🟢 Monster Hunter Stories 2: Wings of Ruin −75%",
+      "linea": "🟢 <b>Monster Hunter</b> — 📦 10 desde $17.990 · 🎮 2 desde US$9.21\n   🟢 Monster Hunter Stories 2: Wings of Ruin −75%",
       "nombres": [
         "monster hunter generations ultimate",
         "monster hunter rise",
@@ -664,18 +658,8 @@
       "slug": "okami"
     },
     {
-      "juego": "One Piece",
-      "linea": "🟢 <b>One Piece</b> — 🎮 2 desde US$5.06\n   🟢 Pirate Anime Quest: One Girls' Journey, A Piece of Island Love −60%",
-      "nombres": [
-        "pirate anime quest one boys journey a piece of island love",
-        "pirate anime quest one girls journey a piece of island love"
-      ],
-      "orden": 1,
-      "slug": "one-piece"
-    },
-    {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 2 desde $29.990 · 🎮 55 desde US$1.95\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 1 desde $34.990 · 🎮 55 desde US$1.95\n   🟢 The Survivalists −90%",
       "nombres": [
         "amber isle",
         "batora lost haven",
@@ -723,7 +707,6 @@
         "suikoden i ii hd remaster for nintendo switch 2 gate rune and dunan unification wars",
         "suikoden i ii hd remaster gate rune and dunan unification wars",
         "sworn",
-        "taxi chaos eu",
         "tchia",
         "tengoku struggle strayside",
         "the king of fighters xiii global match",
@@ -883,9 +866,8 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
+      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
       "nombres": [
-        "shantae half genie hero",
         "shantae half genie hero ultimate edition"
       ],
       "orden": 1,
@@ -1122,7 +1104,7 @@
     },
     {
       "juego": "Xenoblade X",
-      "linea": "🟢 <b>Xenoblade X</b> — 📦 3 desde $54.900\n   🟢 Xenoblade Chronicles X: Definitive Edition",
+      "linea": "🟢 <b>Xenoblade X</b> — 📦 2 desde $54.900\n   🟢 Xenoblade Chronicles X: Definitive Edition",
       "nombres": [
         "xenoblade chronicles x definitive edition"
       ],
@@ -1153,7 +1135,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −7%",
+      "linea": "🟢 <b>Zelda</b> — 📦 13 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −7%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1171,5 +1153,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 456
+  "total": 448
 }
