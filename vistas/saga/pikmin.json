@@ -26,18 +26,6 @@
     },
     {
       "boton": {
-        "callback_data": "a:a803f45c4b",
-        "text": "⚙️ Pikmin 1 · $52.990"
-      },
-      "id": "a803f45c4b",
-      "nivel": "normal",
-      "nombre": "Pikmin 1",
-      "pct": 0,
-      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Pikmin 1</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$52.990</b> en Paris 🏪 <i>vende RIVERTEC</i>\n💡 Está a su precio de siempre\n🏷️ La tienda dice «antes $69.990», pero las demás lo venden cerca de $54.900: ese descuento está inflado\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://www.paris.cl/pikmin-1-2-nintendo-switch-MK2XYCZJMO.html\">$52.990 Paris</a> 🏪 RIVERTEC\n   🥈 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Pikmin-1-2/?ref=buscador\">$54.900 TodoJuegos</a> (+$1.910)\n📈 Mínimo $50.000 (26 nov, TodoJuegos) · típico $52.990 · máximo $52.990\n   ████████████████████▁▁▁▁▁▁▁▁██  últimos 30 días\n🎮 Digital: US$28.10 ≈ $28.891 en 🇨🇦 Canadá\n   ➜ El digital es $24.099 más barato, pero no se puede revender\n🔎 Confianza media: 2 tiendas y 53 días de historial\n🛒 <a href=\"https://www.paris.cl/pikmin-1-2-nintendo-switch-MK2XYCZJMO.html\">Ir a comprar en Paris</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
         "callback_data": "a:74440b4669",
         "text": "⚙️ Pikmin 3 Deluxe · $54.900"
       },
@@ -47,8 +35,20 @@
       "pct": 0,
       "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Pikmin 3 Deluxe</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$54.900</b> en TodoJuegos\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $49.000 (27 oct, TodoJuegos) · típico $54.900 · máximo $81.990\n   ████████████████████▁▁▁▁▁▁▁▁██  últimos 30 días\n🎮 Digital: US$58.09 ≈ $59.725 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $4.825 y además se puede revender\n🔎 Confianza media: 1 tienda y 53 días de historial\n🛒 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Pikmin-3-Deluxe/?ref=buscador\">Ir a comprar en TodoJuegos</a>",
       "tipo": "fisico"
+    },
+    {
+      "boton": {
+        "callback_data": "a:f41172de29",
+        "text": "⚙️ Pikmin 4 · $54.900"
+      },
+      "id": "f41172de29",
+      "nivel": "normal",
+      "nombre": "Pikmin 4",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Pikmin 4</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$54.900</b> en TodoJuegos\n💡 Está a su precio de siempre\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Pikmin-4/?ref=buscador\">$54.900 TodoJuegos</a>\n   🥈 <a href=\"https://www.falabella.com/falabella-cl/product/160830389/pikmin-4-nintendo-switch/160830390\">$69.990 Falabella</a> (+$15.090)\n📈 Mínimo $49.000 (27 oct, TodoJuegos) · típico $54.900 · máximo $56.990\n   ████████████████████▁▁▁▁▁▁▁▁██  últimos 30 días\n🎮 Digital: US$58.09 ≈ $59.725 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $4.825 y además se puede revender\n💼 <b>Margen</b>: la otra tienda lo vende a $69.990 → ~$15.090 (22%) de diferencia\n🔎 Confianza media: 2 tiendas y 53 días de historial\n🛒 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Pikmin-4/?ref=buscador\">Ir a comprar en TodoJuegos</a>",
+      "tipo": "fisico"
     }
   ],
   "juego": "Pikmin",
-  "revision": "2026-12-05T08:19:16Z"
+  "revision": "2026-12-05T14:29:46Z"
 }

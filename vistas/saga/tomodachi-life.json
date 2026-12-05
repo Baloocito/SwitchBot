@@ -14,6 +14,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:ecb21910f3",
+        "text": "⚙️ TOMODACHI LIFE: UNA VIDA DE E… · $89.980"
+      },
+      "id": "ecb21910f3",
+      "nivel": "normal",
+      "nombre": "TOMODACHI LIFE: UNA VIDA DE ENSUEÑO /",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>TOMODACHI LIFE: UNA VIDA DE ENSUEÑO /</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$89.980</b> en Falabella 🏪 <i>vende Surfnet Store</i>\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $89.980 (5 dic, Falabella) · máximo $89.980\n   Historial recién empezando: en 7 días sabré su precio típico\n🔎 Confianza baja: una sola tienda y 1 día de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/157702256/tomodachi-life-una-vida-de-ensueno-nintendo-switch\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:36618ec1d1",
         "text": "⚙️ Tomodachi Life · $92.990"
       },
@@ -26,5 +38,5 @@
     }
   ],
   "juego": "Tomodachi Life",
-  "revision": "2026-12-05T08:19:16Z"
+  "revision": "2026-12-05T14:29:46Z"
 }

@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 6,
+    "Lider": 7,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 316,
+  "fisicos": 312,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-05T08:19:16Z",
+  "revision": "2026-12-05T14:29:46Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -149,10 +149,9 @@
     },
     {
       "juego": "Crash / Spyro",
-      "linea": "🟢 <b>Crash / Spyro</b> — 📦 5 desde $28.000\n   🟢 Crash 4 Bandicoot",
+      "linea": "🟢 <b>Crash / Spyro</b> — 📦 4 desde $28.000\n   🟢 Crash 4 Bandicoot",
       "nombres": [
         "crash 4 bandicoot",
-        "crash bandicoot 4 its about time",
         "crash bandicoot n sane trilogy",
         "spyro reignited trilogy"
       ],
@@ -180,7 +179,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
       "nombres": [
         "dave the diver"
       ],
@@ -487,7 +486,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 21 desde $29.900\n   🟢 Mario Strikers: Battle League −50%",
+      "linea": "🟢 <b>Mario</b> — 📦 21 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -498,10 +497,10 @@
         "mario rabbids kingdom sparks double pack",
         "mario rabbids sniper game",
         "mario rabbids sparks of hope",
-        "mario strikers battle league",
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
+        "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario party",
         "super mario party jamboree",
@@ -541,7 +540,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 4 desde $34.900 · 🎮 3 desde US$5.81\n   🟢 Mega Man Zero/ZX Legacy Collection −67%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 3 desde US$5.81\n   🟢 Mega Man Zero/ZX Legacy Collection −67%",
       "nombres": [
         "mega man 11",
         "mega man legacy collection",
@@ -652,7 +651,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 2 desde $34.990 · 🎮 1 desde US$8.76\n   🟢 OKAMI HD −50%",
+      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990 · 🎮 1 desde US$8.76\n   🟢 OKAMI HD −50%",
       "nombres": [
         "okami hd"
       ],
@@ -750,9 +749,8 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $54.900\n   🟢 Pikmin 4 −6%",
       "nombres": [
-        "pikmin 1",
         "pikmin 3 deluxe",
         "pikmin 4",
         "pikmin 4 dandori academy"
@@ -762,7 +760,7 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends za 2",
         "pokemon pokopia",
@@ -871,8 +869,9 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
       "nombres": [
+        "shantae half genie hero",
         "shantae half genie hero ultimate edition"
       ],
       "orden": 1,
@@ -901,10 +900,9 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 9 desde $28.000\n   🟢 Sonic Double Pack",
+      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000\n   🟢 SONIC FORCES",
       "nombres": [
         "sonic classic collection",
-        "sonic double pack",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -926,7 +924,7 @@
     },
     {
       "juego": "Splatoon",
-      "linea": "🟢 <b>Splatoon</b> — 📦 3 desde $49.990\n   🟢 Splatoon 3",
+      "linea": "🟢 <b>Splatoon</b> — 📦 4 desde $49.990\n   🟢 Splatoon 3",
       "nombres": [
         "splatoon 2",
         "splatoon 3",
@@ -956,12 +954,11 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $30.990 · 🎮 1 desde US$4.05\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 4 desde $34.990 · 🎮 1 desde US$4.05\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
         "star wars dark forces remaster",
-        "star wars jedi knight collection europeo",
         "star wars racer and commando combo n"
       ],
       "orden": 1,
@@ -1015,7 +1012,7 @@
     },
     {
       "juego": "Switch Sports",
-      "linea": "🟢 <b>Switch Sports</b> — 📦 8 desde $26.990\n   🟢 EA SPORTS FC26 −40%",
+      "linea": "🟢 <b>Switch Sports</b> — 📦 9 desde $26.990\n   🟢 EA SPORTS FC26 −40%",
       "nombres": [
         "40 sports games in 1 snipercl",
         "ea sports fc26",
@@ -1045,10 +1042,11 @@
     },
     {
       "juego": "Tomodachi Life",
-      "linea": "⚪ <b>Tomodachi Life</b> — 📦 2 desde $59.900",
+      "linea": "⚪ <b>Tomodachi Life</b> — 📦 3 desde $59.900",
       "nombres": [
         "tomodachi life",
-        "tomodachi life living the dream"
+        "tomodachi life living the dream",
+        "tomodachi life una vida de ensueno"
       ],
       "orden": 4,
       "slug": "tomodachi-life"
@@ -1110,11 +1108,11 @@
     },
     {
       "juego": "Xenoblade X",
-      "linea": "🟢 <b>Xenoblade X</b> — 📦 2 desde $54.900\n   🟢 Xenoblade Chronicles X: Definitive Edition",
+      "linea": "⚪ <b>Xenoblade X</b> — 📦 1 desde $54.900",
       "nombres": [
         "xenoblade chronicles x definitive edition"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "xenoblade-x"
     },
     {
@@ -1157,5 +1155,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 456
+  "total": 453
 }
