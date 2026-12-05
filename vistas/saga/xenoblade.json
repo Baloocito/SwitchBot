@@ -50,18 +50,6 @@
     },
     {
       "boton": {
-        "callback_data": "a:2a039f2859",
-        "text": "⚙️ Xenoblade Chronicles: Definit… S2 · $76.990"
-      },
-      "id": "2a039f2859",
-      "nivel": "compra",
-      "nombre": "Xenoblade Chronicles: Definitive Edition",
-      "pct": 0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>Xenoblade Chronicles: Definitive Edition</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$76.990</b> en MegaGames\n💡 Es el precio más bajo que he visto\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://megagames.cl/producto/switch/juegos-nsw/xenoblade-chronicles-definitive-edition-nsw2/\">$76.990 MegaGames</a>\n   🥈 <a href=\"https://8-bits.cl/products/xenoblade-chronicles-definitive-edition-nintendo-switch-2\">$79.990 8 Bits</a> (+$3.000)\n📈 Mínimo $76.990 (3 nov, MegaGames) · típico $76.990 · máximo $79.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$68.65 ≈ $70.582 en 🇧🇷 Brasil\n   ➜ El digital es $6.408 más barato, pero no se puede revender\n🔎 Confianza media: 2 tiendas y 53 días de historial\n🛒 <a href=\"https://megagames.cl/producto/switch/juegos-nsw/xenoblade-chronicles-definitive-edition-nsw2/\">Ir a comprar en MegaGames</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
         "callback_data": "a:8552460467",
         "text": "⚙️ Xenoblade Chroonicles 2 S2 · $83.690"
       },
@@ -86,6 +74,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:2a039f2859",
+        "text": "⚙️ Xenoblade Chronicles: Definit… S2 · $79.990"
+      },
+      "id": "2a039f2859",
+      "nivel": "normal",
+      "nombre": "Xenoblade Chronicles: Definitive Edition",
+      "pct": -3.9,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Xenoblade Chronicles: Definitive Edition</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$79.990</b> en 8 Bits\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $76.990 (3 nov, MegaGames) · típico $76.990 · máximo $79.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$68.65 ≈ $70.582 en 🇧🇷 Brasil\n   ➜ El digital es $9.408 más barato, pero no se puede revender\n🔎 Confianza media: 1 tienda y 53 días de historial\n🛒 <a href=\"https://8-bits.cl/products/xenoblade-chronicles-definitive-edition-nintendo-switch-2\">Ir a comprar en 8 Bits</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:9d38feac15",
         "text": "⚙️ Xenoblade Chronicles 3 S2 · $79.900"
       },
@@ -98,5 +98,5 @@
     }
   ],
   "juego": "Xenoblade",
-  "revision": "2026-12-05T14:29:46Z"
+  "revision": "2026-12-05T21:17:26Z"
 }
