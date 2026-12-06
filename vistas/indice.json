@@ -1,7 +1,7 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 9,
+    "Lider": 10,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-06T03:18:22Z",
+  "revision": "2026-12-06T09:18:53Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -767,7 +767,7 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 6 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $67.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends za 2",
         "pokemon pokopia",
@@ -959,11 +959,13 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 4 desde $34.990 · 🎮 1 desde US$4.05\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $30.990 · 🎮 1 desde US$4.05\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
         "star wars dark forces remaster",
+        "star wars heritage pack",
+        "star wars jedi knight collection europeo",
         "star wars racer and commando combo n"
       ],
       "orden": 1,
@@ -1047,11 +1049,10 @@
     },
     {
       "juego": "Tomodachi Life",
-      "linea": "⚪ <b>Tomodachi Life</b> — 📦 3 desde $59.900",
+      "linea": "⚪ <b>Tomodachi Life</b> — 📦 2 desde $59.900",
       "nombres": [
         "tomodachi life",
-        "tomodachi life living the dream",
-        "tomodachi life una vida de ensueno"
+        "tomodachi life living the dream"
       ],
       "orden": 4,
       "slug": "tomodachi-life"
