@@ -1,20 +1,20 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 15,
+    "Lider": 16,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 279,
-  "pendientes": 0,
+  "fisicos": 283,
+  "pendientes": 1,
   "proximo": {
     "desde": "2026-12-17",
     "hasta": "2027-01-06",
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-07T16:19:40Z",
+  "revision": "2026-12-07T22:16:17Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -268,10 +268,9 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
       "nombres": [
-        "ea sports fc 26",
-        "ea sports fc 27"
+        "ea sports fc 26"
       ],
       "orden": 1,
       "slug": "ea-sports-fc"
@@ -384,15 +383,6 @@
       ],
       "orden": 1,
       "slug": "hollow-knight"
-    },
-    {
-      "juego": "Hyrule Warriors",
-      "linea": "🟢 <b>Hyrule Warriors</b> — 📦 1 desde $79.990\n   🟢 Hyrule Warriors: Age of Imprisonment",
-      "nombres": [
-        "hyrule warriors age of imprisonment"
-      ],
-      "orden": 1,
-      "slug": "hyrule-warriors"
     },
     {
       "juego": "Just Dance",
@@ -521,11 +511,11 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.990",
+      "linea": "🟠 <b>Mario Kart World</b> — 📦 1 desde $72.990",
       "nombres": [
         "mario kart world"
       ],
-      "orden": 4,
+      "orden": 3,
       "slug": "mario-kart-world"
     },
     {
@@ -618,7 +608,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $34.990 · 🎮 1 desde US$5.26\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $36.990 · 🎮 1 desde US$5.26\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat legacy kollection"
@@ -668,7 +658,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 2 desde $29.900 · 🎮 46 desde US$1.93\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 2 desde $29.900 · 🎮 52 desde US$1.93\n   🟢 The Survivalists −90%",
       "nombres": [
         "amber isle",
         "batora lost haven",
@@ -693,14 +683,20 @@
         "karmazoo",
         "killer frequency",
         "king of seas",
+        "little nightmares complete edition",
+        "little nightmares enhanced edition complete edition",
+        "little nightmares ii",
+        "little nightmares ii enhanced edition",
         "minit",
         "mother russia bleeds",
         "moving out",
         "moving out moving out 2 bundle",
         "narita boy",
+        "ni no kuni ii revenant kingdom princes edition",
         "nice day for fishing",
         "not a hero super snazzy edition",
         "olija",
+        "pac man museum",
         "pepper grinder",
         "rad rodgers radical edition",
         "reigns game of thrones",
@@ -748,7 +744,7 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 5 desde $52.990\n   🟢 Pikmin 4 −6%",
       "nombres": [
         "pikmin 1",
         "pikmin 3 deluxe",
@@ -760,10 +756,10 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $54.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $62.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends za 2",
-        "pokemon lets go pikachu",
+        "pokemon pokopia",
         "pokemon scarlet",
         "pokemon violet"
       ],
@@ -929,16 +925,6 @@
       "slug": "splatoon"
     },
     {
-      "juego": "Split Fiction / It Takes Two",
-      "linea": "🟢 <b>Split Fiction / It Takes Two</b> — 📦 2 desde $44.900\n   🟢 Split Fiction",
-      "nombres": [
-        "it takes two",
-        "split fiction"
-      ],
-      "orden": 1,
-      "slug": "split-fiction-it-takes-two"
-    },
-    {
       "juego": "Star Fox",
       "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $50.990\n   🟢 Star Fox −10%",
       "nombres": [
@@ -999,16 +985,17 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "🟢 <b>Super Smash Bros</b> — 📦 1 desde $99.990\n   🟢 Pro Controller edición Super Smash Bros",
+      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $54.900\n   🟢 Pro Controller edición Super Smash Bros",
       "nombres": [
-        "pro controller edicion super smash bros"
+        "pro controller edicion super smash bros",
+        "super smash bros ultimate"
       ],
       "orden": 1,
       "slug": "super-smash-bros"
     },
     {
       "juego": "Switch Sports",
-      "linea": "🟢 <b>Switch Sports</b> — 📦 7 desde $26.990\n   🟢 EA SPORTS FC26 −40%",
+      "linea": "🟢 <b>Switch Sports</b> — 📦 8 desde $26.990\n   🟢 EA SPORTS FC26 −40%",
       "nombres": [
         "ea sports fc26",
         "instant sports tennis sniper",
@@ -1149,5 +1136,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 428
+  "total": 433
 }
