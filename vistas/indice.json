@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 14,
+    "Lider": 15,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 280,
+  "fisicos": 279,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-07T10:17:12Z",
+  "revision": "2026-12-07T16:19:40Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -128,7 +128,7 @@
     },
     {
       "juego": "Celeste",
-      "linea": "🟢 <b>Celeste</b> — 📦 2 desde $49.990\n   🟢 Celeste",
+      "linea": "🟢 <b>Celeste</b> — 📦 1 desde $79.990\n   🟢 Celeste",
       "nombres": [
         "celeste"
       ],
@@ -496,7 +496,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 19 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 20 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -509,6 +509,7 @@
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
+        "new super mario bros u deluxe",
         "super mario bros wonder",
         "super mario party",
         "super mario party jamboree",
@@ -617,7 +618,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $36.990 · 🎮 1 desde US$5.26\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $34.990 · 🎮 1 desde US$5.26\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat legacy kollection"
@@ -759,10 +760,10 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $62.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $54.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends za 2",
-        "pokemon pokopia",
+        "pokemon lets go pikachu",
         "pokemon scarlet",
         "pokemon violet"
       ],
@@ -799,14 +800,14 @@
     },
     {
       "juego": "Rayman",
-      "linea": "🟢 <b>Rayman</b> — 📦 4 desde $29.900\n   🟢 Rayman Legends Retold",
+      "linea": "⚪ <b>Rayman</b> — 📦 4 desde $29.900",
       "nombres": [
         "rayman 30th anniversary edition",
         "rayman legends",
         "rayman legends definitive edition",
         "rayman legends retold"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "rayman"
     },
     {
@@ -892,7 +893,7 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 9 desde $28.000\n   🟢 Sonic Double Pack",
+      "linea": "🟢 <b>Sonic</b> — 📦 10 desde $28.000\n   🟢 Sonic Double Pack",
       "nombres": [
         "sonic classic collection",
         "sonic double pack",
@@ -901,7 +902,8 @@
         "sonic frontiers definitive edition",
         "sonic modern collection",
         "sonic racing crossworlds",
-        "sonic superstars"
+        "sonic superstars",
+        "sonic x shadow generations"
       ],
       "orden": 1,
       "slug": "sonic"
@@ -928,7 +930,7 @@
     },
     {
       "juego": "Split Fiction / It Takes Two",
-      "linea": "🟢 <b>Split Fiction / It Takes Two</b> — 📦 2 desde $39.990\n   🟢 It Takes Two",
+      "linea": "🟢 <b>Split Fiction / It Takes Two</b> — 📦 2 desde $44.900\n   🟢 Split Fiction",
       "nombres": [
         "it takes two",
         "split fiction"
@@ -1147,5 +1149,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 427
+  "total": 428
 }

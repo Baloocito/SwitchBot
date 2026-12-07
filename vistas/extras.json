@@ -777,9 +777,24 @@
         {
           "precio": 69900.0,
           "tienda": "TodoJuegos",
-          "titulo": "Micro Sd Express Switch 2 Samsung 256gb | NS2",
-          "url": "https://www.todojuegos.cl/Productos/NS2/Micro-SD-Express-Switch-2-Samsung-256gb/?ref=buscador"
-        },
+          "titulo": "Micro Sd Express Switch 2 Sandisk 256gb | NS2",
+          "url": "https://www.todojuegos.cl/Productos/NS2/Micro-SD-Express-Switch-2-Sandisk-256gb/?ref=buscador"
+        }
+      ],
+      "gb": 256,
+      "marca": "SanDisk",
+      "min_hist": 66000.0,
+      "nombre": "microSD Express 256 GB · SanDisk",
+      "pct": 0.0,
+      "por_gb": 273,
+      "precio": 69900.0,
+      "ref_tipo": "tipico",
+      "tienda": "TodoJuegos",
+      "tipo": "express",
+      "url": "https://www.todojuegos.cl/Productos/NS2/Micro-SD-Express-Switch-2-Sandisk-256gb/?ref=buscador"
+    },
+    {
+      "avisos": [
         {
           "precio": 79990.0,
           "tienda": "Bestmart",
@@ -797,34 +812,13 @@
       "marca": "Samsung",
       "min_hist": 64000.0,
       "nombre": "microSD Express 256 GB · Samsung",
-      "pct": 0.0,
-      "por_gb": 273,
-      "precio": 69900.0,
+      "pct": -14.4,
+      "por_gb": 312,
+      "precio": 79990.0,
       "ref_tipo": "tipico",
-      "tienda": "TodoJuegos",
+      "tienda": "Bestmart",
       "tipo": "express",
-      "url": "https://www.todojuegos.cl/Productos/NS2/Micro-SD-Express-Switch-2-Samsung-256gb/?ref=buscador"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 69900.0,
-          "tienda": "TodoJuegos",
-          "titulo": "Micro Sd Express Switch 2 Sandisk 256gb | NS2",
-          "url": "https://www.todojuegos.cl/Productos/NS2/Micro-SD-Express-Switch-2-Sandisk-256gb/?ref=buscador"
-        }
-      ],
-      "gb": 256,
-      "marca": "SanDisk",
-      "min_hist": 66000.0,
-      "nombre": "microSD Express 256 GB · SanDisk",
-      "pct": 0.0,
-      "por_gb": 273,
-      "precio": 69900.0,
-      "ref_tipo": "tipico",
-      "tienda": "TodoJuegos",
-      "tipo": "express",
-      "url": "https://www.todojuegos.cl/Productos/NS2/Micro-SD-Express-Switch-2-Sandisk-256gb/?ref=buscador"
+      "url": "https://bestmart.cl/products/tarjeta-microsd-express-samsung-de-256gb-para-nintendo-switch-2"
     },
     {
       "avisos": [
@@ -894,9 +888,30 @@
       "tienda": "Paris",
       "tipo": "normal",
       "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 239990.0,
+          "tienda": "Falabella",
+          "titulo": "Micro SD 512GB Extreme",
+          "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
+        }
+      ],
+      "gb": 512,
+      "marca": "SanDisk",
+      "min_hist": null,
+      "nombre": "microSD 512 GB · SanDisk",
+      "pct": 0,
+      "por_gb": 469,
+      "precio": 239990.0,
+      "ref_tipo": null,
+      "tienda": "Falabella",
+      "tipo": "normal",
+      "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-07T10:17:12Z",
+  "revision": "2026-12-07T16:19:40Z",
   "seguimientos": [
     {
       "avisos": [
