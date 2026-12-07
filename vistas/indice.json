@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 13,
+    "Lider": 14,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 303,
+  "fisicos": 280,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-07T03:20:47Z",
+  "revision": "2026-12-07T10:17:12Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -115,7 +115,7 @@
     },
     {
       "juego": "Castlevania",
-      "linea": "🟢 <b>Castlevania</b> — 📦 9 desde $44.900 · 🎮 3 desde US$5.43\n   🟢 Castlevania Anniversary Collection −60%",
+      "linea": "🟢 <b>Castlevania</b> — 📦 9 desde $44.900\n   🟢 Castlevania Dominus Collection −19%",
       "nombres": [
         "castlevania advance collection",
         "castlevania anniversary collection",
@@ -496,7 +496,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 20 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 19 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -510,7 +510,6 @@
         "mario tennis fever",
         "mario vs donkey kong",
         "super mario bros wonder",
-        "super mario galaxy 2",
         "super mario party",
         "super mario party jamboree",
         "super mario party jamboree jamboree tv",
@@ -549,11 +548,10 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 4 desde $34.900 · 🎮 3 desde US$5.79\n   🟢 Mega Man Zero/ZX Legacy Collection −67%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 4 desde $34.900\n   🟢 Mega Man 11",
       "nombres": [
         "mega man 11",
         "mega man legacy collection",
-        "mega man x legacy collection",
         "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
@@ -604,7 +602,7 @@
     },
     {
       "juego": "Monster Hunter",
-      "linea": "🟢 <b>Monster Hunter</b> — 📦 11 desde $17.990 · 🎮 2 desde US$9.13\n   🟢 Monster Hunter Stories 2: Wings of Ruin −75%",
+      "linea": "🟢 <b>Monster Hunter</b> — 📦 11 desde $17.990\n   🟢 Monster Hunter Stories 3: Twisted Reflection −9%",
       "nombres": [
         "monster hunter generations ultimate",
         "monster hunter rise",
@@ -660,7 +658,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990 · 🎮 1 desde US$8.73\n   🟢 OKAMI HD −50%",
+      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990\n   🟢 OKAMI HD",
       "nombres": [
         "okami hd"
       ],
@@ -669,7 +667,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 2 desde $29.900 · 🎮 55 desde US$1.93\n   🟢 The Survivalists −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 2 desde $29.900 · 🎮 46 desde US$1.93\n   🟢 The Survivalists −90%",
       "nombres": [
         "amber isle",
         "batora lost haven",
@@ -683,11 +681,7 @@
         "cricket through the ages",
         "crossing souls",
         "date everything",
-        "devil may cry",
-        "devil may cry 2",
-        "devil may cry 3 special edition",
         "dorfromantik",
-        "dragons dogma dark arisen",
         "epic chef",
         "fatal frame ii crimson butterfly remake",
         "fatal frame mask of the lunar eclipse",
@@ -698,10 +692,7 @@
         "karmazoo",
         "killer frequency",
         "king of seas",
-        "mega man battle network legacy collection",
-        "metal gear solid master collection vol 2",
         "minit",
-        "monster hunter stories collection",
         "mother russia bleeds",
         "moving out",
         "moving out moving out 2 bundle",
@@ -716,8 +707,6 @@
         "romance of the three kingdoms 8 remake",
         "ship of fools",
         "star wars outlaws gold edition",
-        "suikoden i ii hd remaster for nintendo switch 2 gate rune and dunan unification wars",
-        "suikoden i ii hd remaster gate rune and dunan unification wars",
         "sworn",
         "tengoku struggle strayside",
         "the king of fighters xiii global match",
@@ -770,7 +759,7 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $67.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $62.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends za 2",
         "pokemon pokopia",
@@ -822,13 +811,9 @@
     },
     {
       "juego": "Resident Evil",
-      "linea": "🟢 <b>Resident Evil</b> — 📦 6 desde $39.900 · 🎮 5 desde US$6.93\n   🟢 Resident Evil 0 −50%",
+      "linea": "🟢 <b>Resident Evil</b> — 📦 6 desde $39.900\n   🟢 Resident Evil 7 biohazard Gold Edition",
       "nombres": [
         "resident evil",
-        "resident evil 0",
-        "resident evil 4",
-        "resident evil 5",
-        "resident evil 6",
         "resident evil 7 biohazard gold edition",
         "resident evil revelations",
         "resident evil village gold edition"
@@ -877,9 +862,8 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
+      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
       "nombres": [
-        "shantae half genie hero",
         "shantae half genie hero ultimate edition"
       ],
       "orden": 1,
@@ -954,7 +938,7 @@
     },
     {
       "juego": "Star Fox",
-      "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $51.990\n   🟢 Star Fox −9%",
+      "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $50.990\n   🟢 Star Fox −10%",
       "nombres": [
         "star fox"
       ],
@@ -1163,5 +1147,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 452
+  "total": 427
 }
