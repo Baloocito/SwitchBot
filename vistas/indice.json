@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 16,
+    "Lider": 17,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 283,
+  "fisicos": 284,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-07T22:16:17Z",
+  "revision": "2026-12-08T04:20:29Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -189,7 +189,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
       "nombres": [
         "dave the diver"
       ],
@@ -198,7 +198,7 @@
     },
     {
       "juego": "Dead Cells",
-      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$8.77\n   🟢 Dead Cells −50%",
+      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$8.78\n   🟢 Dead Cells −50%",
       "nombres": [
         "dead cells"
       ],
@@ -367,7 +367,7 @@
     },
     {
       "juego": "Hogwarts Legacy",
-      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.66\n   🟢 Hogwarts Legacy −90%",
+      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.65\n   🟢 Hogwarts Legacy −90%",
       "nombres": [
         "hogwarts legacy"
       ],
@@ -467,7 +467,7 @@
     },
     {
       "juego": "lollipop",
-      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990 · 🎮 2 desde US$21.75\n   🟢 LOLLIPOP CHAINSAW RePOP −45%",
+      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990 · 🎮 2 desde US$21.72\n   🟢 LOLLIPOP CHAINSAW RePOP −45%",
       "nombres": [
         "lollipop chainsaw repop",
         "lollipop chainsaw repop nintendo switch 2 edition"
@@ -486,7 +486,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 20 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 19 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -608,7 +608,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $36.990 · 🎮 1 desde US$5.26\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $36.990 · 🎮 1 desde US$5.27\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat legacy kollection"
@@ -859,8 +859,9 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
       "nombres": [
+        "shantae half genie hero",
         "shantae half genie hero ultimate edition"
       ],
       "orden": 1,
@@ -925,8 +926,17 @@
       "slug": "splatoon"
     },
     {
+      "juego": "Split Fiction / It Takes Two",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $79.990",
+      "nombres": [
+        "split fiction"
+      ],
+      "orden": 4,
+      "slug": "split-fiction-it-takes-two"
+    },
+    {
       "juego": "Star Fox",
-      "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $50.990\n   🟢 Star Fox −10%",
+      "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $50.990\n   🟢 Star Fox −7%",
       "nombres": [
         "star fox"
       ],
@@ -935,7 +945,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $34.900 · 🎮 1 desde US$4.03\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $34.900 · 🎮 1 desde US$4.04\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1136,5 +1146,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 433
+  "total": 435
 }
