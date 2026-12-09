@@ -2,18 +2,6 @@
   "items": [
     {
       "boton": {
-        "callback_data": "a:34bbba6d81",
-        "text": "⚙️ Persona 5 Royal · $44.990"
-      },
-      "id": "34bbba6d81",
-      "nivel": "compra",
-      "nombre": "Persona 5 Royal",
-      "pct": 8.2,
-      "texto": "🟢 <b>COMPRA YA</b> · −8%\n<b>Persona 5 Royal</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$44.990</b> en 8 Bits\n💡 Es el precio más bajo que he visto\n   Ahorras $4.000 frente a su precio típico ($48.990)\n🏬 <b>Comparación (5 tiendas)</b>\n   🥇 <a href=\"https://8-bits.cl/products/persona-5-royal-nsw\">$44.990 8 Bits</a>\n   🥈 <a href=\"https://www.paris.cl/persona-5-royal-nintendo-switch-fisico-ch-plays-MK4LIFXV3U.html\">$48.990 Paris</a> 🏪 CH PLAYS (+$4.000)\n   🥉 <a href=\"https://megagames.cl/producto/switch/juegos-nsw/persona-5-royal-nintendo-switch/\">$49.990 MegaGames</a> (+$5.000)\n   ▫️ <a href=\"https://www.falabella.com/falabella-cl/product/148486009/Persona-5-Royal-One-More-Ed.-Switch-Fisico-Sniper\">$149.990 Falabella</a> 🏪 Sniper (+$105.000) ⚠️ ¿otra edición?\n   ▫️ <a href=\"https://sniper.cl/products/persona-5-royal-one-more-ed-switch-fisico-sniper\">$199.990 Sniper</a> (+$155.000) ⚠️ ¿otra edición?\n📈 Mínimo $44.990 (2 dic, 8 Bits) · típico $48.990 · máximo $52.990\n   ██████████████████████▁▁▁▁▁▁▁▁  últimos 30 días\n🎮 Digital: US$51.26 ≈ $52.737 en 🇲🇽 México\n   ➜ El físico te ahorra $7.747 y además se puede revender\n📉 Precio bajó 8% en las últimas 2 semanas\n🔎 Confianza alta: 5 tiendas y 57 días de historial\n🛒 <a href=\"https://8-bits.cl/products/persona-5-royal-nsw\">Ir a comprar en 8 Bits</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
         "callback_data": "a:5f5b4d1dd8",
         "text": "⚙️ Persona 5 Tactica · $39.990"
       },
@@ -50,6 +38,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:34bbba6d81",
+        "text": "⚙️ Persona 5 Royal · $48.990"
+      },
+      "id": "34bbba6d81",
+      "nivel": "normal",
+      "nombre": "Persona 5 Royal",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Persona 5 Royal</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$48.990</b> en Paris 🏪 <i>vende CH PLAYS</i>\n💡 Está a su precio de siempre\n🏷️ La tienda marca «antes $57.990» (−16%)\n🏬 <b>Comparación (5 tiendas)</b>\n   🥇 <a href=\"https://www.paris.cl/persona-5-royal-nintendo-switch-fisico-ch-plays-MK4LIFXV3U.html\">$48.990 Paris</a> 🏪 CH PLAYS\n   🥈 <a href=\"https://megagames.cl/producto/switch/juegos-nsw/persona-5-royal-nintendo-switch/\">$49.990 MegaGames</a> (+$1.000)\n   🥉 <a href=\"https://www.falabella.com/falabella-cl/product/148486009/Persona-5-Royal-One-More-Ed.-Switch-Fisico-Sniper\">$149.990 Falabella</a> 🏪 Sniper (+$101.000)\n   ▫️ <a href=\"https://8-bits.cl/products/persona-5-royal-one-more-edition-nsw\">$199.900 8 Bits</a> (+$150.910)\n   ▫️ <a href=\"https://sniper.cl/products/persona-5-royal-one-more-ed-switch-fisico-sniper\">$199.990 Sniper</a> (+$151.000)\n📈 Mínimo $44.990 (2 dic, 8 Bits) · típico $48.990 · máximo $52.990\n   ██████████████████████▁▁▁▁▁▁▁▁  últimos 30 días\n🎮 Digital: US$51.26 ≈ $52.737 en 🇲🇽 México\n   ➜ El físico te ahorra $3.747 y además se puede revender\n🔎 Confianza alta: 5 tiendas y 57 días de historial\n🛒 <a href=\"https://www.paris.cl/persona-5-royal-nintendo-switch-fisico-ch-plays-MK4LIFXV3U.html\">Ir a comprar en Paris</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:18ac4ed1aa",
         "text": "⚙️ Persona 5 Strikers · $28.990"
       },
@@ -62,5 +62,5 @@
     }
   ],
   "juego": "Persona",
-  "revision": "2026-12-09T10:17:54Z"
+  "revision": "2026-12-09T16:18:46Z"
 }

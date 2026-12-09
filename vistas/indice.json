@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 22,
+    "Lider": 23,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 268,
+  "fisicos": 267,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-09T10:17:54Z",
+  "revision": "2026-12-09T16:18:46Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -47,8 +47,9 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 2 desde $29.990\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $24.900\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
       "nombres": [
+        "assassins creed iii remastered",
         "assassins creed the ezio collection"
       ],
       "orden": 1,
@@ -145,6 +146,15 @@
       ],
       "orden": 1,
       "slug": "chrono-mana"
+    },
+    {
+      "juego": "Contra",
+      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990\n   🟢 CONTRA: ROGUE CORPS −12%",
+      "nombres": [
+        "contra rogue corps"
+      ],
+      "orden": 1,
+      "slug": "contra"
     },
     {
       "juego": "Crash / Spyro",
@@ -485,7 +495,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 18 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 19 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -499,6 +509,7 @@
         "mario tennis fever",
         "mario vs donkey kong",
         "new super mario bros u deluxe",
+        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario party",
         "super mario party jamboree",
@@ -718,7 +729,7 @@
     },
     {
       "juego": "Persona",
-      "linea": "🟢 <b>Persona</b> — 📦 5 desde $28.990\n   🟢 Persona 5 Royal −8%",
+      "linea": "🟢 <b>Persona</b> — 📦 5 desde $28.990\n   🟢 Persona 5 Tactica",
       "nombres": [
         "persona 3 reload",
         "persona 5 royal",
@@ -785,10 +796,9 @@
     },
     {
       "juego": "Rayman",
-      "linea": "⚪ <b>Rayman</b> — 📦 4 desde $29.900",
+      "linea": "⚪ <b>Rayman</b> — 📦 3 desde $29.900",
       "nombres": [
         "rayman 30th anniversary edition",
-        "rayman legends",
         "rayman legends definitive edition",
         "rayman legends retold"
       ],
@@ -914,15 +924,6 @@
       "slug": "splatoon"
     },
     {
-      "juego": "Split Fiction / It Takes Two",
-      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $79.990",
-      "nombres": [
-        "split fiction"
-      ],
-      "orden": 4,
-      "slug": "split-fiction-it-takes-two"
-    },
-    {
       "juego": "Star Fox",
       "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $50.990\n   🟢 Star Fox −7%",
       "nombres": [
@@ -933,13 +934,12 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $30.990 · 🎮 1 desde US$4.01\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $34.900 · 🎮 1 desde US$4.01\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
         "star wars dark forces remaster",
         "star wars heritage pack",
-        "star wars jedi knight collection europeo",
         "star wars racer and commando combo n"
       ],
       "orden": 1,
