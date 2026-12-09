@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 21,
+    "Lider": 22,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 269,
+  "fisicos": 268,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-09T04:20:08Z",
+  "revision": "2026-12-09T10:17:54Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -561,11 +561,11 @@
     },
     {
       "juego": "Metaphor ReFantazio",
-      "linea": "🟢 <b>Metaphor ReFantazio</b> — 📦 3 desde $44.990\n   🟢 Metaphor: ReFantazio",
+      "linea": "⚪ <b>Metaphor ReFantazio</b> — 📦 2 desde $49.900",
       "nombres": [
         "metaphor refantazio"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "metaphor-refantazio"
     },
     {
@@ -647,7 +647,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 2 desde $34.990\n   🟢 OKAMI HD",
+      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990\n   🟢 OKAMI HD",
       "nombres": [
         "okami hd"
       ],
@@ -933,12 +933,13 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $34.900 · 🎮 1 desde US$4.01\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $30.990 · 🎮 1 desde US$4.01\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
         "star wars dark forces remaster",
         "star wars heritage pack",
+        "star wars jedi knight collection europeo",
         "star wars racer and commando combo n"
       ],
       "orden": 1,
@@ -1134,5 +1135,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 421
+  "total": 420
 }
