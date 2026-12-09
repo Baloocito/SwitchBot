@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 20,
+    "Lider": 21,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 270,
+  "fisicos": 269,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-08T22:17:37Z",
+  "revision": "2026-12-09T04:20:08Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -197,7 +197,7 @@
     },
     {
       "juego": "Dead Cells",
-      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$8.78\n   🟢 Dead Cells −50%",
+      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$8.72\n   🟢 Dead Cells −50%",
       "nombres": [
         "dead cells"
       ],
@@ -366,7 +366,7 @@
     },
     {
       "juego": "Hogwarts Legacy",
-      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.65\n   🟢 Hogwarts Legacy −90%",
+      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.66\n   🟢 Hogwarts Legacy −90%",
       "nombres": [
         "hogwarts legacy"
       ],
@@ -430,7 +430,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 6 desde $22.900 · 🎮 4 desde US$2.81\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 6 desde $22.900 · 🎮 4 desde US$2.82\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego city undercover",
         "lego dc super villains",
@@ -466,7 +466,7 @@
     },
     {
       "juego": "lollipop",
-      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990 · 🎮 2 desde US$21.72\n   🟢 LOLLIPOP CHAINSAW RePOP −45%",
+      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990 · 🎮 2 desde US$21.79\n   🟢 LOLLIPOP CHAINSAW RePOP −45%",
       "nombres": [
         "lollipop chainsaw repop",
         "lollipop chainsaw repop nintendo switch 2 edition"
@@ -527,7 +527,7 @@
     },
     {
       "juego": "Marvel",
-      "linea": "🟢 <b>Marvel</b> — 📦 1 desde $39.990 · 🎮 1 desde US$4.36\n   🟢 LEGO Marvel Super Heroes −85%",
+      "linea": "🟢 <b>Marvel</b> — 📦 1 desde $39.990 · 🎮 1 desde US$4.37\n   🟢 LEGO Marvel Super Heroes −85%",
       "nombres": [
         "lego marvel super heroes",
         "marvel vs capcom fighting collection arcade classics"
@@ -551,7 +551,7 @@
       "juego": "Metal Gear",
       "linea": "🟢 <b>Metal Gear</b> — 📦 5 desde $39.900\n   🟢 METAL GEAR SOLID: MASTER COLLECTION VOL.2 DAY 1 ED",
       "nombres": [
-        "metal gear solid master collection vol 1 sniper",
+        "metal gear solid master collection vol 1",
         "metal gear solid master collection vol 2",
         "metal gear solid master collection vol 2 day 1 ed",
         "metal gear solid master collection vol 2 day one ed"
@@ -606,7 +606,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $36.990 · 🎮 1 desde US$5.27\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $36.990 · 🎮 1 desde US$5.23\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat legacy kollection"
@@ -647,7 +647,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990\n   🟢 OKAMI HD",
+      "linea": "🟢 <b>Okami</b> — 📦 2 desde $34.990\n   🟢 OKAMI HD",
       "nombres": [
         "okami hd"
       ],
@@ -742,13 +742,14 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $44.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
+        "pokemon legends arceus",
         "pokemon legends z a",
         "pokemon legends za 2",
-        "pokemon lets go pikachu",
         "pokemon pokopia",
         "pokemon scarlet",
+        "pokemon sword",
         "pokemon violet"
       ],
       "orden": 1,
@@ -868,11 +869,11 @@
     },
     {
       "juego": "Shovel Knight",
-      "linea": "🟠 <b>Shovel Knight</b> — 📦 1 desde $39.720",
+      "linea": "⚪ <b>Shovel Knight</b> — 📦 1 desde $39.720",
       "nombres": [
         "shovel knight treasure trove"
       ],
-      "orden": 3,
+      "orden": 4,
       "slug": "shovel-knight"
     },
     {
@@ -914,12 +915,11 @@
     },
     {
       "juego": "Split Fiction / It Takes Two",
-      "linea": "🟡 <b>Split Fiction / It Takes Two</b> — 📦 2 desde $44.900\n   🟡 It Takes Two −17%",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $79.990",
       "nombres": [
-        "it takes two",
         "split fiction"
       ],
-      "orden": 2,
+      "orden": 4,
       "slug": "split-fiction-it-takes-two"
     },
     {
@@ -933,7 +933,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $34.900 · 🎮 1 desde US$4.04\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $34.900 · 🎮 1 desde US$4.01\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1134,5 +1134,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 420
+  "total": 421
 }

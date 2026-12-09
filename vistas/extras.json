@@ -184,6 +184,24 @@
       "avisos": [
         {
           "precio": 44990.0,
+          "tarjeta": 42990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/17267593/Audifono-Headset-Blackshark-V2-X-Wired-Verde-Razer"
+        }
+      ],
+      "marca": "razer",
+      "min_hist": 44990.0,
+      "nombre": "Audífono Headset Blackshark V2 X Wired Verde",
+      "pct": 0.0,
+      "precio": 44990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/17267593/Audifono-Headset-Blackshark-V2-X-Wired-Verde-Razer"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 44990.0,
           "tarjeta": null,
           "tienda": "Falabella",
           "url": "https://www.falabella.com/falabella-cl/product/17293002/Audifono-Headset-Inalambrico-H84X-Redragon"
@@ -395,6 +413,24 @@
       "ref_tipo": "tipico",
       "tienda": "Falabella",
       "url": "https://www.falabella.com/falabella-cl/product/80716017/audifono-gamer-g321-logitech"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 79990.0,
+          "tarjeta": null,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/audifonos-gamer-logitech-g335-negro-672772999.html"
+        }
+      ],
+      "marca": "Logitech G",
+      "min_hist": null,
+      "nombre": "Audífonos Gamer Logitech G335 Negro",
+      "pct": 0,
+      "precio": 79990.0,
+      "ref_tipo": null,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/audifonos-gamer-logitech-g335-negro-672772999.html"
     },
     {
       "avisos": [
@@ -880,7 +916,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-08T22:17:37Z",
+  "revision": "2026-12-09T04:20:08Z",
   "seguimientos": [
     {
       "avisos": [
