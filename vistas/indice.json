@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 27,
+    "Lider": 28,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 270,
+  "fisicos": 283,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-10T17:18:20Z",
+  "revision": "2026-12-10T23:17:06Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -495,7 +495,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 18 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 17 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -666,13 +666,18 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 42 desde US$1.94\n   🟢 Batora: Lost Haven −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 53 desde US$1.94\n   🟢 Batora: Lost Haven −90%",
       "nombres": [
         "batora lost haven",
         "before we leave",
+        "bioshock 2 remastered",
+        "bioshock infinite the complete edition",
+        "bioshock legacy collection",
+        "bioshock remastered",
         "blasphemous blasphemous 2 bundle",
         "bpm bullets per minute",
         "bravery and greed",
+        "cassette beasts",
         "coffee talk",
         "cricket through the ages",
         "crossing souls",
@@ -682,6 +687,7 @@
         "fatal frame ii crimson butterfly remake",
         "fatal frame mask of the lunar eclipse",
         "going under",
+        "guilty gear strive nintendo switch edition",
         "i hate running backwards",
         "karmazoo",
         "killer frequency",
@@ -691,10 +697,13 @@
         "little nightmares ii",
         "little nightmares ii enhanced edition",
         "minit",
+        "mosaic",
         "mother russia bleeds",
         "moving out moving out 2 bundle",
         "narita boy",
+        "neo the world ends with you",
         "ni no kuni ii revenant kingdom princes edition",
+        "night call",
         "not a hero super snazzy edition",
         "olija",
         "pac man museum",
@@ -703,6 +712,7 @@
         "reigns game of thrones",
         "rogue heroes ruins of tasos",
         "romance of the three kingdoms 8 remake",
+        "star renegades",
         "star wars outlaws gold edition",
         "starseeker astroneer expeditions",
         "tengoku struggle strayside",
@@ -710,6 +720,8 @@
         "the knight witch",
         "the serpent rogue",
         "this war of mine complete edition",
+        "townscaper",
+        "under night in birth ii sys celes",
         "wall world 2",
         "worms w m d",
         "yokus island express"
@@ -719,10 +731,11 @@
     },
     {
       "juego": "Overcooked",
-      "linea": "🟢 <b>Overcooked</b> — 📦 2 desde $44.990 · 🎮 1 desde US$1.94\n   🟢 Overcooked Special Edition −87%",
+      "linea": "🟢 <b>Overcooked</b> — 📦 3 desde $39.990 · 🎮 1 desde US$1.94\n   🟢 Overcooked Special Edition −87%",
       "nombres": [
         "overcooked 2",
         "overcooked all you can eat",
+        "overcooked edition",
         "overcooked special edition"
       ],
       "orden": 1,
@@ -754,11 +767,12 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 6 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends arceus",
         "pokemon legends z a",
         "pokemon legends za 2",
+        "pokemon lets go pikachu",
         "pokemon scarlet",
         "pokemon violet"
       ],
@@ -887,7 +901,7 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 8 desde $28.000\n   🟢 Sonic Double Pack",
+      "linea": "🟢 <b>Sonic</b> — 📦 9 desde $28.000\n   🟢 Sonic Double Pack",
       "nombres": [
         "sonic classic collection",
         "sonic double pack",
@@ -895,6 +909,7 @@
         "sonic frontiers",
         "sonic frontiers definitive edition",
         "sonic modern collection",
+        "sonic racing crossworlds",
         "sonic superstars"
       ],
       "orden": 1,
@@ -911,7 +926,7 @@
     },
     {
       "juego": "Splatoon",
-      "linea": "🟢 <b>Splatoon</b> — 📦 3 desde $49.990\n   🟢 Splatoon 3",
+      "linea": "🟢 <b>Splatoon</b> — 📦 3 desde $52.990\n   🟢 Splatoon 3",
       "nombres": [
         "splatoon 2",
         "splatoon 3",
@@ -981,7 +996,7 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $54.900\n   🟢 Pro Controller edición Super Smash Bros",
+      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $54.990\n   🟢 Pro Controller edición Super Smash Bros",
       "nombres": [
         "pro controller edicion super smash bros",
         "super smash bros ultimate"
@@ -1104,19 +1119,18 @@
     },
     {
       "juego": "Ys",
-      "linea": "🟢 <b>Ys</b> — 📦 4 desde $54.990\n   🟢 Ys Ix: Monstrom Nox - Pact Edition - Sniper",
+      "linea": "🟢 <b>Ys</b> — 📦 3 desde $54.990\n   🟢 Ys Ix: Monstrom Nox - Pact Edition - Sniper",
       "nombres": [
         "ys ix monstrom nox pact edition sniper",
         "ys ix monstrum nox",
-        "ys viii lacrimosa of dana",
-        "ys x nordics"
+        "ys viii lacrimosa of dana"
       ],
       "orden": 1,
       "slug": "ys"
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 10 desde $44.990\n   🟢 HORIPAD Turbo - The Legend of Zelda",
+      "linea": "🟢 <b>Zelda</b> — 📦 12 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −17%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "horipad turbo the legend of zelda",
@@ -1132,5 +1146,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 419
+  "total": 434
 }

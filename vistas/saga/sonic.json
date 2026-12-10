@@ -50,6 +50,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:d5d3cc617f",
+        "text": "⚙️ Sonic Racing: CrossWorlds S2 · $49.900"
+      },
+      "id": "d5d3cc617f",
+      "nivel": "bueno",
+      "nombre": "Sonic Racing: CrossWorlds",
+      "pct": 16.7,
+      "texto": "🟡 <b>BUEN PRECIO</b> · −17%\n<b>Sonic Racing: CrossWorlds</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$49.900</b> en TodoJuegos\n💡 17% bajo su precio típico\n   Ahorras $10.000 frente a su precio típico ($59.900)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $44.000 (26 nov, TodoJuegos) · típico $49.900 · máximo $81.990\n   ██▃▃▃▃▃▃▃▃▃▃▃▃▃▁▁▁▁▁▁▁▁▃▃▃▃▃▃▃  últimos 30 días\n🎮 Digital: US$29.51 ≈ $30.332 en 🇧🇷 Brasil\n   ➜ El digital es $19.568 más barato, pero no se puede revender\n📈 Precio subió 13% en las últimas 2 semanas\n🔎 Confianza media: 1 tienda y 55 días de historial\n🛒 <a href=\"https://www.todojuegos.cl/Productos/NS2/Sonic-Racing--CrossWorlds/?ref=buscador\">Ir a comprar en TodoJuegos</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:ec8edfe133",
         "text": "⚙️ Sonic Classic Collection · $59.900"
       },
@@ -98,5 +110,5 @@
     }
   ],
   "juego": "Sonic",
-  "revision": "2026-12-10T17:18:20Z"
+  "revision": "2026-12-10T23:17:06Z"
 }
