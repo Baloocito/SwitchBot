@@ -155,20 +155,15 @@
     },
     "2026-12-10": {
       "bombazos": 1,
-      "posts": 3,
+      "posts": 4,
       "slots": [
         "top",
-        "proximos"
+        "proximos",
+        "pack"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-11T16:35-03:00",
-      "ids": [],
-      "message_id": 151,
-      "slot": "tarde"
-    },
     {
       "fecha": "2026-11-11T18:35-03:00",
       "ids": [
@@ -1933,12 +1928,29 @@
       "ids": [],
       "message_id": 356,
       "slot": "proximos"
+    },
+    {
+      "fecha": "2026-12-10T13:35-03:00",
+      "ids": [
+        "fcd6401a7c",
+        "d6309f495c",
+        "9c0c0692d4",
+        "05d33d1211",
+        "a5b49a211f"
+      ],
+      "message_id": 357,
+      "slot": "pack"
     }
   ],
   "publicados": {
     "0512c9e6bf": {
       "fecha": "2026-11-11",
       "precio": 1990,
+      "slot": "pack"
+    },
+    "05d33d1211": {
+      "fecha": "2026-12-10",
+      "precio": 6930,
       "slot": "pack"
     },
     "0708fc3aa9": {
@@ -2621,6 +2633,11 @@
       "precio": 3840,
       "slot": "top"
     },
+    "9c0c0692d4": {
+      "fecha": "2026-12-10",
+      "precio": 1990,
+      "slot": "pack"
+    },
     "9c32301e52": {
       "fecha": "2026-11-19",
       "precio": 34950,
@@ -2667,7 +2684,7 @@
       "slot": "pack"
     },
     "a5b49a211f": {
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-10",
       "precio": 3650,
       "slot": "pack"
     },
@@ -2912,7 +2929,7 @@
       "slot": "fisicos"
     },
     "d6309f495c": {
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-10",
       "precio": 8810,
       "slot": "pack"
     },
@@ -3095,6 +3112,11 @@
       "fecha": "2026-11-29",
       "precio": 26000.0,
       "slot": "fisicos"
+    },
+    "fcd6401a7c": {
+      "fecha": "2026-12-10",
+      "precio": 1990,
+      "slot": "pack"
     },
     "fe0ec25174": {
       "fecha": "2026-11-13",
@@ -3642,5 +3664,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-10T12:05:34.780264-03:00"
+  "ultimo_post": "2026-12-10T13:35:34.264690-03:00"
 }
