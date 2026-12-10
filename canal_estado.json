@@ -1,22 +1,10 @@
 {
   "alarmas": {
     "datos_viejos": "2026-10-20T05:05:34.013783-03:00",
-    "tiendas": "2026-12-10|['Lider (25)']"
+    "tiendas": "2026-12-10|['Lider (26)']"
   },
   "cola": {},
   "dias": {
-    "2026-11-26": {
-      "bombazos": 2,
-      "posts": 7,
-      "slots": [
-        "top",
-        "proximos",
-        "pack",
-        "tarde",
-        "fisicos",
-        "ultima"
-      ]
-    },
     "2026-11-27": {
       "bombazos": 2,
       "posts": 7,
@@ -164,21 +152,14 @@
         "memorias",
         "ultima"
       ]
+    },
+    "2026-12-10": {
+      "bombazos": 1,
+      "posts": 1,
+      "slots": []
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-10T21:05-03:00",
-      "ids": [
-        "691a1dcc95",
-        "674ad9067f",
-        "fa2e35c314",
-        "3a55816950",
-        "6e24b80585"
-      ],
-      "message_id": 148,
-      "slot": "ultima"
-    },
     {
       "fecha": "2026-11-11T09:05-03:00",
       "ids": [
@@ -1947,14 +1928,17 @@
       ],
       "message_id": 353,
       "slot": "ultima"
+    },
+    {
+      "fecha": "2026-12-10T08:35-03:00",
+      "ids": [
+        "c82183fa8c"
+      ],
+      "message_id": 354,
+      "slot": "bombazo"
     }
   ],
   "publicados": {
-    "00c5cbc62f": {
-      "fecha": "2026-11-09",
-      "precio": 5120,
-      "slot": "top"
-    },
     "0512c9e6bf": {
       "fecha": "2026-11-11",
       "precio": 1990,
@@ -2866,9 +2850,9 @@
       "slot": "top"
     },
     "c82183fa8c": {
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-10",
       "precio": 24000.0,
-      "slot": "fisicos"
+      "slot": "bombazo"
     },
     "c86da13e3a": {
       "fecha": "2026-11-12",
@@ -2938,11 +2922,6 @@
     "d6f5f80358": {
       "fecha": "2026-11-15",
       "precio": 8020,
-      "slot": "top"
-    },
-    "d761477e44": {
-      "fecha": "2026-11-09",
-      "precio": 5070,
       "slot": "top"
     },
     "d7783732ed": {
@@ -3661,5 +3640,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-09T21:05:33.205416-03:00"
+  "ultimo_post": "2026-12-10T08:35:31.069784-03:00"
 }
