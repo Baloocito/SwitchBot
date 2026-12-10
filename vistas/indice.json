@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 26,
+    "Lider": 27,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 269,
+  "fisicos": 270,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-10T11:18:25Z",
+  "revision": "2026-12-10T17:18:20Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -72,6 +72,15 @@
       ],
       "orden": 1,
       "slug": "atelier"
+    },
+    {
+      "juego": "Batman",
+      "linea": "🟢 <b>Batman</b> — 🎮 1 desde US$31.62\n   🟢 LEGO Batman: Legacy of the Dark Knight −40%",
+      "nombres": [
+        "lego batman legacy of the dark knight"
+      ],
+      "orden": 1,
+      "slug": "batman"
     },
     {
       "juego": "Bayonetta",
@@ -607,7 +616,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $36.990 · 🎮 1 desde US$5.27\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $36.990 · 🎮 3 desde US$5.27\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat legacy kollection"
@@ -733,7 +742,7 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 5 desde $52.990\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
         "pikmin 1",
         "pikmin 3 deluxe",
@@ -777,11 +786,11 @@
     },
     {
       "juego": "Princess Peach",
-      "linea": "🟢 <b>Princess Peach</b> — 📦 1 desde $49.990\n   🟢 Princess Peach: Showtime! −9%",
+      "linea": "⚪ <b>Princess Peach</b> — 📦 1 desde $54.990",
       "nombres": [
         "princess peach showtime"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "princess-peach"
     },
     {
@@ -922,7 +931,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $34.900 · 🎮 1 desde US$4.04\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $34.900 · 🎮 2 desde US$4.04\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1107,7 +1116,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 11 desde $44.990\n   🟢 HORIPAD Turbo - The Legend of Zelda",
+      "linea": "🟢 <b>Zelda</b> — 📦 10 desde $44.990\n   🟢 HORIPAD Turbo - The Legend of Zelda",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "horipad turbo the legend of zelda",
@@ -1123,5 +1132,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 417
+  "total": 419
 }
