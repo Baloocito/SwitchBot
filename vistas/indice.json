@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 25,
+    "Lider": 26,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 272,
+  "fisicos": 269,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-10T04:31:41Z",
+  "revision": "2026-12-10T11:18:25Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -251,11 +251,9 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 19 desde $24.990\n   🟢 DRAGON QUEST VII Reimagined −18%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 DRAGON QUEST VII Reimagined −7%",
       "nombres": [
-        "dragon quest",
         "dragon quest builders",
-        "dragon quest builders 2",
         "dragon quest i ii hd 2d remake",
         "dragon quest iii hd 2d remake",
         "dragon quest monsters the dark prince",
@@ -659,7 +657,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 41 desde US$1.94\n   🟢 Batora: Lost Haven −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 42 desde US$1.94\n   🟢 Batora: Lost Haven −90%",
       "nombres": [
         "batora lost haven",
         "before we leave",
@@ -697,6 +695,7 @@
         "rogue heroes ruins of tasos",
         "romance of the three kingdoms 8 remake",
         "star wars outlaws gold edition",
+        "starseeker astroneer expeditions",
         "tengoku struggle strayside",
         "the king of fighters xiii global match",
         "the knight witch",
@@ -734,7 +733,7 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 5 desde $52.990\n   🟢 Pikmin 4 −6%",
       "nombres": [
         "pikmin 1",
         "pikmin 3 deluxe",
@@ -746,7 +745,7 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 6 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends arceus",
         "pokemon legends z a",
@@ -810,7 +809,7 @@
     },
     {
       "juego": "Resident Evil Requiem",
-      "linea": "🟢 <b>Resident Evil Requiem</b> — 📦 2 desde $64.900\n   🟢 Resident Evil Requiem",
+      "linea": "🟢 <b>Resident Evil Requiem</b> — 📦 3 desde $64.900\n   🟢 Resident Evil Requiem",
       "nombres": [
         "resident evil requiem"
       ],
@@ -1124,5 +1123,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 421
+  "total": 417
 }

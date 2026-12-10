@@ -14,6 +14,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:8448d4568b",
+        "text": "⚙️ Resident Evil Requiem S2 · $154.990"
+      },
+      "id": "8448d4568b",
+      "nivel": "regular",
+      "nombre": "Resident Evil Requiem",
+      "pct": 11.4,
+      "texto": "🟠 <b>PRECIO REGULAR</b> · −11%\n<b>Resident Evil Requiem (limited)</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$154.990</b> en Falabella 🏪 <i>vende Zoombigdeal</i>\n💡 Apenas 11% bajo la referencia\n   Ahorras $20.000 frente al «antes» que marca la tienda ($174.990)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $154.990 (10 dic, Falabella) · máximo $154.990\n   Historial recién empezando: en 7 días sabré su precio típico\n🎮 Digital: US$59.58 ≈ $61.240 en 🇧🇷 Brasil\n   ➜ El digital es $93.750 más barato, pero no se puede revender\n🔎 Confianza baja: una sola tienda y 1 día de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/161121094/nintendo-switch-2-pro-controller-resident-evil-requiem-limited-edition\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:271f0b0679",
         "text": "⚙️ Resident Evil Requiem S2 · $64.900"
       },
@@ -26,5 +38,5 @@
     }
   ],
   "juego": "Resident Evil Requiem",
-  "revision": "2026-12-10T04:31:41Z"
+  "revision": "2026-12-10T11:18:25Z"
 }
