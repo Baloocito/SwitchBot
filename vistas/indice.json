@@ -1,12 +1,13 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 30,
+    "Lider": 31,
+    "MegaGames": 1,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 283,
+  "fisicos": 300,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,14 +15,15 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-11T11:17:08Z",
+  "revision": "2026-12-11T17:18:18Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
-      "linea": "🟢 <b>Ace Attorney</b> — 📦 3 desde $34.990\n   🟢 Ace Attorney Investigations Collection −9%",
+      "linea": "🟢 <b>Ace Attorney</b> — 📦 3 desde $34.990 · 🎮 4 desde US$5.23\n   🟢 Phoenix Wright: Ace Attorney Trilogy −75%",
       "nombres": [
         "ace attorney investigations collection",
         "apollo justice ace attorney trilogy",
+        "phoenix wright ace attorney trilogy",
         "the great ace attorney chronicles"
       ],
       "orden": 1,
@@ -260,7 +262,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 DRAGON QUEST VII Reimagined −7%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST VII Reimagined −7%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -277,9 +279,10 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
       "nombres": [
-        "ea sports fc 26"
+        "ea sports fc 26",
+        "ea sports fc 27"
       ],
       "orden": 1,
       "slug": "ea-sports-fc"
@@ -336,15 +339,6 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
-    },
-    {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -486,7 +480,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 17 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 18 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -528,7 +522,7 @@
     },
     {
       "juego": "Marvel",
-      "linea": "🟢 <b>Marvel</b> — 📦 1 desde $39.990 · 🎮 1 desde US$4.39\n   🟢 LEGO Marvel Super Heroes −85%",
+      "linea": "🟢 <b>Marvel</b> — 📦 2 desde $19.900 · 🎮 1 desde US$4.39\n   🟢 LEGO Marvel Super Heroes −85%",
       "nombres": [
         "lego marvel super heroes",
         "marvel vs capcom fighting collection arcade classics"
@@ -538,10 +532,14 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 4 desde $34.900\n   🟢 Mega Man 11",
+      "linea": "🟢 <b>Mega Man</b> — 📦 4 desde $34.900 · 🎮 6 desde US$3.38\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
+        "mega man battle network legacy collection vol 1",
+        "mega man battle network legacy collection vol 2",
         "mega man legacy collection",
+        "mega man legacy collection 2",
+        "mega man star force legacy collection",
         "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
@@ -592,7 +590,7 @@
     },
     {
       "juego": "Monster Hunter",
-      "linea": "🟢 <b>Monster Hunter</b> — 📦 11 desde $17.990\n   🟢 Monster Hunter Stories 3: Twisted Reflection −9%",
+      "linea": "🟢 <b>Monster Hunter</b> — 📦 11 desde $17.990 · 🎮 1 desde US$32.65\n   🟢 Monster Hunter Stories 3: Twisted Reflection −45%",
       "nombres": [
         "monster hunter generations ultimate",
         "monster hunter rise",
@@ -607,7 +605,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $36.990 · 🎮 3 desde US$5.25\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $39.900 · 🎮 3 desde US$5.25\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat legacy kollection"
@@ -757,12 +755,14 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 6 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends arceus",
+        "pokemon legends z a",
         "pokemon legends za 2",
         "pokemon lets go pikachu",
         "pokemon scarlet",
+        "pokemon sword",
         "pokemon violet"
       ],
       "orden": 1,
@@ -780,7 +780,7 @@
     },
     {
       "juego": "Pragmata",
-      "linea": "🟢 <b>Pragmata</b> — 📦 2 desde $74.990\n   🟢 PRAGMATA",
+      "linea": "🟢 <b>Pragmata</b> — 📦 2 desde $74.990 · 🎮 1 desde US$34.91\n   🟢 PRAGMATA −33%",
       "nombres": [
         "pragmata"
       ],
@@ -809,11 +809,12 @@
     },
     {
       "juego": "Resident Evil",
-      "linea": "🟢 <b>Resident Evil</b> — 📦 6 desde $39.900\n   🟢 Resident Evil 7 biohazard Gold Edition",
+      "linea": "🟢 <b>Resident Evil</b> — 📦 6 desde $39.900 · 🎮 4 desde US$5.81\n   🟢 Resident Evil Revelations −60%",
       "nombres": [
         "resident evil",
         "resident evil 7 biohazard gold edition",
         "resident evil revelations",
+        "resident evil revelations 2",
         "resident evil village gold edition"
       ],
       "orden": 1,
@@ -821,7 +822,7 @@
     },
     {
       "juego": "Resident Evil Requiem",
-      "linea": "🟢 <b>Resident Evil Requiem</b> — 📦 3 desde $64.900\n   🟢 Resident Evil Requiem",
+      "linea": "🟢 <b>Resident Evil Requiem</b> — 📦 3 desde $64.900 · 🎮 1 desde US$33.84\n   🟢 Resident Evil Requiem −43%",
       "nombres": [
         "resident evil requiem"
       ],
@@ -906,7 +907,7 @@
     },
     {
       "juego": "Soul Reaver",
-      "linea": "⚪ <b>Soul Reaver</b> — 📦 1 desde $36.990",
+      "linea": "⚪ <b>Soul Reaver</b> — 📦 1 desde $42.990",
       "nombres": [
         "legacy of kain soul reaver 1 2 remastered"
       ],
@@ -974,7 +975,7 @@
     },
     {
       "juego": "Street Fighter",
-      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $29.900\n   🟢 Street Fighter 6 −19%",
+      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $29.900 · 🎮 2 desde US$7.51\n   🟢 Street Fighter 30th Anniversary Collection −67%",
       "nombres": [
         "street fighter 30 anniversary collection",
         "street fighter 30th anniversary collection",
@@ -986,10 +987,9 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $54.990\n   🟢 Pro Controller edición Super Smash Bros",
+      "linea": "🟢 <b>Super Smash Bros</b> — 📦 1 desde $99.990\n   🟢 Pro Controller edición Super Smash Bros",
       "nombres": [
-        "pro controller edicion super smash bros",
-        "super smash bros ultimate"
+        "pro controller edicion super smash bros"
       ],
       "orden": 1,
       "slug": "super-smash-bros"
@@ -1120,7 +1120,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 11 desde $44.990\n   🟢 HORIPAD Turbo - The Legend of Zelda",
+      "linea": "🟢 <b>Zelda</b> — 📦 11 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −11%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "horipad turbo the legend of zelda",
@@ -1136,5 +1136,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 431
+  "total": 454
 }

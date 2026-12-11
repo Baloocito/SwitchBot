@@ -954,6 +954,27 @@
     {
       "avisos": [
         {
+          "precio": 94990.0,
+          "tienda": "Falabella",
+          "titulo": "Micro SD 256GB Extreme",
+          "url": "https://www.falabella.com/falabella-cl/product/80890206/micro-sd-sandisk-256gb-extreme"
+        }
+      ],
+      "gb": 256,
+      "marca": "SanDisk",
+      "min_hist": null,
+      "nombre": "microSD 256 GB · SanDisk",
+      "pct": 0,
+      "por_gb": 371,
+      "precio": 94990.0,
+      "ref_tipo": null,
+      "tienda": "Falabella",
+      "tipo": "normal",
+      "url": "https://www.falabella.com/falabella-cl/product/80890206/micro-sd-sandisk-256gb-extreme"
+    },
+    {
+      "avisos": [
+        {
           "precio": 219990.0,
           "tienda": "Falabella",
           "titulo": "Micro SD 512GB Extreme",
@@ -973,7 +994,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-11T11:17:08Z",
+  "revision": "2026-12-11T17:18:18Z",
   "seguimientos": [
     {
       "avisos": [

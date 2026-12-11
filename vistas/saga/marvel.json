@@ -5,13 +5,25 @@
         "callback_data": "a:47ab930126",
         "text": "⚙️ LEGO Marvel Super Heroes · US$4.39"
       },
-      "con_fisico": false,
+      "con_fisico": true,
       "id": "47ab930126",
       "nivel": "compra",
       "nombre": "LEGO Marvel Super Heroes",
       "pct": 85.0,
-      "texto": "🟢 <b>COMPRA YA</b> · −85%\n<b>LEGO Marvel Super Heroes</b>\n🕹️ Switch 1 · 🎮 Digital (eShop)\n💰 <b>US$4.39</b> ≈ $4.496 en 🇨🇱 Chile\n   Precio en la tienda: $4.499 CLP\n💡 Oferta de −85% en la eShop\n🏷️ Normal US$29.29 → ahorras US$24.90 · ⏳ termina el 31 dic (en 20 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-marvel-super-heroes-switch/\">US$4.39</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/lego-marvel-super-heroes-switch/\">US$5.21</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/lego-marvel-super-heroes-switch/\">US$5.25</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/lego-marvel-super-heroes-switch/\">US$5.99</a>\n   🇨🇴 <a href=\"https://www.nintendo.com/es-co/store/products/lego-marvel-super-heroes-switch/\">US$6.54</a>\n   El más caro: 🇵🇪 US$7.12\n📈 Mínimo US$4.34 (1 dic en 🇨🇱 Chile)\n   ███████████████████▁▁▁▁▁▁▁▁▁▁▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-marvel-super-heroes-switch/\">Ver en la eShop de Chile</a>",
+      "texto": "🟢 <b>COMPRA YA</b> · −85%\n<b>LEGO Marvel Super Heroes</b>\n🕹️ Switch 1 · 🎮 Digital (eShop)\n💰 <b>US$4.39</b> ≈ $4.496 en 🇨🇱 Chile\n   Precio en la tienda: $4.499 CLP\n💡 Oferta de −85% en la eShop\n🏷️ Normal US$29.29 → ahorras US$24.90 · ⏳ termina el 31 dic (en 20 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-marvel-super-heroes-switch/\">US$4.39</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/lego-marvel-super-heroes-switch/\">US$5.21</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/lego-marvel-super-heroes-switch/\">US$5.25</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/lego-marvel-super-heroes-switch/\">US$5.99</a>\n   🇨🇴 <a href=\"https://www.nintendo.com/es-co/store/products/lego-marvel-super-heroes-switch/\">US$6.54</a>\n   El más caro: 🇵🇪 US$7.12\n📦 Físico: $19.900 en TodoJuegos → el digital te ahorra $15.404\n📈 Mínimo US$4.34 (1 dic en 🇨🇱 Chile)\n   ███████████████████▁▁▁▁▁▁▁▁▁▁▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-marvel-super-heroes-switch/\">Ver en la eShop de Chile</a>",
       "tipo": "digital"
+    },
+    {
+      "boton": {
+        "callback_data": "a:c8ed343ac3",
+        "text": "⚙️ LEGO Marvel Super Heroes · $19.900"
+      },
+      "id": "c8ed343ac3",
+      "nivel": "normal",
+      "nombre": "LEGO Marvel Super Heroes",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>LEGO Marvel Super Heroes</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$19.900</b> en TodoJuegos\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $19.900 (11 dic, TodoJuegos) · máximo $19.900\n   Historial recién empezando: en 7 días sabré su precio típico\n🎮 Digital: US$4.39 ≈ $4.496 en 🇨🇱 Chile (−85%)\n   ➜ El digital es $15.404 más barato, pero no se puede revender\n🔎 Confianza baja: una sola tienda y 1 día de historial\n🛒 <a href=\"https://www.todojuegos.cl/Productos/NSWI/LEGO-Marvel-Super-Heroes/?ref=buscador\">Ir a comprar en TodoJuegos</a>",
+      "tipo": "fisico"
     },
     {
       "boton": {
@@ -27,5 +39,5 @@
     }
   ],
   "juego": "Marvel",
-  "revision": "2026-12-11T11:17:08Z"
+  "revision": "2026-12-11T17:18:18Z"
 }

@@ -15,6 +15,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:b7489c6a75",
+        "text": "⚙️ Overcooked Edition · $39.990"
+      },
+      "id": "b7489c6a75",
+      "nivel": "regular",
+      "nombre": "Overcooked Edition",
+      "pct": 11.1,
+      "texto": "🟠 <b>PRECIO REGULAR</b> · −11%\n<b>Overcooked Edition</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$39.990</b> en Sniper\n💡 Apenas 11% bajo la referencia\n   Ahorras $5.000 frente a la otra tienda ($44.990)\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://sniper.cl/products/overcooked-edition-nintendo-switch\">$39.990 Sniper</a>\n   🥈 <a href=\"https://www.falabella.com/falabella-cl/product/161066180/overcooked-edition-nintendo-switch\">$44.990 Falabella</a> 🏪 Sniper (+$5.000)\n📈 Mínimo $39.990 (10 dic, Sniper) · máximo $39.990\n   ▄▄  últimos 2 días\n🔎 Confianza media: 2 tiendas y 2 días de historial\n🛒 <a href=\"https://sniper.cl/products/overcooked-edition-nintendo-switch\">Ir a comprar en Sniper</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:157abc5880",
         "text": "⚙️ Overcooked! All You Can Eat · $49.990"
       },
@@ -23,18 +35,6 @@
       "nombre": "Overcooked! All You Can Eat",
       "pct": 0,
       "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Overcooked! All You Can Eat</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$49.990</b> en Falabella 🏪 <i>vende Sniper</i>\n💡 Está a su precio de siempre\n🏷️ La tienda marca «antes $59.990» (−17%)\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://www.falabella.com/falabella-cl/product/148485782/Overcooked-All-You-Can-Eat-Nintendo-Switch-Sniper\">$49.990 Falabella</a> 🏪 Sniper\n   🥈 <a href=\"https://sniper.cl/products/overcooked-all-you-can-eat-nintendo-switch-sniper-1\">$49.990 Sniper</a> (+$0)\n📈 Mínimo $42.990 (2 dic, Paris) · típico $49.990 · máximo $49.990\n   ████████████████████▁█████████  últimos 30 días\n🎮 Digital: US$24.85 ≈ $25.450 en 🇲🇽 México\n   ➜ El digital es $24.540 más barato, pero no se puede revender\n🔎 Confianza media: 2 tiendas y 59 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/148485782/Overcooked-All-You-Can-Eat-Nintendo-Switch-Sniper\">Ir a comprar en Falabella</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
-        "callback_data": "a:b7489c6a75",
-        "text": "⚙️ Overcooked! Edition · $39.990"
-      },
-      "id": "b7489c6a75",
-      "nivel": "normal",
-      "nombre": "Overcooked! Edition",
-      "pct": 0,
-      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Overcooked! Edition</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$39.990</b> en Sniper\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $39.990 (10 dic, Sniper) · máximo $39.990\n   ▄▄  últimos 2 días\n🔎 Confianza baja: una sola tienda y 2 días de historial\n🛒 <a href=\"https://sniper.cl/products/overcooked-edition-nintendo-switch\">Ir a comprar en Sniper</a>",
       "tipo": "fisico"
     },
     {
@@ -51,5 +51,5 @@
     }
   ],
   "juego": "Overcooked",
-  "revision": "2026-12-11T11:17:08Z"
+  "revision": "2026-12-11T17:18:18Z"
 }
