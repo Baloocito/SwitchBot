@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 29,
+    "Lider": 30,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 285,
+  "fisicos": 283,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-11T05:18:05Z",
+  "revision": "2026-12-11T11:17:08Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -198,7 +198,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -322,15 +322,6 @@
       ],
       "orden": 1,
       "slug": "final-fantasy"
-    },
-    {
-      "juego": "Final Fantasy VII Rebirth",
-      "linea": "⚪ <b>Final Fantasy VII Rebirth</b> — 📦 1 desde $69.990",
-      "nombres": [
-        "final fantasy vii rebirth"
-      ],
-      "orden": 4,
-      "slug": "final-fantasy-vii-rebirth"
     },
     {
       "juego": "Fire Emblem",
@@ -666,7 +657,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 54 desde US$1.94\n   🟢 Batora: Lost Haven −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 53 desde US$1.94\n   🟢 Batora: Lost Haven −90%",
       "nombres": [
         "batora lost haven",
         "before we leave",
@@ -720,7 +711,6 @@
         "the king of fighters xiii global match",
         "the knight witch",
         "the serpent rogue",
-        "this war of mine complete edition",
         "townscaper",
         "under night in birth ii sys celes",
         "wall world 2",
@@ -767,12 +757,10 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 6 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends arceus",
-        "pokemon legends z a",
         "pokemon legends za 2",
-        "pokemon lets go eevee",
         "pokemon lets go pikachu",
         "pokemon scarlet",
         "pokemon violet"
@@ -969,8 +957,9 @@
     },
     {
       "juego": "Story of Seasons",
-      "linea": "🟢 <b>Story of Seasons</b> — 📦 12 desde $29.990\n   🟢 Harvest Moon: Mad Dash −14%",
+      "linea": "🟢 <b>Story of Seasons</b> — 📦 12 desde $29.990 · 🎮 1 desde US$48.86\n   🟢 Harvest Moon: Mad Dash −14%",
       "nombres": [
+        "harvest moon echoes of teradea nintendo switch 2 edition",
         "harvest moon light of hope europeo",
         "harvest moon light of hope se complete snipercl",
         "harvest moon light of hope special edition",
@@ -1131,7 +1120,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 12 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −17%",
+      "linea": "🟢 <b>Zelda</b> — 📦 11 desde $44.990\n   🟢 HORIPAD Turbo - The Legend of Zelda",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "horipad turbo the legend of zelda",
@@ -1147,5 +1136,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 436
+  "total": 431
 }
