@@ -155,8 +155,8 @@
       ]
     },
     "2026-12-11": {
-      "bombazos": 1,
-      "posts": 3,
+      "bombazos": 2,
+      "posts": 4,
       "slots": [
         "top",
         "pack"
@@ -164,16 +164,6 @@
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-12T18:35-03:00",
-      "ids": [
-        "5811645384",
-        "7ec5a3dfda",
-        "7b02474c57"
-      ],
-      "message_id": 159,
-      "slot": "fisicos"
-    },
     {
       "fecha": "2026-11-12T21:05-03:00",
       "ids": [
@@ -1939,6 +1929,14 @@
       ],
       "message_id": 364,
       "slot": "pack"
+    },
+    {
+      "fecha": "2026-12-11T15:05-03:00",
+      "ids": [
+        "d4e2871c4c"
+      ],
+      "message_id": 365,
+      "slot": "bombazo"
     }
   ],
   "publicados": {
@@ -2927,6 +2925,11 @@
       "precio": 3000,
       "slot": "pack"
     },
+    "d4e2871c4c": {
+      "fecha": "2026-12-11",
+      "precio": 38940,
+      "slot": "bombazo"
+    },
     "d5b06ae960": {
       "fecha": "2026-11-26",
       "precio": 17250,
@@ -3659,5 +3662,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-11T13:35:33.011717-03:00"
+  "ultimo_post": "2026-12-11T15:05:34.038078-03:00"
 }
