@@ -376,19 +376,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/final-fantasy-resonance-switch-2/"
   },
-  "0261846a2e": {
-    "clave": "70010000051814",
-    "juego": "🔍 Otros juegos",
-    "min": 4.81,
-    "moneda": "USD",
-    "nombre": "Super Woden GP",
-    "plataforma": "Switch",
-    "precio": 9.76,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/super-woden-gp-switch/"
-  },
   "02651e69ba": {
     "clave": "70010000097228",
     "juego": "🔍 Otros juegos",
@@ -701,6 +688,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/danganronpa-2x2-switch/"
   },
+  "03d12a6309": {
+    "clave": "70010000104426",
+    "juego": "🔍 Otros juegos",
+    "min": 3.5,
+    "moneda": "USD",
+    "nombre": "CloverPit",
+    "plataforma": "Switch",
+    "precio": 3.37,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/cloverpit-switch/"
+  },
   "0418ce607c": {
     "clave": "70010000080347",
     "juego": "🔍 Otros juegos",
@@ -895,6 +895,19 @@
     "tienda": "8 Bits",
     "tipo": "fisico",
     "url": "https://8-bits.cl/products/sunsoft-is-back-retro-game-selection-nsw-japan-import"
+  },
+  "0535b32256": {
+    "clave": "70010000030990",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Kwaidan ～Azuma manor story～",
+    "plataforma": "Switch",
+    "precio": 2.64,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/kwaidan-azuma-manor-story-switch/"
   },
   "053df662aa": {
     "clave": "70010000058686",
@@ -1662,6 +1675,19 @@
     "tienda": "Falabella",
     "tipo": "fisico",
     "url": "https://www.falabella.com/falabella-cl/product/149598462/Street-Fighter-30-Anniversary-Collection-Switch"
+  },
+  "0989cda5dd": {
+    "clave": "70010000078903",
+    "juego": "🔍 Otros juegos",
+    "min": 5.15,
+    "moneda": "USD",
+    "nombre": "Teenage Mutant Ninja Turtles: Splintered Fate",
+    "plataforma": "Switch",
+    "precio": 5.0,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/teenage-mutant-ninja-turtles-splintered-fate-switch/"
   },
   "09966a31d3": {
     "clave": "70010000036838",
@@ -2814,11 +2840,24 @@
     "moneda": "CLP",
     "nombre": "OCTOPATH TRAVELER 0",
     "plataforma": "Switch 2",
-    "precio": 59990.0,
+    "precio": 59900.0,
     "saga": "octopath-traveler",
-    "tienda": "8 Bits",
+    "tienda": "TodoJuegos",
     "tipo": "fisico",
-    "url": "https://8-bits.cl/products/octopath-traveler-0-nintendo-switch-2"
+    "url": "https://www.todojuegos.cl/Productos/NS2/Octopath-Traveler-0/?ref=buscador"
+  },
+  "1025b3136f": {
+    "clave": "capcom belt action collection japone|Switch",
+    "juego": "🔍 Otros juegos",
+    "min": 50000.0,
+    "moneda": "CLP",
+    "nombre": "Capcom Belt Action Collection Japones",
+    "plataforma": "Switch",
+    "precio": 50000.0,
+    "saga": "otros-juegos",
+    "tienda": "Paris",
+    "tipo": "fisico",
+    "url": "https://www.paris.cl/capcom-belt-action-collection-nintendo-switch-japones-MK67PL6ZV0.html"
   },
   "1032038cbd": {
     "clave": "rune factory 5|Switch",
@@ -2858,6 +2897,19 @@
     "tienda": "eShop BR",
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/mega-man-x-legacy-collection-2-switch/"
+  },
+  "10a1d9a407": {
+    "clave": "70010000045207",
+    "juego": "🔍 Otros juegos",
+    "min": 4.92,
+    "moneda": "USD",
+    "nombre": "A Boy and His Blob",
+    "plataforma": "Switch",
+    "precio": 4.02,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/a-boy-and-his-blob-switch/"
   },
   "10acfcb6c8": {
     "clave": "70010000019945",
@@ -2918,11 +2970,11 @@
     "moneda": "CLP",
     "nombre": "Disney Magical World 2: Enchanted Edition",
     "plataforma": "Switch",
-    "precio": 54990.0,
+    "precio": 32990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/disney-magical-world-2-enchanted-edition-switch"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/disney-magical-world-2-enchanted-edition-nsw/"
   },
   "10f406d948": {
     "clave": "70010000137592",
@@ -3687,9 +3739,9 @@
     "plataforma": "Switch",
     "precio": 139990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/terrifier-the-artcade-game-collectors-edition-nintendo-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/150678145/terrifier-the-artcade-game-collectors-edition-nintendo-switch"
   },
   "1552ad211d": {
     "clave": "70010000104292",
@@ -3833,6 +3885,19 @@
     "tienda": "Falabella",
     "tipo": "fisico",
     "url": "https://www.falabella.com/falabella-cl/product/159201234/tetris-99-nintendo-switch"
+  },
+  "1637ba5cc4": {
+    "clave": "70070000021823",
+    "juego": "🔍 Otros juegos",
+    "min": 26.42,
+    "moneda": "USD",
+    "nombre": "Ace Attorney Anthology",
+    "plataforma": "Switch",
+    "precio": 24.97,
+    "saga": "otros-juegos",
+    "tienda": "eShop MX",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-mx/store/products/ace-attorney-anthology-switch/"
   },
   "164cc9d774": {
     "clave": "70010000141218",
@@ -4777,11 +4842,11 @@
     "moneda": "CLP",
     "nombre": "FINAL FANTASY X/X-2 HD Remaster",
     "plataforma": "Switch",
-    "precio": 39990.0,
+    "precio": 37990.0,
     "saga": "otros-juegos",
-    "tienda": "8 Bits",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://8-bits.cl/products/final-fantasy-xx-2-hd-remaster-nsw"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/final-fantasy-x-x-2-hd-remaster-nsw/"
   },
   "1b2071d260": {
     "clave": "70010000040580",
@@ -4816,11 +4881,11 @@
     "moneda": "CLP",
     "nombre": "Pokémon Shining Pearl",
     "plataforma": "Switch",
-    "precio": 53990.0,
+    "precio": 49990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/154302943/pokemon-shining-pearl-nintendo-switch"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/pokemon-shining-pearl-nsw/"
   },
   "1b74985a47": {
     "clave": "70010000015364",
@@ -5258,11 +5323,11 @@
     "moneda": "CLP",
     "nombre": "CAPTAIN TSUBASA 2: WORLD FIGHTERS",
     "plataforma": "Switch",
-    "precio": 74990.0,
+    "precio": 66990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/157558589/captain-tsubasa-2-world-fighters-nintendo-switch"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/8327/"
   },
   "1da15d1bfa": {
     "clave": "70010000015509",
@@ -5302,6 +5367,19 @@
     "tienda": "eShop CA",
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/fill-a-pix-phils-epic-adventure-switch/"
+  },
+  "1dafcda357": {
+    "clave": "70010000100634",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Detective Dotson",
+    "plataforma": "Switch",
+    "precio": 2.71,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/detective-dotson-switch/"
   },
   "1db543fb9e": {
     "clave": "70010000075646",
@@ -5635,11 +5713,11 @@
     "moneda": "CLP",
     "nombre": "Human: Fall Flat",
     "plataforma": "Switch",
-    "precio": 42990.0,
+    "precio": 41990.0,
     "saga": "otros-juegos",
-    "tienda": "Paris",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/human-fall-flat-dream-collection-nintendo-switch-MK9KHGEGIU.html"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/human-fall-flat-dream-collection-nsw/"
   },
   "1fda6e016d": {
     "clave": "70010000099095",
@@ -5991,6 +6069,19 @@
     "tienda": "eShop CA",
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/aca-neogeo-fatal-fury-switch/"
+  },
+  "21a4d02005": {
+    "clave": "70010000048350",
+    "juego": "🔍 Otros juegos",
+    "min": 8.72,
+    "moneda": "USD",
+    "nombre": "Capcom Fighting Collection",
+    "plataforma": "Switch",
+    "precio": 8.38,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/capcom-fighting-collection-switch/"
   },
   "21afd7e8b3": {
     "clave": "70010000053910",
@@ -6395,6 +6486,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/construction-ramp-jumping-switch/"
   },
+  "2396d9a62b": {
+    "clave": "70010000113876",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Devil May Cry 5 Devil Hunter Edition",
+    "plataforma": "Switch 2",
+    "precio": 25.05,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/devil-may-cry-5-devil-hunter-edition-switch-2/"
+  },
   "23a14881a3": {
     "clave": "70010000098749",
     "juego": "Atelier",
@@ -6670,13 +6774,13 @@
   },
   "254e1d4b10": {
     "clave": "sonic x shadow generations|Switch",
-    "juego": "🔍 Otros juegos",
+    "juego": "Sonic",
     "min": 29000.0,
     "moneda": "CLP",
     "nombre": "SONIC X SHADOW GENERATIONS",
     "plataforma": "Switch",
     "precio": 34900.0,
-    "saga": "otros-juegos",
+    "saga": "sonic",
     "tienda": "TodoJuegos",
     "tipo": "fisico",
     "url": "https://www.todojuegos.cl/Productos/NSWI/Sonic-X-Shadow-Generations/?ref=buscador"
@@ -6688,11 +6792,11 @@
     "moneda": "CLP",
     "nombre": "KINGDOM HEARTS Melody of Memory",
     "plataforma": "Switch",
-    "precio": 39720.0,
+    "precio": 48990.0,
     "saga": "kingdom-hearts",
-    "tienda": "Sniper",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/kingdom-hearts-melody-of-memory-switch-fisico-sniper"
+    "url": "https://www.paris.cl/kingdom-hearts-melody-of-memory-nintendo-switch-MK676DVLJW.html"
   },
   "25592acab8": {
     "clave": "70010000036441",
@@ -6719,19 +6823,6 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/lego-voyagers-switch-2/"
-  },
-  "2564638906": {
-    "clave": "70010000055940",
-    "juego": "🔍 Otros juegos",
-    "min": 2.69,
-    "moneda": "USD",
-    "nombre": "EchoBlade",
-    "plataforma": "Switch",
-    "precio": 6.83,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/echoblade-switch/"
   },
   "2574775bb8": {
     "clave": "70010000034661",
@@ -7806,11 +7897,11 @@
     "moneda": "CLP",
     "nombre": "Star Wars Jedi Knight Collection Europeo",
     "plataforma": "Switch",
-    "precio": 39990.0,
+    "precio": 30990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/154357883/star-wars-jedi-knight-collection-europeo-nintendo-switch"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/star-wars-jedi-knight-jedi-academy-nsw/"
   },
   "2a76405237": {
     "clave": "70010000071355",
@@ -7838,6 +7929,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/steve-jacksons-sorcery-switch/"
   },
+  "2a821b7c04": {
+    "clave": "70010000129932",
+    "juego": "🔍 Otros juegos",
+    "min": 15.33,
+    "moneda": "USD",
+    "nombre": "Queen's Domain",
+    "plataforma": "Switch 2",
+    "precio": 13.72,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/queens-domain-switch-2/"
+  },
   "2a86ec865a": {
     "clave": "pepper grinder|Switch",
     "juego": "🔍 Otros juegos",
@@ -7850,6 +7954,32 @@
     "tienda": "8 Bits",
     "tipo": "fisico",
     "url": "https://8-bits.cl/products/pepper-grinder-nsw"
+  },
+  "2a8b0c2e3e": {
+    "clave": "70010000062008",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "PJ Masks Power Heroes: Mighty Alliance",
+    "plataforma": "Switch",
+    "precio": 6.95,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/pj-masks-power-heroes-mighty-alliance-switch/"
+  },
+  "2a95641cb6": {
+    "clave": "final fantasy vii rebirth|Switch 2",
+    "juego": "Final Fantasy VII Rebirth",
+    "min": 53000.0,
+    "moneda": "CLP",
+    "nombre": "FINAL FANTASY VII REBIRTH",
+    "plataforma": "Switch 2",
+    "precio": 59900.0,
+    "saga": "final-fantasy-vii-rebirth",
+    "tienda": "TodoJuegos",
+    "tipo": "fisico",
+    "url": "https://www.todojuegos.cl/Productos/NS2/Final-Fantasy-VII-Rebirth/?ref=buscador"
   },
   "2abf396467": {
     "clave": "70010000042934",
@@ -8560,11 +8690,11 @@
     "moneda": "CLP",
     "nombre": "Mega Man Legacy Collection",
     "plataforma": "Switch",
-    "precio": 52990.0,
+    "precio": 49990.0,
     "saga": "mega-man",
-    "tienda": "8 Bits",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://8-bits.cl/products/mega-man-battle-network-legacy-collection-nsw"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/mega-man-battle-network-legacy-collection-nsw/"
   },
   "2ddc0580bb": {
     "clave": "70010000030002",
@@ -8813,6 +8943,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/chrono-cross-the-radical-dreamers-edition-switch/"
   },
+  "2ed84c1537": {
+    "clave": "70010000004346",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Onimusha: Warlords",
+    "plataforma": "Switch",
+    "precio": 7.41,
+    "saga": "otros-juegos",
+    "tienda": "eShop MX",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-mx/store/products/onimusha-warlords-switch/"
+  },
   "2ee56d3d1e": {
     "clave": "70010000099951",
     "juego": "Drag x Drive",
@@ -8903,19 +9046,6 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/resident-evil-2-deluxe-edition-switch-2/"
-  },
-  "2f565476a2": {
-    "clave": "70010000059168",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Freud's Bones - The Game",
-    "plataforma": "Switch",
-    "precio": 4.88,
-    "saga": "otros-juegos",
-    "tienda": "eShop BR",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/pt-br/store/products/freuds-bones-the-game-switch/"
   },
   "2f69f4437c": {
     "clave": "fire emblem three hope se collector|Switch",
@@ -9093,11 +9223,11 @@
     "moneda": "CLP",
     "nombre": "Bendy and the Dark Revival",
     "plataforma": "Switch",
-    "precio": 44990.0,
+    "precio": 39990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/bendy-and-the-dark-revival-switch"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/bendy-and-the-dark-revival-nsw/"
   },
   "30d6d0749b": {
     "clave": "70010000043147",
@@ -9215,6 +9345,19 @@
     "tienda": "eShop BR",
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/defend-the-rook-switch/"
+  },
+  "312fdd6c8b": {
+    "clave": "70010000076184",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Europa",
+    "plataforma": "Switch",
+    "precio": 4.05,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/europa-switch/"
   },
   "31397a1350": {
     "clave": "70010000092957",
@@ -9626,11 +9769,11 @@
     "moneda": "CLP",
     "nombre": "NieR:Automata The End of YoRHa Edition",
     "plataforma": "Switch",
-    "precio": 44900.0,
+    "precio": 57990.0,
     "saga": "nier",
-    "tienda": "TodoJuegos",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.todojuegos.cl/Productos/NSWI/Nier-Automata-The-End-of-YoRHa-Edition/?ref=buscador"
+    "url": "https://www.falabella.com/falabella-cl/product/115773406/Nier-Automata-Yorha-Edition-Switch"
   },
   "32e7e6ed62": {
     "clave": "70010000016852",
@@ -10226,9 +10369,9 @@
     "plataforma": "Switch",
     "precio": 49990.0,
     "saga": "otros-juegos",
-    "tienda": "Paris",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/super-bomberman-r-2-eu-switch-fisico-sniper-MKDH5GSBXD.html"
+    "url": "https://sniper.cl/products/super-bomberman-r-2-eu-switch-fisico-sniper"
   },
   "3747a5aee5": {
     "clave": "70010000094904",
@@ -10346,19 +10489,6 @@
     "tienda": "TodoJuegos",
     "tipo": "fisico",
     "url": "https://www.todojuegos.cl/Productos/NS2/Rayman-Legends-Retold-Launch-Edition/?ref=buscador"
-  },
-  "37e2822245": {
-    "clave": "captain toad treasure tracker|Switch",
-    "juego": "Captain Toad",
-    "min": 39990.0,
-    "moneda": "CLP",
-    "nombre": "Captain Toad: Treasure Tracker",
-    "plataforma": "Switch",
-    "precio": 44990.0,
-    "saga": "captain-toad",
-    "tienda": "8 Bits",
-    "tipo": "fisico",
-    "url": "https://8-bits.cl/products/captain-toad-treasure-tracker-nsw-usa"
   },
   "37ea0bf808": {
     "clave": "70010000076972",
@@ -11212,11 +11342,11 @@
     "moneda": "CLP",
     "nombre": "OCTOPATH TRAVELER II",
     "plataforma": "Switch",
-    "precio": 54990.0,
+    "precio": 46990.0,
     "saga": "octopath-traveler",
-    "tienda": "8 Bits",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://8-bits.cl/products/octopath-traveler-ii-nsw"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/octopath-traveler-ii-nsw/"
   },
   "3d1223dee4": {
     "clave": "legend heroe trail cold steel iii|Switch",
@@ -11608,6 +11738,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/pool-pro-gold-switch/"
   },
+  "3edbc3d081": {
+    "clave": "70010000069221",
+    "juego": "🔍 Otros juegos",
+    "min": 8.13,
+    "moneda": "USD",
+    "nombre": "Roots of Pacha",
+    "plataforma": "Switch",
+    "precio": 5.91,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/roots-of-pacha-switch/"
+  },
   "3ee40b6deb": {
     "clave": "70010000097556",
     "juego": "🔍 Otros juegos",
@@ -11751,19 +11894,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/dragon-quest-iii-hd-2d-remake-switch/"
   },
-  "3f9d1eb9a6": {
-    "clave": "70010000050928",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Drunken Fist 2 : Zombie Hangover",
-    "plataforma": "Switch",
-    "precio": 5.86,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/drunken-fist-2-zombie-hangover-switch/"
-  },
   "3fad87284f": {
     "clave": "70010000121842",
     "juego": "🔍 Otros juegos",
@@ -11834,13 +11964,13 @@
     "juego": "🔍 Otros juegos",
     "min": 59990.0,
     "moneda": "CLP",
-    "nombre": "Andro Dunos 2",
+    "nombre": "Andro Dunos 2 - Sniper",
     "plataforma": "Switch",
     "precio": 59990.0,
     "saga": "otros-juegos",
-    "tienda": "Paris",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/andro-dunos-2-switch-fisico-sniper-MK1GTKYF9C.html"
+    "url": "https://sniper.cl/products/andro-dunos-2-switch-fisico-sniper"
   },
   "3fe743239a": {
     "clave": "70070000013875",
@@ -12122,11 +12252,11 @@
     "moneda": "CLP",
     "nombre": "Big Rumble Boxing Creed Champions",
     "plataforma": "Switch",
-    "precio": 39990.0,
+    "precio": 39720.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/big-rumble-boxing-creed-champions-switch-fisico-sniper"
+    "url": "https://www.paris.cl/big-rumble-boxing-creed-champions-switch-fisico-sniper-MKK50553W9.html"
   },
   "417e2a483f": {
     "clave": "70010000044598",
@@ -12270,19 +12400,6 @@
     "tienda": "eShop MX",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/bravery-and-greed-switch/"
-  },
-  "41cfb88745": {
-    "clave": "70010000062117",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Package Rush",
-    "plataforma": "Switch",
-    "precio": 11.76,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/package-rush-switch/"
   },
   "41d45bd799": {
     "clave": "world of horror|Switch",
@@ -12478,6 +12595,19 @@
     "tienda": "eShop CA",
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/kingdom-hearts-hd-2-8-final-chapter-prologue-cloud-version-switch/"
+  },
+  "42f06d9af5": {
+    "clave": "70010000021184",
+    "juego": "🔍 Otros juegos",
+    "min": 1.97,
+    "moneda": "USD",
+    "nombre": "Woodle Tree 2: Deluxe",
+    "plataforma": "Switch",
+    "precio": 1.94,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/woodle-tree-2-deluxe-switch/"
   },
   "43025f4e76": {
     "clave": "monster hunter generations ultimate|Switch",
@@ -13714,19 +13844,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/samurai-katana-rampage-stickman-saga-switch/"
   },
-  "495a6b25ba": {
-    "clave": "70010000027743",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Brotherhood United",
-    "plataforma": "Switch",
-    "precio": 6.25,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/brotherhood-united-switch/"
-  },
   "496d153aa8": {
     "clave": "blue reflection second light euro import|Switch",
     "juego": "🔍 Otros juegos",
@@ -13792,19 +13909,6 @@
     "tipo": "fisico",
     "url": "https://sniper.cl/products/bramble-the-mountain-king-switch-fisico-sniper"
   },
-  "498cc8913c": {
-    "clave": "70010000051598",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Bit Orchard: Animal Valley",
-    "plataforma": "Switch",
-    "precio": 5.25,
-    "saga": "otros-juegos",
-    "tienda": "eShop BR",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/pt-br/store/products/bit-orchard-animal-valley-switch/"
-  },
   "498f70f953": {
     "clave": "riverbond|Switch",
     "juego": "🔍 Otros juegos",
@@ -13814,9 +13918,9 @@
     "plataforma": "Switch",
     "precio": 49990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/riverbond-switch-fisico-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/129693513/Riverbond-Switch-Fisico-Sniper"
   },
   "49ac00deda": {
     "clave": "70010000012523",
@@ -14074,9 +14178,9 @@
     "plataforma": "Switch",
     "precio": 49990.0,
     "saga": "otros-juegos",
-    "tienda": "8 Bits",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://8-bits.cl/products/super-mario-rpg-nsw"
+    "url": "https://www.paris.cl/super-mario-rpg-nintendo-switch-MKSYFC94NB.html"
   },
   "4b8e01508e": {
     "clave": "70010000009167",
@@ -14090,6 +14194,19 @@
     "tienda": "eShop CA",
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/dragon-quest-builders-2-switch/"
+  },
+  "4b922f0f2e": {
+    "clave": "70010000027358",
+    "juego": "🔍 Otros juegos",
+    "min": 7.02,
+    "moneda": "USD",
+    "nombre": "realMyst: Masterpiece Edition",
+    "plataforma": "Switch",
+    "precio": 6.95,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/realmyst-masterpiece-edition-switch/"
   },
   "4bc3331dae": {
     "clave": "aca neogeo selection vol 3 fisco|Switch",
@@ -14139,9 +14256,9 @@
     "plataforma": "Switch",
     "precio": 39720.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/darksiders-genesis-switch-sniper"
+    "url": "https://www.paris.cl/darksiders-genesis-switch-sniper-MKAENMD7UU.html"
   },
   "4bffff7574": {
     "clave": "70010000121595",
@@ -14507,6 +14624,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/iris-school-of-wizardry-vinculum-hearts-switch/"
   },
+  "4dd7e42d8b": {
+    "clave": "70010000089963",
+    "juego": "🔍 Otros juegos",
+    "min": 2.89,
+    "moneda": "USD",
+    "nombre": "Rendering Ranger: R2 [Rewind]",
+    "plataforma": "Switch",
+    "precio": 2.53,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/rendering-ranger-r2-rewind-switch/"
+  },
   "4ddd2845a0": {
     "clave": "70010000051252",
     "juego": "🔍 Otros juegos",
@@ -14557,7 +14687,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148475144/fairy-tail-nintendo-switch-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/110418770/Fairy-Tail-Nintendo-Switch-Sniper"
   },
   "4e16c630c2": {
     "clave": "70010000064556",
@@ -15326,6 +15456,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/anime-girls-lady-liberty-switch/"
   },
+  "519c208ec6": {
+    "clave": "70010000041536",
+    "juego": "🔍 Otros juegos",
+    "min": 9.24,
+    "moneda": "USD",
+    "nombre": "DreamWorks Dragons: Legends of The Nine Realms",
+    "plataforma": "Switch",
+    "precio": 6.78,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/dreamworks-dragons-legends-of-the-nine-realms-switch/"
+  },
   "51a1cf2734": {
     "clave": "70010000131803",
     "juego": "🔍 Otros juegos",
@@ -15390,6 +15533,19 @@
     "tienda": "eShop BR",
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/resident-evil-6-switch/"
+  },
+  "51f7d17bb6": {
+    "clave": "70010000093449",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Mai: Child of Ages",
+    "plataforma": "Switch",
+    "precio": 9.02,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/mai-child-of-ages-switch/"
   },
   "5220f77e7e": {
     "clave": "70010000028503",
@@ -15521,19 +15677,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/wing-of-darkness-switch/"
   },
-  "52eb4ed2a4": {
-    "clave": "rugrat adventure in gameland|Switch",
-    "juego": "🔍 Otros juegos",
-    "min": 49990.0,
-    "moneda": "CLP",
-    "nombre": "Rugrats: Adventures in Gameland",
-    "plataforma": "Switch",
-    "precio": 49990.0,
-    "saga": "otros-juegos",
-    "tienda": "8 Bits",
-    "tipo": "fisico",
-    "url": "https://8-bits.cl/products/rugrats-adventures-in-gameland-nsw"
-  },
   "52f6cdebac": {
     "clave": "the plucky squire|Switch",
     "juego": "🔍 Otros juegos",
@@ -15619,11 +15762,11 @@
     "moneda": "CLP",
     "nombre": "DRAGON BALL: THE BREAKERS",
     "plataforma": "Switch",
-    "precio": 29450.0,
+    "precio": 27990.0,
     "saga": "otros-juegos",
-    "tienda": "Paris",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/dragon-ball-the-breakers-special-edition-switch-sniper-MKSTA8CQGT.html"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/dragon-ball-the-breakers-nsw/"
   },
   "535694ff46": {
     "clave": "silent hope|Switch",
@@ -15689,32 +15832,6 @@
     "tienda": "eShop CA",
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/brain-workout-find-the-difference-in-classic-art-switch/"
-  },
-  "53a2aee888": {
-    "clave": "70010000035795",
-    "juego": "🔍 Otros juegos",
-    "min": 3.43,
-    "moneda": "USD",
-    "nombre": "Super Mombo Quest",
-    "plataforma": "Switch",
-    "precio": 7.32,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/super-mombo-quest-switch/"
-  },
-  "53b41ee988": {
-    "clave": "70010000039883",
-    "juego": "🔍 Otros juegos",
-    "min": 4.04,
-    "moneda": "USD",
-    "nombre": "Demoniaca: Everlasting Night",
-    "plataforma": "Switch",
-    "precio": 11.72,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/demoniaca-everlasting-night-switch/"
   },
   "53b5a051fb": {
     "clave": "70010000010531",
@@ -16210,6 +16327,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/citadrill-switch/"
   },
+  "563093cb4c": {
+    "clave": "70010000000845",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Vaccine",
+    "plataforma": "Switch",
+    "precio": 1.94,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/vaccine-switch/"
+  },
   "563370b782": {
     "clave": "70010000015179",
     "juego": "🔍 Otros juegos",
@@ -16691,6 +16821,19 @@
     "tipo": "fisico",
     "url": "https://sniper.cl/products/castlevania-anniversary-collection-import-n-switch"
   },
+  "585bd5ec25": {
+    "clave": "70070000036215",
+    "juego": "🔍 Otros juegos",
+    "min": 42.11,
+    "moneda": "USD",
+    "nombre": "Mega Man Cyber Wave Pack",
+    "plataforma": "Switch",
+    "precio": 30.47,
+    "saga": "otros-juegos",
+    "tienda": "eShop MX",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-mx/store/products/mega-man-cyber-wave-pack-switch/"
+  },
   "586284d784": {
     "clave": "70010000017486",
     "juego": "Castlevania",
@@ -17146,6 +17289,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/truck-simulator-collection-switch/"
   },
+  "5a2243332e": {
+    "clave": "70010000037150",
+    "juego": "🔍 Otros juegos",
+    "min": 7.17,
+    "moneda": "USD",
+    "nombre": "PJ MASKS: HEROES OF THE NIGHT",
+    "plataforma": "Switch",
+    "precio": 5.26,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/pj-masks-heroes-of-the-night-switch/"
+  },
   "5a35681a8d": {
     "clave": "little nightmare 3|Switch 2",
     "juego": "🔍 Otros juegos",
@@ -17536,6 +17692,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/mother-russia-bleeds-switch/"
   },
+  "5cd8670d90": {
+    "clave": "70010000008022",
+    "juego": "🔍 Otros juegos",
+    "min": 1.96,
+    "moneda": "USD",
+    "nombre": "The First Tree",
+    "plataforma": "Switch",
+    "precio": 1.99,
+    "saga": "otros-juegos",
+    "tienda": "eShop US",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/us/store/products/the-first-tree-switch/"
+  },
   "5ce14eabc5": {
     "clave": "70010000007275",
     "juego": "🔍 Otros juegos",
@@ -17829,11 +17998,11 @@
     "moneda": "CLP",
     "nombre": "Mortal Kombat 1",
     "plataforma": "Switch",
-    "precio": 44990.0,
+    "precio": 32900.0,
     "saga": "mortal-kombat",
-    "tienda": "Falabella",
+    "tienda": "TodoJuegos",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/160459883/mortal-kombat-1-switch"
+    "url": "https://www.todojuegos.cl/Productos/NSWI/Mortal-Kombat-1/?ref=buscador"
   },
   "5dfdddf6cf": {
     "clave": "undertale|Switch|import-japan",
@@ -18219,11 +18388,11 @@
     "moneda": "CLP",
     "nombre": "Splatoon 2",
     "plataforma": "Switch",
-    "precio": 99990.0,
+    "precio": 64990.0,
     "saga": "splatoon",
-    "tienda": "8 Bits",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://8-bits.cl/products/nintendo-switch-pro-controller-edicion-splatoon-2"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/splatoon-raiders-nsw-2/"
   },
   "5fd8b52759": {
     "clave": "70010000025189",
@@ -19956,13 +20125,13 @@
   },
   "6a253ccf8f": {
     "clave": "pokemon legends z a|Switch",
-    "juego": "Pokémon",
+    "juego": "🔍 Otros juegos",
     "min": 44990.0,
     "moneda": "CLP",
     "nombre": "Pokémon Legends: Z-A",
     "plataforma": "Switch",
     "precio": 54990.0,
-    "saga": "pokemon",
+    "saga": "otros-juegos",
     "tienda": "8 Bits",
     "tipo": "fisico",
     "url": "https://8-bits.cl/products/pokemon-legends-za-nsw"
@@ -20403,11 +20572,11 @@
     "moneda": "CLP",
     "nombre": "Harvest Moon: Light of Hope Special Edition",
     "plataforma": "Switch",
-    "precio": 45000.0,
+    "precio": 29990.0,
     "saga": "story-of-seasons",
-    "tienda": "Paris",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/harvest-moon-light-of-hope-special-edition-nintendo-switch-MKDFAC68QC.html"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/harvest-moon-light-of-hope-special-edition/"
   },
   "6ca513f2bb": {
     "clave": "metr prime 4|Switch",
@@ -20461,6 +20630,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/arcade-archives-super-contra-switch/"
   },
+  "6d1d753cc3": {
+    "clave": "70010000036107",
+    "juego": "🔍 Otros juegos",
+    "min": 13.63,
+    "moneda": "USD",
+    "nombre": "Shadow Gangs",
+    "plataforma": "Switch",
+    "precio": 11.1,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/shadow-gangs-switch/"
+  },
   "6d265dc4a4": {
     "clave": "a space for the unbound|Switch",
     "juego": "🔍 Otros juegos",
@@ -20474,6 +20656,19 @@
     "tipo": "fisico",
     "url": "https://sniper.cl/products/a-space-for-the-unbound-nintendo-switch-fisico-sniper"
   },
+  "6d34fbf8c9": {
+    "clave": "70010000077099",
+    "juego": "🔍 Otros juegos",
+    "min": 3.33,
+    "moneda": "USD",
+    "nombre": "Ufouria 2: The Saga",
+    "plataforma": "Switch",
+    "precio": 3.24,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/ufouria-2-the-saga-switch/"
+  },
   "6d3572eab4": {
     "clave": "luigi mansion 3|Switch",
     "juego": "🔍 Otros juegos",
@@ -20481,11 +20676,11 @@
     "moneda": "CLP",
     "nombre": "Luigi´s Mansion 3",
     "plataforma": "Switch",
-    "precio": 54990.0,
+    "precio": 59990.0,
     "saga": "otros-juegos",
-    "tienda": "8 Bits",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://8-bits.cl/products/luigis-mansion-3-nsw"
+    "url": "https://www.paris.cl/juego-nintendo-switch-luigis-mansion-3-811984999.html"
   },
   "6d5a494fc1": {
     "clave": "70010000044809",
@@ -21059,6 +21254,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/atelier-ryza-ever-darkness-and-the-secret-hideout-dx-switch-2/"
   },
+  "702edcab81": {
+    "clave": "70010000092801",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Spellcaster University",
+    "plataforma": "Switch",
+    "precio": 6.56,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/spellcaster-university-switch/"
+  },
   "7057d13821": {
     "clave": "doom 64|Switch|limited",
     "juego": "Doom",
@@ -21267,6 +21475,32 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/aha-oh-no-switch/"
   },
+  "715865961a": {
+    "clave": "lego star wars the skywalker saga|Switch",
+    "juego": "Star Wars",
+    "min": 39990.0,
+    "moneda": "CLP",
+    "nombre": "LEGO Star Wars: The Skywalker Saga",
+    "plataforma": "Switch",
+    "precio": 22900.0,
+    "saga": "star-wars",
+    "tienda": "TodoJuegos",
+    "tipo": "fisico",
+    "url": "https://www.todojuegos.cl/Productos/NSWI/Lego-Star-Wars-The-Skywalker-Saga/?ref=buscador"
+  },
+  "716d8d0761": {
+    "clave": "70010000001470",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Dustoff Heli Rescue 2",
+    "plataforma": "Switch",
+    "precio": 1.94,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/dustoff-heli-rescue-2-switch/"
+  },
   "71723ad038": {
     "clave": "sword art online fractured daydream premium edition|Switch",
     "juego": "🔍 Otros juegos",
@@ -21279,6 +21513,19 @@
     "tienda": "Falabella",
     "tipo": "fisico",
     "url": "https://www.falabella.com/falabella-cl/product/158704099/sword-art-online-fractured-daydream-nintendo-switch"
+  },
+  "7172c9a8a2": {
+    "clave": "70010000039468",
+    "juego": "🔍 Otros juegos",
+    "min": 7.51,
+    "moneda": "USD",
+    "nombre": "BloodRayne 2: ReVamped",
+    "plataforma": "Switch",
+    "precio": 7.14,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/bloodrayne-2-revamped-switch/"
   },
   "7179f52e5e": {
     "clave": "crash bandicoot 4 its about time|Switch",
@@ -21345,19 +21592,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/japan-stigmatized-property-switch/"
   },
-  "719d10372a": {
-    "clave": "70010000045972",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Thunder Kid II: Null Mission",
-    "plataforma": "Switch",
-    "precio": 5.86,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/thunder-kid-ii-null-mission-switch/"
-  },
   "719fe7b145": {
     "clave": "70010000135155",
     "juego": "🔍 Otros juegos",
@@ -21408,7 +21642,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148486454/Deathsmile-1-2-Nintendo-Switch-Sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/152347498/deathsmile-1-2-nintendo-switch-sniper"
   },
   "71e434e9b9": {
     "clave": "70010000020832",
@@ -21770,9 +22004,9 @@
     "plataforma": "Switch",
     "precio": 64990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/13-sentinels-aegis-rim-switch-sniper"
+    "url": "https://www.paris.cl/13-sentinels-aegis-rim-switch-sniper-MK59UOGRJW.html"
   },
   "7465cae3ec": {
     "clave": "monster hunter wildland console bundle|Switch 2",
@@ -22138,19 +22372,6 @@
     "tipo": "fisico",
     "url": "https://bestmart.cl/products/juego-super-mario-party-jamboree-jamboree-tv-nintendo-switch-2"
   },
-  "770522e709": {
-    "clave": "70010000068596",
-    "juego": "🔍 Otros juegos",
-    "min": 2.94,
-    "moneda": "USD",
-    "nombre": "Mystery Lover",
-    "plataforma": "Switch",
-    "precio": 4.27,
-    "saga": "otros-juegos",
-    "tienda": "eShop MX",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-mx/store/products/mystery-lover-switch/"
-  },
   "770723152a": {
     "clave": "70010000137917",
     "juego": "🔍 Otros juegos",
@@ -22290,9 +22511,9 @@
     "plataforma": "Switch",
     "precio": 54990.0,
     "saga": "otros-juegos",
-    "tienda": "Paris",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/blasphemous-2-nintendo-switch-MKJAPHSTPS.html"
+    "url": "https://sniper.cl/products/blasphemous-2-switch-fisico-sniper"
   },
   "77d0bfefa6": {
     "clave": "metroid prime 4 beyond|Switch 2",
@@ -22541,6 +22762,19 @@
     "tipo": "fisico",
     "url": "https://sniper.cl/products/shiren-the-wanderer-the-mystery-dungeon-of-serepentcoil-isl"
   },
+  "793e89c22c": {
+    "clave": "70010000039453",
+    "juego": "🔍 Otros juegos",
+    "min": 4.27,
+    "moneda": "USD",
+    "nombre": "ExZeus: The Complete Collection",
+    "plataforma": "Switch",
+    "precio": 4.06,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/exzeus-the-complete-collection-switch/"
+  },
   "795eefc4b6": {
     "clave": "marsupilami hoobadventure|Switch",
     "juego": "🔍 Otros juegos",
@@ -22631,6 +22865,19 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/forgotten-treasures-switch/"
+  },
+  "79c6762d7c": {
+    "clave": "70010000003067",
+    "juego": "🔍 Otros juegos",
+    "min": 4.57,
+    "moneda": "USD",
+    "nombre": "Hotel Transylvania 3 Monsters Overboard",
+    "plataforma": "Switch",
+    "precio": 2.26,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/hotel-transylvania-3-monsters-overboard-switch/"
   },
   "79ea4a0502": {
     "clave": "70010000073805",
@@ -23321,6 +23568,19 @@
     "tipo": "fisico",
     "url": "https://8-bits.cl/products/killer-queen-black-nsw"
   },
+  "7d952b8af0": {
+    "clave": "70010000054730",
+    "juego": "🔍 Otros juegos",
+    "min": 7.66,
+    "moneda": "USD",
+    "nombre": "Slave Zero X",
+    "plataforma": "Switch",
+    "precio": 7.29,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/slave-zero-x-switch/"
+  },
   "7da076da45": {
     "clave": "70010000141192",
     "juego": "🔍 Otros juegos",
@@ -23359,6 +23619,19 @@
     "tienda": "Sniper",
     "tipo": "fisico",
     "url": "https://sniper.cl/products/tengoku-struggle-strayside-nintendo-switch"
+  },
+  "7daa45f92f": {
+    "clave": "pj masks power heroes mighty alliance|Switch",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "CLP",
+    "nombre": "PJ Masks Power Heroes: Mighty Alliance",
+    "plataforma": "Switch",
+    "precio": 32900.0,
+    "saga": "otros-juegos",
+    "tienda": "Paris",
+    "tipo": "fisico",
+    "url": "https://www.paris.cl/videojuego-pj-masks-power-heroes-mighty-alliance-nintendo-switch-MK2G5V2AL5.html"
   },
   "7dab14e2b8": {
     "clave": "70010000029389",
@@ -23411,19 +23684,6 @@
     "tienda": "eShop BR",
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/glyph-switch/"
-  },
-  "7def7ca7d9": {
-    "clave": "70010000067996",
-    "juego": "🔍 Otros juegos",
-    "min": 5.77,
-    "moneda": "USD",
-    "nombre": "Xuan Yuan Sword: Mists Beyond the Mountains",
-    "plataforma": "Switch",
-    "precio": 11.91,
-    "saga": "otros-juegos",
-    "tienda": "eShop BR",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/pt-br/store/products/xuan-yuan-sword-mists-beyond-the-mountains-switch/"
   },
   "7df4517f06": {
     "clave": "70010000084304",
@@ -23685,19 +23945,6 @@
     "tipo": "fisico",
     "url": "https://www.paris.cl/super-robot-wars-y-import-switch-snipercl-MKA6SLTTHQ.html"
   },
-  "7fab89c5fd": {
-    "clave": "hyrule warriors age of calamity|Switch",
-    "juego": "🔍 Otros juegos",
-    "min": 74990.0,
-    "moneda": "CLP",
-    "nombre": "Hyrule Warriors: Age of Calamity",
-    "plataforma": "Switch",
-    "precio": 74990.0,
-    "saga": "otros-juegos",
-    "tienda": "Falabella",
-    "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/158502681/hyrule-warriors-age-of-calamity-nintendo-switch"
-  },
   "7fc76a3cf0": {
     "clave": "70010000063203",
     "juego": "🔍 Otros juegos",
@@ -23893,19 +24140,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/ww2-soldiers-of-honor-warzone-assault-switch/"
   },
-  "80d5fc4798": {
-    "clave": "70010000033680",
-    "juego": "🔍 Otros juegos",
-    "min": 2.12,
-    "moneda": "USD",
-    "nombre": "Teratopia",
-    "plataforma": "Switch",
-    "precio": 8.75,
-    "saga": "otros-juegos",
-    "tienda": "eShop BR",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/pt-br/store/products/teratopia-switch/"
-  },
   "812bbb8f50": {
     "clave": "70010000019198",
     "juego": "🔍 Otros juegos",
@@ -23931,19 +24165,6 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/3d-dont-die-mr-robot-switch/"
-  },
-  "81375252ed": {
-    "clave": "granblue fantasy relink endless ragnarok standard edition|Switch 2|import-japan",
-    "juego": "🔍 Otros juegos",
-    "min": 64990.0,
-    "moneda": "CLP",
-    "nombre": "Granblue Fantasy: Relink - Endless Ragnarok (Standard Edition)",
-    "plataforma": "Switch 2",
-    "precio": 64990.0,
-    "saga": "otros-juegos",
-    "tienda": "8 Bits",
-    "tipo": "fisico",
-    "url": "https://8-bits.cl/products/granblue-fantasy-relink-endless-ragnarok-nintendo-switch-2-japan-import"
   },
   "813e4cc9c4": {
     "clave": "mega man zero zx legacy collection|Switch",
@@ -24217,19 +24438,6 @@
     "tienda": "Falabella",
     "tipo": "fisico",
     "url": "https://www.falabella.com/falabella-cl/product/152033561/chromagun-2-dye-hard-eu-nintendo-switch-2"
-  },
-  "82a8b0a876": {
-    "clave": "70010000037271",
-    "juego": "🔍 Otros juegos",
-    "min": 4.72,
-    "moneda": "USD",
-    "nombre": "Power Racing Bundle 2",
-    "plataforma": "Switch",
-    "precio": 15.73,
-    "saga": "otros-juegos",
-    "tienda": "eShop CA",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/en-ca/store/products/power-racing-bundle-2-switch/"
   },
   "82b65065b0": {
     "clave": "haunted house|Switch",
@@ -24855,6 +25063,19 @@
     "tipo": "fisico",
     "url": "https://8-bits.cl/products/usado-steamworld-dig-2-nsw-lrg"
   },
+  "859246ce8b": {
+    "clave": "70010000128976",
+    "juego": "🔍 Otros juegos",
+    "min": 3.5,
+    "moneda": "USD",
+    "nombre": "CloverPit",
+    "plataforma": "Switch 2",
+    "precio": 3.37,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/cloverpit-switch-2/"
+  },
   "85a23fa1e4": {
     "clave": "70010000021853",
     "juego": "Atelier",
@@ -24868,19 +25089,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/atelier-escha-and-logy-alchemists-of-the-dusk-sky-dx-switch/"
   },
-  "85acce80c5": {
-    "clave": "grinch christama adventure|Switch",
-    "juego": "🔍 Otros juegos",
-    "min": 49990.0,
-    "moneda": "CLP",
-    "nombre": "The Grinch Christamas Adventures - Sniper",
-    "plataforma": "Switch",
-    "precio": 49990.0,
-    "saga": "otros-juegos",
-    "tienda": "Sniper",
-    "tipo": "fisico",
-    "url": "https://sniper.cl/products/the-grinch-christamas-adventures-switch-fisico-sniper"
-  },
   "85bca0a9aa": {
     "clave": "jumanji the video game|Switch",
     "juego": "🔍 Otros juegos",
@@ -24890,9 +25098,9 @@
     "plataforma": "Switch",
     "precio": 39990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/jumanji-the-video-game-switch-sniper"
+    "url": "https://www.paris.cl/jumanji-the-video-game-switch-sniper-MKMMARD4OZ.html"
   },
   "85f28c565d": {
     "clave": "70010000045904",
@@ -25206,19 +25414,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/azure-haven-switch/"
   },
-  "8797ec100b": {
-    "clave": "70010000039756",
-    "juego": "🔍 Otros juegos",
-    "min": 3.96,
-    "moneda": "USD",
-    "nombre": "Suzerain",
-    "plataforma": "Switch",
-    "precio": 12.26,
-    "saga": "otros-juegos",
-    "tienda": "eShop BR",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/pt-br/store/products/suzerain-switch/"
-  },
   "87c0781188": {
     "clave": "70070000041396",
     "juego": "🔍 Otros juegos",
@@ -25504,19 +25699,6 @@
     "tienda": "eShop CA",
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/eggconsole-relics-pc-8801-switch/"
-  },
-  "898849b8a0": {
-    "clave": "70010000063499",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Sky Caravan",
-    "plataforma": "Switch",
-    "precio": 15.77,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/sky-caravan-switch/"
   },
   "89a432b91b": {
     "clave": "70070000029084",
@@ -25856,19 +26038,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/lego-ninjago-movie-video-game-switch/"
   },
-  "8b9f8c46ba": {
-    "clave": "70010000059598",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Sunrise GP",
-    "plataforma": "Switch",
-    "precio": 12.1,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/sunrise-gp-switch/"
-  },
   "8bc378b02e": {
     "clave": "monopoly star wars heroes vs villains|Switch",
     "juego": "Star Wars",
@@ -25881,6 +26050,19 @@
     "tienda": "TodoJuegos",
     "tipo": "fisico",
     "url": "https://www.todojuegos.cl/Productos/NSWI/Monopoly--Star-Wars-Heroes-vs-Villains/?ref=buscador"
+  },
+  "8bcca029c6": {
+    "clave": "70010000124556",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Block Shop",
+    "plataforma": "Switch",
+    "precio": 4.49,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/block-shop-switch/"
   },
   "8bce76c927": {
     "clave": "usado nba 2k19|Switch|usado",
@@ -25907,19 +26089,6 @@
     "tienda": "eShop CA",
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/xenoblade-chronicles-2-torna-the-golden-country-switch/"
-  },
-  "8c01c0a7db": {
-    "clave": "70010000063161",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Wildagotchi: Virtual Pet",
-    "plataforma": "Switch",
-    "precio": 10.46,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/wildagotchi-virtual-pet-switch/"
   },
   "8c22fa5457": {
     "clave": "70010000026388",
@@ -26375,6 +26544,19 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/driving-world-nordic-challenge-switch/"
+  },
+  "8e54b1cabb": {
+    "clave": "70010000000946",
+    "juego": "🔍 Otros juegos",
+    "min": 7.97,
+    "moneda": "USD",
+    "nombre": "Ben 10",
+    "plataforma": "Switch",
+    "precio": 6.77,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/ben-10-switch/"
   },
   "8e66207b6a": {
     "clave": "70010000044013",
@@ -27168,6 +27350,19 @@
     "tienda": "eShop BR",
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/legend-of-keepers-career-of-a-dungeon-manager-switch/"
+  },
+  "93bfce4347": {
+    "clave": "70010000138203",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Full Throttle all American Racing",
+    "plataforma": "Switch",
+    "precio": 4.34,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/full-throttle-all-american-racing-switch/"
   },
   "93ecc0528e": {
     "clave": "70070000014767",
@@ -28136,13 +28331,13 @@
     "juego": "🔍 Otros juegos",
     "min": 54990.0,
     "moneda": "CLP",
-    "nombre": "Bubble Ghost - Sniper",
+    "nombre": "Bubble Ghost - SniperCL",
     "plataforma": "Switch",
     "precio": 54990.0,
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/152346928/bubble-ghost-nintendo-switch-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/143332571/Bubble-Ghost-Nintendo-Switch-SniperCL"
   },
   "987f24160d": {
     "clave": "pro controller super smash bro|Switch",
@@ -28339,6 +28534,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/lollipop-chainsaw-repop-switch/"
   },
+  "992e0259d5": {
+    "clave": "70010000077583",
+    "juego": "🔍 Otros juegos",
+    "min": 14.09,
+    "moneda": "USD",
+    "nombre": "Bratz Rhythm & Style",
+    "plataforma": "Switch",
+    "precio": 13.91,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/bratz-rhythm-and-style-switch/"
+  },
   "993c7dcd98": {
     "clave": "70010000085383",
     "juego": "🔍 Otros juegos",
@@ -28387,9 +28595,9 @@
     "plataforma": "Switch",
     "precio": 59990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/amber-isle-switch-snipercl"
+    "url": "https://www.falabella.com/falabella-cl/product/148190383/Amber-Isle-Switch-SniperCL"
   },
   "99851c310b": {
     "clave": "ryans rescue squad|Switch",
@@ -28546,6 +28754,19 @@
     "tienda": "Falabella",
     "tipo": "fisico",
     "url": "https://www.falabella.com/falabella-cl/product/143194685/Atelier-Sophie-2-El-Alquimista-De-Un-Sueno-Misterioso-Switch"
+  },
+  "9a27d41ba4": {
+    "clave": "70010000035789",
+    "juego": "🔍 Otros juegos",
+    "min": 2.84,
+    "moneda": "USD",
+    "nombre": "Gordian Rooms: A curious heritage",
+    "plataforma": "Switch",
+    "precio": 2.77,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/gordian-rooms-a-curious-heritage-switch/"
   },
   "9a422d001d": {
     "clave": "kemco selection vol 2|Switch",
@@ -28832,6 +29053,19 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/elemetals-death-metal-death-match-switch/"
+  },
+  "9bcc572b77": {
+    "clave": "70010000118031",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Dragon's Dogma 2: Dark Arisen",
+    "plataforma": "Switch 2",
+    "precio": 33.35,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/dragons-dogma-2-dark-arisen-switch-2/"
   },
   "9bfc789029": {
     "clave": "unicorn overlord|Switch",
@@ -29261,6 +29495,19 @@
     "tienda": "eShop MX",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/clothing-store-simulator-switch/"
+  },
+  "9efcf9df47": {
+    "clave": "70010000015371",
+    "juego": "🔍 Otros juegos",
+    "min": 1.96,
+    "moneda": "USD",
+    "nombre": "Sword of the Vagrant",
+    "plataforma": "Switch",
+    "precio": 1.94,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/sword-of-the-vagrant-switch/"
   },
   "9f24e5c99c": {
     "clave": "70010000015855",
@@ -29832,7 +30079,7 @@
     "saga": "doom",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148490815/doom-the-classics-collection-switch-fisico-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/123779323/Doom-The-Classics-Collection-Switch-Fisico-Sniper"
   },
   "a208d19e4b": {
     "clave": "blazblue entropy effect x|Switch",
@@ -30036,11 +30283,11 @@
     "moneda": "CLP",
     "nombre": "FINAL FANTASY XII THE ZODIAC AGE",
     "plataforma": "Switch",
-    "precio": 39990.0,
+    "precio": 37990.0,
     "saga": "final-fantasy",
-    "tienda": "8 Bits",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://8-bits.cl/products/final-fantasy-xii-the-zodiac-age-nsw"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/final-fantasy-xii-the-zodiac-age/"
   },
   "a34ad9ecb1": {
     "clave": "70010000088848",
@@ -30075,11 +30322,11 @@
     "moneda": "CLP",
     "nombre": "FRONT MISSION 1st: Remake",
     "plataforma": "Switch",
-    "precio": 50000.0,
+    "precio": 49990.0,
     "saga": "otros-juegos",
-    "tienda": "Paris",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/front-mission-1st-remake-nintendo-switch-MKKNBIOS7A.html"
+    "url": "https://www.falabella.com/falabella-cl/product/148958851/Front-Mission-1st-Nintendo-Switch"
   },
   "a35a8b3932": {
     "clave": "neo the world ends with you|Switch",
@@ -30205,11 +30452,11 @@
     "moneda": "CLP",
     "nombre": "Bayonetta 3",
     "plataforma": "Switch",
-    "precio": 54990.0,
+    "precio": 51990.0,
     "saga": "bayonetta",
-    "tienda": "Bestmart",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://bestmart.cl/products/bayonetta-3-switch"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/bayonetta-3-nsw/"
   },
   "a3bae57683": {
     "clave": "pikmin 4|Switch 2",
@@ -30314,6 +30561,19 @@
     "tienda": "eShop MX",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/the-coma-triple-threat-bundle-switch/"
+  },
+  "a4ae594f26": {
+    "clave": "onimusha way of the sword|Switch 2",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "CLP",
+    "nombre": "Onimusha: Way of the Sword",
+    "plataforma": "Switch 2",
+    "precio": 79990.0,
+    "saga": "otros-juegos",
+    "tienda": "Sniper",
+    "tipo": "fisico",
+    "url": "https://sniper.cl/products/onimusha-way-of-the-sword-nsw2"
   },
   "a4afdaec02": {
     "clave": "70010000105491",
@@ -31440,11 +31700,11 @@
     "moneda": "CLP",
     "nombre": "The Legend of Zelda: Breath of the Wild",
     "plataforma": "Switch 2",
-    "precio": 62990.0,
+    "precio": 69900.0,
     "saga": "zelda",
-    "tienda": "Paris",
+    "tienda": "TodoJuegos",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/juego-nintendo-switch-2-the-legend-of-zelda-breath-of-the-wild-ns2-edition-161368999.html"
+    "url": "https://www.todojuegos.cl/Productos/NS2/The-Legend-of-Zelda--Breath-of-the-Wild-NS2-Editon/?ref=buscador"
   },
   "ac10d036a0": {
     "clave": "no more heroes 3|Switch",
@@ -32363,11 +32623,11 @@
     "moneda": "CLP",
     "nombre": "Tony Hawk's Pro Skater 3 + 4 - Standard Edition",
     "plataforma": "Switch",
-    "precio": 74990.0,
+    "precio": 49990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/146172416/Tony-Hawks-Pro-Skater-3+4-Nintendo-Switch-SniperCL"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/tony-hawks-pro-skater-34-nsw/"
   },
   "b13c242ca6": {
     "clave": "garfield lasagna party|Switch",
@@ -32928,19 +33188,6 @@
     "tipo": "fisico",
     "url": "https://www.todojuegos.cl/Productos/NS2/Hollow-Knight--Silksong/?ref=buscador"
   },
-  "b35f088440": {
-    "clave": "70010000052723",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Color Breakers",
-    "plataforma": "Switch",
-    "precio": 4.38,
-    "saga": "otros-juegos",
-    "tienda": "eShop BR",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/pt-br/store/products/color-breakers-switch/"
-  },
   "b3786fa47e": {
     "clave": "reel fishing road trip adventure|Switch",
     "juego": "🔍 Otros juegos",
@@ -32992,6 +33239,19 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/camper-van-simulator-2-switch/"
+  },
+  "b3c9bcaa9c": {
+    "clave": "devil may cry 5 devil hunter edition|Switch 2|import-japan",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "CLP",
+    "nombre": "Devil May Cry 5 Devil Hunter Edition",
+    "plataforma": "Switch 2",
+    "precio": 54990.0,
+    "saga": "otros-juegos",
+    "tienda": "8 Bits",
+    "tipo": "fisico",
+    "url": "https://8-bits.cl/products/devil-may-cry-5-devil-hunter-edition-nintendo-switch-2-japan-import"
   },
   "b3d729c827": {
     "clave": "70010000106421",
@@ -33292,19 +33552,6 @@
     "tipo": "fisico",
     "url": "https://sniper.cl/products/ace-of-the-luftwaffe-squadron-edition-switch-sniper"
   },
-  "b6164476b0": {
-    "clave": "70010000012862",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "This War of Mine: Complete Edition",
-    "plataforma": "Switch",
-    "precio": 10.25,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/this-war-of-mine-complete-edition-switch/"
-  },
   "b621cea9f7": {
     "clave": "70010000120399",
     "juego": "🔍 Otros juegos",
@@ -33421,19 +33668,6 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/ys-x-proud-nordics-switch-2/"
-  },
-  "b67297f309": {
-    "clave": "70010000037638",
-    "juego": "🔍 Otros juegos",
-    "min": 3.08,
-    "moneda": "USD",
-    "nombre": "Crimson Spires",
-    "plataforma": "Switch",
-    "precio": 15.62,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/crimson-spires-switch/"
   },
   "b69c121903": {
     "clave": "cave story japan import|Switch",
@@ -33730,9 +33964,9 @@
     "plataforma": "Switch",
     "precio": 44990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/150581174/dragon-ball-fighter-z-juego-fisico-switch-sniper-game"
+    "url": "https://sniper.cl/products/dragon-ball-fighter-z-juego-fisico-switch-sniper-game"
   },
   "b85f08c30d": {
     "clave": "70010000141606",
@@ -34079,11 +34313,11 @@
     "moneda": "CLP",
     "nombre": "Scott Pilgrim EX",
     "plataforma": "Switch",
-    "precio": 58990.0,
+    "precio": 59990.0,
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/160315876/scott-pilgrim-ex-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/157589659/scott-pilgrim-ex-switch"
   },
   "b9c386f130": {
     "clave": "namcot collection|Switch",
@@ -34371,6 +34605,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/even-if-tempest-dawning-connections-switch/"
   },
+  "bbb5161634": {
+    "clave": "70010000078792",
+    "juego": "🔍 Otros juegos",
+    "min": 9.56,
+    "moneda": "USD",
+    "nombre": "Moss: The Forgotten Relic",
+    "plataforma": "Switch",
+    "precio": 8.71,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/moss-the-forgotten-relic-switch/"
+  },
   "bbbe2c4674": {
     "clave": "70010000082910",
     "juego": "🔍 Otros juegos",
@@ -34488,19 +34735,6 @@
     "tipo": "fisico",
     "url": "https://sniper.cl/products/oni-road-to-be-the-mightiest-onieu-switch-fisico-sniper"
   },
-  "bc519afadb": {
-    "clave": "70010000037610",
-    "juego": "🔍 Otros juegos",
-    "min": 2.16,
-    "moneda": "USD",
-    "nombre": "Dwarf Journey",
-    "plataforma": "Switch",
-    "precio": 4.39,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/dwarf-journey-switch/"
-  },
   "bc71ab4ba1": {
     "clave": "70010000097761",
     "juego": "🔍 Otros juegos",
@@ -34565,6 +34799,19 @@
     "tienda": "eShop CA",
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/venture-towns-switch/"
+  },
+  "bd1789a8ca": {
+    "clave": "70010000070540",
+    "juego": "🔍 Otros juegos",
+    "min": 17.41,
+    "moneda": "USD",
+    "nombre": "Capcom Fighting Collection 2",
+    "plataforma": "Switch",
+    "precio": 16.72,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/capcom-fighting-collection-2-switch/"
   },
   "bd1d18b92e": {
     "clave": "winters wish spirits of edo|Switch",
@@ -34787,6 +35034,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/retro-drive-revamped-switch/"
   },
+  "bdc8ff5206": {
+    "clave": "70010000080061",
+    "juego": "🔍 Otros juegos",
+    "min": 10.47,
+    "moneda": "USD",
+    "nombre": "Poppy Playtime: Chapter 3",
+    "plataforma": "Switch",
+    "precio": 10.18,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/poppy-playtime-chapter-3-switch/"
+  },
   "bddee72604": {
     "clave": "dave the diver|Switch 2",
     "juego": "Dave the Diver",
@@ -34807,11 +35067,11 @@
     "moneda": "CLP",
     "nombre": "No Man's Sky",
     "plataforma": "Switch",
-    "precio": 44990.0,
+    "precio": 39990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/116656641/no-mans-sky-nintendo-switch"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/no-mans-sky-nsw/"
   },
   "bde3efa7bf": {
     "clave": "70010000094821",
@@ -34930,19 +35190,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/doom-64-switch/"
   },
-  "be505c095e": {
-    "clave": "70010000043741",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Lucid Cycle",
-    "plataforma": "Switch",
-    "precio": 5.37,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/lucid-cycle-switch/"
-  },
   "be6181bf71": {
     "clave": "70010000111886",
     "juego": "🔍 Otros juegos",
@@ -35007,6 +35254,19 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/edge-of-sanity-switch/"
+  },
+  "bea7c1e9f7": {
+    "clave": "70010000059140",
+    "juego": "🔍 Otros juegos",
+    "min": 5.28,
+    "moneda": "USD",
+    "nombre": "Baby Shark: Sing & Swim Party",
+    "plataforma": "Switch",
+    "precio": 5.21,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/baby-shark-sing-and-swim-party-switch/"
   },
   "beb6f7f724": {
     "clave": "controller charizard firestorm|Switch",
@@ -35158,11 +35418,11 @@
     "moneda": "CLP",
     "nombre": "NBA 2K19",
     "plataforma": "Switch",
-    "precio": 34990.0,
+    "precio": 18990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/159622555/nba-2k19-nintendo-switch"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/nba-2k19-2/"
   },
   "bf761328aa": {
     "clave": "70010000091013",
@@ -35242,6 +35502,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/special-strike-switch/"
   },
+  "c00cdf1354": {
+    "clave": "70070000031784",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Suicide Guy Bundle",
+    "plataforma": "Switch",
+    "precio": 1.94,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/suicide-guy-bundle-switch/"
+  },
   "c01664b759": {
     "clave": "transformers galactic trials|Switch",
     "juego": "🔍 Otros juegos",
@@ -35301,11 +35574,11 @@
     "moneda": "CLP",
     "nombre": "The LEGO Movie 2 Videogame",
     "plataforma": "Switch",
-    "precio": 29990.0,
+    "precio": 17900.0,
     "saga": "lego",
-    "tienda": "8 Bits",
+    "tienda": "TodoJuegos",
     "tipo": "fisico",
-    "url": "https://8-bits.cl/products/the-lego-movie-2-videogame-nsw"
+    "url": "https://www.todojuegos.cl/Productos/NSWI/Lego-Movie-2/?ref=buscador"
   },
   "c04dd2dbd3": {
     "clave": "deadly premonition 2 a blessing in disguise|Switch",
@@ -35535,11 +35808,11 @@
     "moneda": "CLP",
     "nombre": "Stray",
     "plataforma": "Switch",
-    "precio": 41990.0,
+    "precio": 37990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/139560340/Stray-Nintendo-Switch"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/stray-nsw/"
   },
   "c18265b2de": {
     "clave": "70010000053255",
@@ -35689,13 +35962,13 @@
     "juego": "Trails / Kiseki",
     "min": 59990.0,
     "moneda": "CLP",
-    "nombre": "The Legend Of Nayuta Boundless Trails Deluxe Ed. - Sniper",
+    "nombre": "The Legend of Nayuta Boundless Trails Deluxe Ed - Sniper",
     "plataforma": "Switch",
     "precio": 59990.0,
     "saga": "trails-kiseki",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/158694633/the-legend-of-nayuta-boundless-trails-deluxe-ed-nsw-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/124783753/The-Legend-of-Nayuta-Boundless-Trails-Deluxe-Ed-NSW-Sniper"
   },
   "c2643f3c49": {
     "clave": "70010000092083",
@@ -36061,19 +36334,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/wordbreaker-by-powgi-switch/"
   },
-  "c42b06ace7": {
-    "clave": "70010000033567",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "The Pillar: Puzzle Escape",
-    "plataforma": "Switch",
-    "precio": 7.81,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/the-pillar-puzzle-escape-switch/"
-  },
   "c447666e14": {
     "clave": "70010000051254",
     "juego": "🔍 Otros juegos",
@@ -36281,6 +36541,19 @@
     "tienda": "8 Bits",
     "tipo": "fisico",
     "url": "https://8-bits.cl/products/resident-evil-requiem-nintendo-switch-2-euro-import"
+  },
+  "c58db89955": {
+    "clave": "pro controller zelda 40th anniversary|Switch 2",
+    "juego": "Zelda",
+    "min": null,
+    "moneda": "CLP",
+    "nombre": "Pro Controller Zelda 40th Anniversary",
+    "plataforma": "Switch 2",
+    "precio": 169990.0,
+    "saga": "zelda",
+    "tienda": "8 Bits",
+    "tipo": "fisico",
+    "url": "https://8-bits.cl/products/pro-controller-nintendo-switch-2-zelda-40th-anniversary"
   },
   "c59190d596": {
     "clave": "70010000020465",
@@ -37216,7 +37489,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/110418773/Sniper-Elite-4-Nintendo-Switch-Sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/150547262/sniper-elite-4-nintendo-switch-sniper"
   },
   "ca43527b79": {
     "clave": "70010000021360",
@@ -37542,6 +37815,19 @@
     "tienda": "eShop MX",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/alfie-atkins-game-collection-switch/"
+  },
+  "cc697d2607": {
+    "clave": "just dance decade hit limitada|Switch",
+    "juego": "Just Dance",
+    "min": null,
+    "moneda": "CLP",
+    "nombre": "Just Dance Decades of Hits Edición limitada",
+    "plataforma": "Switch",
+    "precio": 72502.0,
+    "saga": "just-dance",
+    "tienda": "Falabella",
+    "tipo": "fisico",
+    "url": "https://www.falabella.com/falabella-cl/product/161235059/videojuego-ubisoft-just-dance-decades-of-hits-edicion-limitada-para-nintendo-switch"
   },
   "cc7868ce24": {
     "clave": "70010000069115",
@@ -37972,19 +38258,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/crazy-strike-bowling-ex-switch/"
   },
-  "ce75dba3ff": {
-    "clave": "70010000040601",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Rogue Explorer",
-    "plataforma": "Switch",
-    "precio": 6.25,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/rogue-explorer-switch/"
-  },
   "ce76e440ce": {
     "clave": "70010000011000",
     "juego": "🔍 Otros juegos",
@@ -38166,6 +38439,19 @@
     "tienda": "eShop CA",
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/mega-man-star-force-legacy-collection-switch/"
+  },
+  "cf53eacad4": {
+    "clave": "70010000042562",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Stranded Deep",
+    "plataforma": "Switch",
+    "precio": 6.83,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/stranded-deep-switch/"
   },
   "cf63e256db": {
     "clave": "70010000135065",
@@ -38596,6 +38882,19 @@
     "tipo": "fisico",
     "url": "https://sniper.cl/products/double-dragon-gaiden-rise-of-the-dragons-switch-sniper"
   },
+  "d1865d8528": {
+    "clave": "70010000120811",
+    "juego": "🔍 Otros juegos",
+    "min": 9.56,
+    "moneda": "USD",
+    "nombre": "Moss: The Forgotten Relic",
+    "plataforma": "Switch 2",
+    "precio": 8.71,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/moss-the-forgotten-relic-switch-2/"
+  },
   "d1866e0a0d": {
     "clave": "riki 8bit collection euro import|Switch",
     "juego": "🔍 Otros juegos",
@@ -38616,11 +38915,11 @@
     "moneda": "CLP",
     "nombre": "Cronos: The New Dawn",
     "plataforma": "Switch 2",
-    "precio": 59990.0,
+    "precio": 34990.0,
     "saga": "otros-juegos",
-    "tienda": "8 Bits",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://8-bits.cl/products/cronos-the-new-dawn-nintendo-switch-2"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/cronos-the-new-dawn-nsw2/"
   },
   "d1b7fcac55": {
     "clave": "pokemon legend za|Switch",
@@ -38843,19 +39142,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/headhunters-bang-bang-switch/"
   },
-  "d29015bc24": {
-    "clave": "70010000062591",
-    "juego": "🔍 Otros juegos",
-    "min": 12.11,
-    "moneda": "USD",
-    "nombre": "Mugen Souls",
-    "plataforma": "Switch",
-    "precio": 27.34,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/mugen-souls-switch/"
-  },
   "d29560b115": {
     "clave": "atelier ryza 3|Switch",
     "juego": "Atelier",
@@ -38998,6 +39284,19 @@
     "tienda": "eShop BR",
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/needy-streamer-overload-switch/"
+  },
+  "d34c0ba952": {
+    "clave": "70010000026884",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Factotum 90",
+    "plataforma": "Switch",
+    "precio": 1.94,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/factotum-90-switch/"
   },
   "d360a1305d": {
     "clave": "ufouria hebereke 2 japan import|Switch",
@@ -39216,9 +39515,9 @@
     "plataforma": "Switch",
     "precio": 59990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/fate-samurai-remnant-switch-fisico-sniper"
+    "url": "https://www.paris.cl/fatesamurai-remnant-switch-fisico-sniper-MK77DQEA1M.html"
   },
   "d4a11e926f": {
     "clave": "70010000077394",
@@ -39387,7 +39686,7 @@
     "saga": "mario",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/152740812/hori-nintendo-switch-mario-kart-8-deluxe-wheel-luigi"
+    "url": "https://www.falabella.com/falabella-cl/product/152742553/hori-nintendo-switch-mario-kart-8-deluxe-wheel-luigi"
   },
   "d52a17eaa5": {
     "clave": "70010000110983",
@@ -39437,9 +39736,9 @@
     "plataforma": "Switch",
     "precio": 54990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/astroneer-switch-fisico-sniper-1"
+    "url": "https://www.falabella.com/falabella-cl/product/116473230/Astroneer-Switch-Fisico-Sniper"
   },
   "d591c274e2": {
     "clave": "kingdom heart collection i iii|Switch 2",
@@ -39648,6 +39947,19 @@
     "tienda": "Paris",
     "tipo": "fisico",
     "url": "https://www.paris.cl/kirby-and-the-forgotten-land-nintendo-switch-MK0V4LJ8QL.html"
+  },
+  "d66e89fc09": {
+    "clave": "70010000114847",
+    "juego": "🔍 Otros juegos",
+    "min": 13.7,
+    "moneda": "USD",
+    "nombre": "Poppy Playtime: Chapter 5",
+    "plataforma": "Switch",
+    "precio": 13.57,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/poppy-playtime-chapter-5-switch/"
   },
   "d66ee14798": {
     "clave": "70070000026339",
@@ -39929,11 +40241,11 @@
     "moneda": "CLP",
     "nombre": "FINAL FANTASY VI",
     "plataforma": "Switch",
-    "precio": 77990.0,
+    "precio": 62990.0,
     "saga": "final-fantasy",
-    "tienda": "Paris",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/final-fantasy-i-vi-collection-euro-nintendo-switch-MK4U1Z8LBT.html"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/final-fantasy-i-vi-pixel-remaster-nsw/"
   },
   "d7e022fb36": {
     "clave": "naruto shippuden ultimate ninja storm trilogy|Switch",
@@ -40246,6 +40558,19 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/star-wars-bounty-hunter-switch/"
+  },
+  "d9f3129bf4": {
+    "clave": "70010000085884",
+    "juego": "🔍 Otros juegos",
+    "min": 13.7,
+    "moneda": "USD",
+    "nombre": "Poppy Playtime: Chapter 4",
+    "plataforma": "Switch",
+    "precio": 13.57,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/poppy-playtime-chapter-4-switch/"
   },
   "d9f827dd3b": {
     "clave": "70010000100700",
@@ -40629,7 +40954,7 @@
     "juego": "🔍 Otros juegos",
     "min": 49990.0,
     "moneda": "CLP",
-    "nombre": "Mlb The Show 23 - Sniper",
+    "nombre": "MLB The Show 23",
     "plataforma": "Switch",
     "precio": 49990.0,
     "saga": "otros-juegos",
@@ -42041,6 +42366,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/story-of-seasons-a-wonderful-life-switch/"
   },
+  "e396bfaef0": {
+    "clave": "70010000054929",
+    "juego": "🔍 Otros juegos",
+    "min": 2.86,
+    "moneda": "USD",
+    "nombre": "Terminal Velocity: Boosted Edition",
+    "plataforma": "Switch",
+    "precio": 2.53,
+    "saga": "otros-juegos",
+    "tienda": "eShop PE",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-pe/store/products/terminal-velocity-boosted-edition-switch/"
+  },
   "e39bd8ceb1": {
     "clave": "70010000087003",
     "juego": "🔍 Otros juegos",
@@ -42119,6 +42457,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/pokemon-friends-switch/"
   },
+  "e422e75560": {
+    "clave": "70010000043440",
+    "juego": "🔍 Otros juegos",
+    "min": 4.74,
+    "moneda": "USD",
+    "nombre": "Enclave HD",
+    "plataforma": "Switch",
+    "precio": 4.59,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/enclave-hd-switch/"
+  },
   "e42d2ca397": {
     "clave": "70010000118618",
     "juego": "Pokémon",
@@ -42139,11 +42490,11 @@
     "moneda": "CLP",
     "nombre": "La Noire",
     "plataforma": "Switch",
-    "precio": 49990.0,
+    "precio": 39990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/160445800/la-noire-nintendo-switch"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/la-noire-nsw/"
   },
   "e45d758393": {
     "clave": "70010000135115",
@@ -42691,6 +43042,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/the-last-table-before-closing-switch/"
   },
+  "e7ea8e98fe": {
+    "clave": "70010000015585",
+    "juego": "🔍 Otros juegos",
+    "min": 2.69,
+    "moneda": "USD",
+    "nombre": "Real Heroes: Firefighter",
+    "plataforma": "Switch",
+    "precio": 2.62,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/real-heroes-firefighter-switch/"
+  },
   "e7f2527344": {
     "clave": "pok mon legend z|Switch 2",
     "juego": "🔍 Otros juegos",
@@ -42815,11 +43179,11 @@
     "moneda": "CLP",
     "nombre": "Luigi's Mansion 2 HD",
     "plataforma": "Switch",
-    "precio": 56990.0,
+    "precio": 49990.0,
     "saga": "otros-juegos",
-    "tienda": "Paris",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/luigis-mansion-2-hd-nintendo-switch-MKQ5EO31E1.html"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/luigis-mansion2-hd-switch/"
   },
   "e882cfbc4c": {
     "clave": "cafe enchante|Switch",
@@ -42828,11 +43192,11 @@
     "moneda": "CLP",
     "nombre": "Café Enchanté",
     "plataforma": "Switch",
-    "precio": 48990.0,
+    "precio": 39990.0,
     "saga": "otros-juegos",
-    "tienda": "Paris",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/cafe-enchante-nintendo-switch-MKX5OMGUTL.html"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/cafe-enchante-nsw/"
   },
   "e89384f016": {
     "clave": "70010000103371",
@@ -43322,11 +43686,11 @@
     "moneda": "CLP",
     "nombre": "Legacy of Kain Soul Reaver 1&2 Remastered",
     "plataforma": "Switch",
-    "precio": 42990.0,
+    "precio": 36990.0,
     "saga": "soul-reaver",
-    "tienda": "8 Bits",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://8-bits.cl/products/legacy-of-kain-soul-reaver-1-2-remastered-nsw"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/legacy-of-kain-soul-reaver-1-2-remastered-nsw/"
   },
   "eb6e7696f4": {
     "clave": "70010000091984",
@@ -43679,6 +44043,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/shape-suitable-switch/"
   },
+  "ed11304c67": {
+    "clave": "70010000112327",
+    "juego": "🔍 Otros juegos",
+    "min": 5.27,
+    "moneda": "USD",
+    "nombre": "Teenage Mutant Ninja Turtles: Splintered Fate – Nintendo Switch 2 Edition",
+    "plataforma": "Switch 2",
+    "precio": 5.01,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/teenage-mutant-ninja-turtles-splintered-fate-nintendo-switch-2-edition-switch-2/"
+  },
   "ed44a755fe": {
     "clave": "world championship nes base|Switch",
     "juego": "🔍 Otros juegos",
@@ -43730,19 +44107,6 @@
     "tienda": "eShop MX",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/neon-noir-switch/"
-  },
-  "edce939273": {
-    "clave": "70010000037543",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Pretty Girls Panic!",
-    "plataforma": "Switch",
-    "precio": 4.69,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/pretty-girls-panic-switch/"
   },
   "edf49b6f96": {
     "clave": "70070000025683",
@@ -43829,11 +44193,11 @@
     "moneda": "CLP",
     "nombre": "Nintendo Switch Sports Resort",
     "plataforma": "Switch 2",
-    "precio": 82990.0,
+    "precio": 78990.0,
     "saga": "switch-sports",
-    "tienda": "Paris",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/nintendo-switch-sports-resort-switch-2-MKUD0YX9R1.html"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/nintendo-sports-resort-nsw2/"
   },
   "ee53ef0550": {
     "clave": "70010000131815",
@@ -44069,6 +44433,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/tcg-card-market-simulator-switch/"
   },
+  "ef8a9c85ac": {
+    "clave": "70010000039463",
+    "juego": "🔍 Otros juegos",
+    "min": 7.51,
+    "moneda": "USD",
+    "nombre": "BloodRayne: ReVamped",
+    "plataforma": "Switch",
+    "precio": 7.14,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/bloodrayne-revamped-switch/"
+  },
   "efa60c06db": {
     "clave": "five night at freddy s into pit|Switch",
     "juego": "🔍 Otros juegos",
@@ -44100,7 +44477,7 @@
     "juego": "🔍 Otros juegos",
     "min": 24990.0,
     "moneda": "CLP",
-    "nombre": "Sine Mora Ex - Sniper Game",
+    "nombre": "Sine Mora EX",
     "plataforma": "Switch",
     "precio": 24990.0,
     "saga": "otros-juegos",
@@ -44377,9 +44754,9 @@
     "plataforma": "Switch",
     "precio": 79990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/156015639/dragon-ball-sparking-zero-nintendo-switch"
+    "url": "https://www.paris.cl/dragon-ball-sparking-zero-nintendo-switch-MK95H8RUNL.html"
   },
   "f16536ea7a": {
     "clave": "70010000040495",
@@ -45222,9 +45599,9 @@
     "plataforma": "Switch",
     "precio": 34720.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/psyvariar-delta-switch-sniper-1"
+    "url": "https://www.falabella.com/falabella-cl/product/148490899/Psyvariar-Delta-Switch-Sniper"
   },
   "f6a7d506b4": {
     "clave": "legend of mana|Switch",
@@ -45303,6 +45680,19 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/masterchef-learn-to-cook-switch/"
+  },
+  "f6ed81fed8": {
+    "clave": "70010000116131",
+    "juego": "🔍 Otros juegos",
+    "min": 9.49,
+    "moneda": "USD",
+    "nombre": "The Séance of Blake Manor",
+    "plataforma": "Switch 2",
+    "precio": 8.71,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/the-seance-of-blake-manor-switch-2/"
   },
   "f718220650": {
     "clave": "70010000065644",
@@ -45499,6 +45889,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/port-logistics-simulator-dockside-harbor-handling-switch/"
   },
+  "f833237fc9": {
+    "clave": "70010000083998",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Onimusha 2: Samurai's Destiny",
+    "plataforma": "Switch",
+    "precio": 8.47,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/onimusha-2-samurais-destiny-switch/"
+  },
   "f870c5fc62": {
     "clave": "70010000061562",
     "juego": "🔍 Otros juegos",
@@ -45550,6 +45953,19 @@
     "tienda": "eShop MX",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-mx/store/products/monster-sanctuary-switch/"
+  },
+  "f8aafb8b95": {
+    "clave": "70010000053641",
+    "juego": "🔍 Otros juegos",
+    "min": 8.36,
+    "moneda": "USD",
+    "nombre": "Ghost Trick: Phantom Detective",
+    "plataforma": "Switch",
+    "precio": 8.13,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/ghost-trick-phantom-detective-switch/"
   },
   "f8abc41bef": {
     "clave": "radiant tale|Switch",
@@ -45628,19 +46044,6 @@
     "tienda": "8 Bits",
     "tipo": "fisico",
     "url": "https://8-bits.cl/products/psychic-5-eternal-espa-team-edition-nsw-japan-import"
-  },
-  "f94067ebba": {
-    "clave": "70010000037558",
-    "juego": "🔍 Otros juegos",
-    "min": 1.91,
-    "moneda": "USD",
-    "nombre": "Bishoujo Battle Cyber Panic!",
-    "plataforma": "Switch",
-    "precio": 4.69,
-    "saga": "otros-juegos",
-    "tienda": "eShop CL",
-    "tipo": "digital",
-    "url": "https://www.nintendo.com/es-cl/store/products/bishoujo-battle-cyber-panic-switch/"
   },
   "f94f01cab8": {
     "clave": "70010000038152",
@@ -45811,6 +46214,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/a-place-for-the-unwilling-switch/"
   },
+  "f9e8162cd6": {
+    "clave": "70010000078463",
+    "juego": "🔍 Otros juegos",
+    "min": 6.85,
+    "moneda": "USD",
+    "nombre": "Poppy Playtime: Chapter 2",
+    "plataforma": "Switch",
+    "precio": 6.57,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/poppy-playtime-chapter-2-switch/"
+  },
   "f9ef334ab3": {
     "clave": "70010000020101",
     "juego": "🔍 Otros juegos",
@@ -45979,6 +46395,19 @@
     "tienda": "eShop CO",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-co/store/products/asdivine-knot-switch/"
+  },
+  "faccec16f7": {
+    "clave": "70010000013495",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Puzzle Wall",
+    "plataforma": "Switch",
+    "precio": 1.94,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/puzzle-wall-switch/"
   },
   "fae46df9fc": {
     "clave": "70010000032415",
@@ -46175,6 +46604,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/bahnsen-knights-switch/"
   },
+  "fc25ef28e0": {
+    "clave": "70010000088863",
+    "juego": "🔍 Otros juegos",
+    "min": 14.09,
+    "moneda": "USD",
+    "nombre": "Dora: Rainforest Rescue",
+    "plataforma": "Switch",
+    "precio": 12.17,
+    "saga": "otros-juegos",
+    "tienda": "eShop CA",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/en-ca/store/products/dora-rainforest-rescue-switch/"
+  },
   "fc504dde82": {
     "clave": "hunting simulator 2|Switch",
     "juego": "🔍 Otros juegos",
@@ -46184,9 +46626,9 @@
     "plataforma": "Switch",
     "precio": 44990.0,
     "saga": "otros-juegos",
-    "tienda": "Paris",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/hunting-simulator-2-standard-edition-nintendo-switch-MKCZW569KD.html"
+    "url": "https://www.falabella.com/falabella-cl/product/145293667/Hunting-Simulator-2-Standard-Edition-Nintendo-Switch"
   },
   "fc5082b1e7": {
     "clave": "70010000123825",
@@ -46318,6 +46760,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/monopoly-star-wars-heroes-vs-villains-switch-2/"
   },
+  "fd4dfc8d48": {
+    "clave": "70010000075923",
+    "juego": "🔍 Otros juegos",
+    "min": 4.77,
+    "moneda": "USD",
+    "nombre": "Bio Inc. Redemption",
+    "plataforma": "Switch",
+    "precio": 4.64,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/bio-inc-redemption-switch/"
+  },
   "fd50a11bc9": {
     "clave": "70010000035725",
     "juego": "🔍 Otros juegos",
@@ -46422,6 +46877,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/resident-evil-village-gold-edition-switch-2/"
   },
+  "fdf88c1215": {
+    "clave": "70010000112820",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Onimusha: Way of the Sword",
+    "plataforma": "Switch 2",
+    "precio": 46.79,
+    "saga": "otros-juegos",
+    "tienda": "eShop CL",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-cl/store/products/onimusha-way-of-the-sword-switch-2/"
+  },
   "fe01c51c9f": {
     "clave": "tales of the shire a the lord of the rings game|Switch",
     "juego": "🔍 Otros juegos",
@@ -46481,11 +46949,11 @@
     "moneda": "CLP",
     "nombre": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
     "plataforma": "Switch",
-    "precio": 38990.0,
+    "precio": 29990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "MegaGames",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/154283699/teenage-mutant-ninja-turtles-the-cowabunga-collection-nintendo-switch"
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/teenage-mutant-ninja-turtles-the-cowabunga-collection-nsw/"
   },
   "fe41483897": {
     "clave": "70010000110487",
@@ -46645,16 +47113,16 @@
   },
   "ff64fb7a49": {
     "clave": "dragon quest vii reimagined|Switch",
-    "juego": "Dragon Quest",
+    "juego": "🔍 Otros juegos",
     "min": 75990.0,
     "moneda": "CLP",
     "nombre": "DRAGON QUEST VII Reimagined",
     "plataforma": "Switch",
     "precio": 79990.0,
-    "saga": "dragon-quest",
-    "tienda": "Sniper",
+    "saga": "otros-juegos",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/dragon-quest-vii-reimagined-eu-nintendo-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/151672468/dragon-quest-vii-reimagined-eu-nintendo-switch"
   },
   "ffff082a4a": {
     "clave": "70010000053388",
