@@ -3,7 +3,7 @@
     {
       "avisos": [
         {
-          "precio": 13990.0,
+          "precio": 16990.0,
           "tarjeta": null,
           "tienda": "Bestmart",
           "url": "https://bestmart.cl/products/audifonos-gamer-redragon-hylas-h260w-rgb-blanco"
@@ -12,8 +12,8 @@
       "marca": "Redragon",
       "min_hist": 13990.0,
       "nombre": "Audífonos Gamer Redragon HYLAS H260W RGB - Blanco",
-      "pct": 17.7,
-      "precio": 13990.0,
+      "pct": 0.0,
+      "precio": 16990.0,
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/audifonos-gamer-redragon-hylas-h260w-rgb-blanco"
@@ -22,7 +22,7 @@
       "avisos": [
         {
           "precio": 29990.0,
-          "tarjeta": null,
+          "tarjeta": 28990.0,
           "tienda": "Falabella",
           "url": "https://www.falabella.com/falabella-cl/product/80753979/audifonos-gaming-hyperx-cloud-stinger-2"
         }
@@ -100,7 +100,7 @@
         }
       ],
       "marca": "logitech g",
-      "min_hist": 35990.0,
+      "min_hist": 33990.0,
       "nombre": "Audífonos Over-Ear USB Headset H390",
       "pct": 5.6,
       "precio": 33990.0,
@@ -138,7 +138,7 @@
       "marca": "Redragon",
       "min_hist": 38990.0,
       "nombre": "Audífonos Gamer Inalámbricos Redragon IRE H848 Bluetooth USB Type-C St",
-      "pct": 7.1,
+      "pct": 2.5,
       "precio": 38990.0,
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
@@ -172,7 +172,7 @@
         }
       ],
       "marca": "redragon",
-      "min_hist": 54990.0,
+      "min_hist": 42990.0,
       "nombre": "Audífono Headset Inalambrico H848GX",
       "pct": 21.8,
       "precio": 42990.0,
@@ -197,24 +197,6 @@
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/audifonos-gamer-redragon-zeus-x-h510-rgb-sonido-7-1-negro"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 44990.0,
-          "tarjeta": null,
-          "tienda": "Bestmart",
-          "url": "https://bestmart.cl/products/audifonos-gamer-jbl-quantum-250-negro-multiplataforma"
-        }
-      ],
-      "marca": "JBL",
-      "min_hist": 44990.0,
-      "nombre": "Audífonos Gamer JBL Quantum 250 Negro Multiplataforma",
-      "pct": 10.0,
-      "precio": 44990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Bestmart",
-      "url": "https://bestmart.cl/products/audifonos-gamer-jbl-quantum-250-negro-multiplataforma"
     },
     {
       "avisos": [
@@ -273,8 +255,8 @@
     {
       "avisos": [
         {
-          "precio": 49990.0,
-          "tarjeta": null,
+          "precio": 48990.0,
+          "tarjeta": 46990.0,
           "tienda": "Falabella",
           "url": "https://www.falabella.com/falabella-cl/product/17187842/Blacksharkv2-X-Wired-Gaming-Headset-Razer"
         }
@@ -282,8 +264,8 @@
       "marca": "razer",
       "min_hist": 49990.0,
       "nombre": "Blacksharkv2 X Wired Gaming Headset",
-      "pct": 0.0,
-      "precio": 49990.0,
+      "pct": 2.0,
+      "precio": 48990.0,
       "ref_tipo": "tipico",
       "tienda": "Falabella",
       "url": "https://www.falabella.com/falabella-cl/product/17187842/Blacksharkv2-X-Wired-Gaming-Headset-Razer"
@@ -363,20 +345,38 @@
     {
       "avisos": [
         {
-          "precio": 54990.0,
+          "precio": 58990.0,
           "tarjeta": null,
           "tienda": "Bestmart",
-          "url": "https://bestmart.cl/products/audifonos-inalambricos-redragon-zeus-h510-pro-blanco"
+          "url": "https://bestmart.cl/products/audifonos-inalambricos-redragon-zeus-h510-pro"
         }
       ],
       "marca": "Redragon",
       "min_hist": 54990.0,
       "nombre": "Audífonos Gamer Inalámbricos Redragon Zeus Pro H510-PRO Bluetooth Soni",
-      "pct": 6.8,
-      "precio": 54990.0,
+      "pct": 0.0,
+      "precio": 58990.0,
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
-      "url": "https://bestmart.cl/products/audifonos-inalambricos-redragon-zeus-h510-pro-blanco"
+      "url": "https://bestmart.cl/products/audifonos-inalambricos-redragon-zeus-h510-pro"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 59990.0,
+          "tarjeta": null,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80748506/audifonos-gaming-negro-hyperx-cloud-iii"
+        }
+      ],
+      "marca": "hyperx",
+      "min_hist": 60990.0,
+      "nombre": "Audífonos Gaming Negro Cloud III",
+      "pct": 1.6,
+      "precio": 59990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/80748506/audifonos-gaming-negro-hyperx-cloud-iii"
     },
     {
       "avisos": [
@@ -395,24 +395,6 @@
       "ref_tipo": "tipico",
       "tienda": "Falabella",
       "url": "https://www.falabella.com/falabella-cl/product/17292989/Audifono-Headset-Redragon-H510P-RGB-Zeus-X-Pink"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 60990.0,
-          "tarjeta": null,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/80748506/audifonos-gaming-negro-hyperx-cloud-iii"
-        }
-      ],
-      "marca": "hyperx",
-      "min_hist": 60990.0,
-      "nombre": "Audífonos Gaming Negro Cloud III",
-      "pct": 0.0,
-      "precio": 60990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/80748506/audifonos-gaming-negro-hyperx-cloud-iii"
     },
     {
       "avisos": [
@@ -525,7 +507,7 @@
     {
       "avisos": [
         {
-          "precio": 119990.0,
+          "precio": 124990.0,
           "tarjeta": null,
           "tienda": "Bestmart",
           "url": "https://bestmart.cl/products/audifonos-gamer-inalambricos-jbl-quantum-650-multiplataforma"
@@ -534,8 +516,8 @@
       "marca": "JBL",
       "min_hist": 119990.0,
       "nombre": "Audífonos Gamer Inalámbricos JBL Quantum 650 Multiplataforma",
-      "pct": 5.9,
-      "precio": 119990.0,
+      "pct": 0.0,
+      "precio": 124990.0,
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/audifonos-gamer-inalambricos-jbl-quantum-650-multiplataforma"
@@ -557,6 +539,24 @@
       "ref_tipo": "tipico",
       "tienda": "Falabella",
       "url": "https://www.falabella.com/falabella-cl/product/80791302/audifonos-gamer-inalambrico-g522-light-logitech"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 199990.0,
+          "tarjeta": 189990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80716012/audifono-gamer-astro-a20-x-logitech"
+        }
+      ],
+      "marca": "Astro",
+      "min_hist": 209990.0,
+      "nombre": "Audífono Gamer Astro A20 X",
+      "pct": 4.8,
+      "precio": 199990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/80716012/audifono-gamer-astro-a20-x-logitech"
     },
     {
       "avisos": [
@@ -606,7 +606,7 @@
       "marca": "JBL",
       "min_hist": 299990.0,
       "nombre": "Audífonos Gamer Inalámbricos JBL Quantum 950 Bluetooth ANC Spatial Sou",
-      "pct": 3.2,
+      "pct": 0.0,
       "precio": 299990.0,
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
@@ -634,6 +634,23 @@
     {
       "avisos": [
         {
+          "precio": 309990.0,
+          "tienda": "Bestmart",
+          "url": "https://bestmart.cl/products/consola-nintendo-switch-modelo-super-mario-bros-wonder-bundle-descarga-del-juego-completo-3-meses-de-suscripcion-a-nintendo-switch-online-lt2"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 299990.0,
+      "modelo": "Switch",
+      "nombre": "Consola Nintendo Switch Neon + Super Mario Bros. Wonder + 3 meses Nintendo Switc",
+      "pct": 0.0,
+      "precio": 309990.0,
+      "tienda": "Bestmart",
+      "url": "https://bestmart.cl/products/consola-nintendo-switch-modelo-super-mario-bros-wonder-bundle-descarga-del-juego-completo-3-meses-de-suscripcion-a-nintendo-switch-online-lt2"
+    },
+    {
+      "avisos": [
+        {
           "precio": 609990.0,
           "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
@@ -643,10 +660,37 @@
       "min_hist": 579990.0,
       "modelo": "Switch 2",
       "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
-      "pct": 9.0,
+      "pct": 7.6,
       "precio": 609990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 609990.0,
+          "tienda": "Bestmart",
+          "url": "https://bestmart.cl/products/consola-nintendo-switch-2-negro"
+        },
+        {
+          "precio": 629900.0,
+          "tienda": "TodoJuegos",
+          "url": "https://www.todojuegos.cl/Productos/NS2/Consola-Nintendo-Switch-2/?ref=buscador"
+        },
+        {
+          "precio": 659990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80872527/consola-nintendo-switch-2-neon-blue-neon-red"
+        }
+      ],
+      "bundle": false,
+      "min_hist": 599990.0,
+      "modelo": "Switch 2",
+      "nombre": "Consola Switch 2 Mkw",
+      "pct": 0.0,
+      "precio": 609990.0,
+      "tienda": "Bestmart",
+      "url": "https://bestmart.cl/products/consola-nintendo-switch-2-negro"
     },
     {
       "avisos": [
@@ -668,45 +712,6 @@
     {
       "avisos": [
         {
-          "precio": 629900.0,
-          "tienda": "TodoJuegos",
-          "url": "https://www.todojuegos.cl/Productos/NS2/Consola-Nintendo-Switch-2/?ref=buscador"
-        },
-        {
-          "precio": 659990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/80872527/consola-nintendo-switch-2-neon-blue-neon-red"
-        }
-      ],
-      "bundle": false,
-      "min_hist": 599990.0,
-      "modelo": "Switch 2",
-      "nombre": "Consola Switch 2 Mkw",
-      "pct": -3.3,
-      "precio": 629900.0,
-      "tienda": "TodoJuegos",
-      "url": "https://www.todojuegos.cl/Productos/NS2/Consola-Nintendo-Switch-2/?ref=buscador"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 649990.0,
-          "tienda": "Bestmart",
-          "url": "https://bestmart.cl/products/consola-nintendo-switch-2-nintendo-switch-sports-resort"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 619990.0,
-      "modelo": "Switch 2",
-      "nombre": "Consola Nintendo Switch 2 + Nintendo Switch Sports Resort",
-      "pct": 4.4,
-      "precio": 649990.0,
-      "tienda": "Bestmart",
-      "url": "https://bestmart.cl/products/consola-nintendo-switch-2-nintendo-switch-sports-resort"
-    },
-    {
-      "avisos": [
-        {
           "precio": 664990.0,
           "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
@@ -720,6 +725,23 @@
       "precio": 664990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 679990.0,
+          "tienda": "Bestmart",
+          "url": "https://bestmart.cl/products/consola-nintendo-switch-2-nintendo-switch-sports-resort"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 619990.0,
+      "modelo": "Switch 2",
+      "nombre": "Consola Nintendo Switch 2 + Nintendo Switch Sports Resort",
+      "pct": 0.0,
+      "precio": 679990.0,
+      "tienda": "Bestmart",
+      "url": "https://bestmart.cl/products/consola-nintendo-switch-2-nintendo-switch-sports-resort"
     },
     {
       "avisos": [
@@ -951,7 +973,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-10T23:17:06Z",
+  "revision": "2026-12-11T05:18:05Z",
   "seguimientos": [
     {
       "avisos": [
