@@ -48,7 +48,7 @@
       "marca": "Redragon",
       "min_hist": 29990.0,
       "nombre": "Audífonos Gamer Redragon Cragblade H541 con Micrófono Negro",
-      "pct": 11.8,
+      "pct": 6.3,
       "precio": 29990.0,
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
@@ -120,7 +120,7 @@
       "marca": "Redragon",
       "min_hist": 33990.0,
       "nombre": "Audífonos Gamer Inalámbricos Redragon Vibecore H610 Bluetooth ANC - US",
-      "pct": 10.5,
+      "pct": 5.6,
       "precio": 33990.0,
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
@@ -138,7 +138,7 @@
       "marca": "Redragon",
       "min_hist": 38990.0,
       "nombre": "Audífonos Gamer Inalámbricos Redragon IRE H848 Bluetooth USB Type-C St",
-      "pct": 2.5,
+      "pct": 1.3,
       "precio": 38990.0,
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
@@ -192,7 +192,7 @@
       "marca": "Redragon",
       "min_hist": 43990.0,
       "nombre": "Audífonos Gamer Redragon Zeus X H510 USB Sonido 7.1 Virtual 50 - 20k H",
-      "pct": 10.2,
+      "pct": 5.4,
       "precio": 43990.0,
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
@@ -262,7 +262,7 @@
         }
       ],
       "marca": "razer",
-      "min_hist": 49990.0,
+      "min_hist": 48990.0,
       "nombre": "Blacksharkv2 X Wired Gaming Headset",
       "pct": 2.0,
       "precio": 48990.0,
@@ -370,7 +370,7 @@
         }
       ],
       "marca": "hyperx",
-      "min_hist": 60990.0,
+      "min_hist": 59990.0,
       "nombre": "Audífonos Gaming Negro Cloud III",
       "pct": 1.6,
       "precio": 59990.0,
@@ -651,6 +651,23 @@
     {
       "avisos": [
         {
+          "precio": 349990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80627203/Consola%20Switch%201%201%20Neon%20Bund%20Nintendo"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 299990.0,
+      "modelo": "Switch",
+      "nombre": "Consola Switch Neon + Mario Wonder Bundle",
+      "pct": -16.7,
+      "precio": 349990.0,
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/80627203/Consola%20Switch%201%201%20Neon%20Bund%20Nintendo"
+    },
+    {
+      "avisos": [
+        {
           "precio": 609990.0,
           "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
@@ -660,7 +677,7 @@
       "min_hist": 579990.0,
       "modelo": "Switch 2",
       "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
-      "pct": 7.6,
+      "pct": 6.2,
       "precio": 609990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
@@ -763,24 +780,7 @@
     {
       "avisos": [
         {
-          "precio": 349990.0,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 329990.0,
-      "modelo": "Switch OLED",
-      "nombre": "Consola Nintendo Switch Oled + Super Mario Bros Wonder + 3 meses NSO",
-      "pct": 10.3,
-      "precio": 349990.0,
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 349990.0,
+          "precio": 359990.0,
           "tienda": "Bestmart",
           "url": "https://bestmart.cl/products/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nintendo-switch-online"
         }
@@ -789,10 +789,27 @@
       "min_hist": 349990.0,
       "modelo": "Switch OLED",
       "nombre": "Consola Nintendo Switch OLED + Super Mario Bros. Wonder + 3 Meses Nintendo Switc",
-      "pct": 7.9,
-      "precio": 349990.0,
+      "pct": 5.3,
+      "precio": 359990.0,
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nintendo-switch-online"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 389990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 329990.0,
+      "modelo": "Switch OLED",
+      "nombre": "Consola Nintendo Switch Oled + Super Mario Bros Wonder + 3 meses NSO",
+      "pct": -5.4,
+      "precio": 389990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
     },
     {
       "avisos": [
@@ -906,6 +923,33 @@
     {
       "avisos": [
         {
+          "precio": 25990.0,
+          "tienda": "Paris",
+          "titulo": "Tarjeta Kingston de Memoria Micro SD 128GB",
+          "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
+        },
+        {
+          "precio": 35990.0,
+          "tienda": "Falabella",
+          "titulo": "Microsd Select Plus 128Gb",
+          "url": "https://www.falabella.com/falabella-cl/product/16839129/Microsd-Select-Plus-128Gb-Kingston"
+        }
+      ],
+      "gb": 128,
+      "marca": "Kingston",
+      "min_hist": 24990.0,
+      "nombre": "microSD 128 GB · Kingston",
+      "pct": 0.0,
+      "por_gb": 203,
+      "precio": 25990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Paris",
+      "tipo": "normal",
+      "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
+    },
+    {
+      "avisos": [
+        {
           "precio": 27990.0,
           "tienda": "Falabella",
           "titulo": "Micro Sd Android 128Gb",
@@ -927,27 +971,6 @@
     {
       "avisos": [
         {
-          "precio": 35990.0,
-          "tienda": "Falabella",
-          "titulo": "Microsd Select Plus 128Gb",
-          "url": "https://www.falabella.com/falabella-cl/product/16839129/Microsd-Select-Plus-128Gb-Kingston"
-        }
-      ],
-      "gb": 128,
-      "marca": "Kingston",
-      "min_hist": 24990.0,
-      "nombre": "microSD 128 GB · Kingston",
-      "pct": -38.5,
-      "por_gb": 281,
-      "precio": 35990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Falabella",
-      "tipo": "normal",
-      "url": "https://www.falabella.com/falabella-cl/product/16839129/Microsd-Select-Plus-128Gb-Kingston"
-    },
-    {
-      "avisos": [
-        {
           "precio": 94990.0,
           "tienda": "Falabella",
           "titulo": "Micro SD 256GB Extreme",
@@ -956,7 +979,7 @@
       ],
       "gb": 256,
       "marca": "SanDisk",
-      "min_hist": null,
+      "min_hist": 94990.0,
       "nombre": "microSD 256 GB · SanDisk",
       "pct": 0,
       "por_gb": 371,
@@ -988,7 +1011,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-11T23:18:57Z",
+  "revision": "2026-12-12T05:17:36Z",
   "seguimientos": [
     {
       "avisos": [
