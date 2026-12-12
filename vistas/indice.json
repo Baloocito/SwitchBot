@@ -1,20 +1,20 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 35,
+    "Lider": 36,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
   "fisicos": 315,
-  "pendientes": 1,
+  "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
     "hasta": "2027-01-06",
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-12T17:16:51Z",
+  "revision": "2026-12-12T23:18:32Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -269,10 +269,9 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
       "nombres": [
-        "ea sports fc 26",
-        "ea sports fc 27"
+        "ea sports fc 26"
       ],
       "orden": 1,
       "slug": "ea-sports-fc"
@@ -414,10 +413,9 @@
     },
     {
       "juego": "Kirby",
-      "linea": "⚪ <b>Kirby</b> — 📦 4 desde $54.990",
+      "linea": "⚪ <b>Kirby</b> — 📦 3 desde $54.990",
       "nombres": [
         "kirby air riders",
-        "kirby and the forgotten land",
         "kirby and the forgotten land star crossed world",
         "kirby star allies"
       ],
@@ -472,7 +470,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 18 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 19 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -489,7 +487,8 @@
         "super mario bros wonder",
         "super mario party",
         "super mario party jamboree",
-        "super mario party jamboree jamboree tv"
+        "super mario party jamboree jamboree tv",
+        "super mario rpg"
       ],
       "orden": 1,
       "slug": "mario"
@@ -754,7 +753,7 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends arceus",
         "pokemon legends za 2",
@@ -915,7 +914,7 @@
     },
     {
       "juego": "Splatoon",
-      "linea": "🟢 <b>Splatoon</b> — 📦 3 desde $52.990\n   🟢 Splatoon 3",
+      "linea": "🟢 <b>Splatoon</b> — 📦 3 desde $59.900\n   🟢 Splatoon 3",
       "nombres": [
         "splatoon 2",
         "splatoon 3",
@@ -923,6 +922,15 @@
       ],
       "orden": 1,
       "slug": "splatoon"
+    },
+    {
+      "juego": "Split Fiction / It Takes Two",
+      "linea": "🟠 <b>Split Fiction / It Takes Two</b> — 📦 1 desde $44.900",
+      "nombres": [
+        "it takes two"
+      ],
+      "orden": 3,
+      "slug": "split-fiction-it-takes-two"
     },
     {
       "juego": "Star Fox",
@@ -1137,5 +1145,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 465
+  "total": 464
 }

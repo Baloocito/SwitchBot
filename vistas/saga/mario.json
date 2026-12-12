@@ -122,6 +122,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:4cdb96e647",
+        "text": "⚙️ Super Mario RPG S2 · $72.990"
+      },
+      "id": "4cdb96e647",
+      "nivel": "normal",
+      "nombre": "Super Mario RPG",
+      "pct": 2.7,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Super Mario RPG</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$72.990</b> en Paris\n💡 Está a su precio de siempre\n   Ahorras $2.000 frente a su precio típico ($74.990)\n🏷️ La tienda marca «antes $99.990» (−27%)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $69.990 (9 nov, Paris) · típico $74.990 · máximo $79.990\n   ▁▁▁▁▁▁▁███████▁▁▁▁▁▁▁▁▁▁▇▇▇▃▃▃  últimos 30 días\n🎮 Digital: US$57.30 ≈ $59.357 en 🇧🇷 Brasil\n   ➜ El digital es $13.633 más barato, pero no se puede revender\n🔎 Confianza media: 1 tienda y 44 días de historial\n🛒 <a href=\"https://www.paris.cl/juego-nintendo-switch-2-super-mario-wonder-434881999.html\">Ir a comprar en Paris</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:92e1382087",
         "text": "⚙️ Mario Tennis Fever S2 · $61.990"
       },
@@ -165,7 +177,7 @@
       "nivel": "normal",
       "nombre": "Mario vs. Donkey Kong",
       "pct": 0,
-      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Mario vs. Donkey Kong</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$49.990</b> en 8 Bits\n💡 Está a su precio de siempre\n🏬 <b>Comparación (3 tiendas)</b>\n   🥇 <a href=\"https://8-bits.cl/products/mario-vs-donkey-kong-nsw\">$49.990 8 Bits</a>\n   🥈 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Mario-Vs--Donkey-Kong/?ref=buscador\">$54.900 TodoJuegos</a> (+$4.910)\n   🥉 <a href=\"https://www.paris.cl/mario-vs-donkey-kong-nintendo-switch-fisico-MKKLDRVC1O.html\">$54.990 Paris</a> 🏪 SNIPERCL (+$5.000)\n📈 Mínimo $49.000 (27 oct, TodoJuegos) · típico $49.990 · máximo $49.990\n   █████████████▁▁▁▁▁▁▁▁█████████  últimos 30 días\n🎮 Digital: US$48.62 ≈ $50.365 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $375 y además se puede revender\n🔎 Confianza alta: 3 tiendas y 60 días de historial\n🛒 <a href=\"https://8-bits.cl/products/mario-vs-donkey-kong-nsw\">Ir a comprar en 8 Bits</a>",
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Mario vs. Donkey Kong</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$49.990</b> en 8 Bits\n💡 Está a su precio de siempre\n🏬 <b>Comparación (4 tiendas)</b>\n   🥇 <a href=\"https://8-bits.cl/products/mario-vs-donkey-kong-nsw\">$49.990 8 Bits</a>\n   🥈 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Mario-Vs--Donkey-Kong/?ref=buscador\">$54.900 TodoJuegos</a> (+$4.910)\n   🥉 <a href=\"https://www.falabella.com/falabella-cl/product/150584171/mario-vs-donkey-kong-nintendo-switch-fisico\">$54.990 Falabella</a> 🏪 Sniper (+$5.000)\n   ▫️ <a href=\"https://www.paris.cl/mario-vs-donkey-kong-nintendo-switch-fisico-MKKLDRVC1O.html\">$54.990 Paris</a> 🏪 SNIPERCL (+$5.000)\n📈 Mínimo $49.000 (27 oct, TodoJuegos) · típico $49.990 · máximo $49.990\n   █████████████▁▁▁▁▁▁▁▁█████████  últimos 30 días\n🎮 Digital: US$48.62 ≈ $50.365 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $375 y además se puede revender\n🔎 Confianza alta: 4 tiendas y 60 días de historial\n🛒 <a href=\"https://8-bits.cl/products/mario-vs-donkey-kong-nsw\">Ir a comprar en 8 Bits</a>",
       "tipo": "fisico"
     },
     {
@@ -218,5 +230,5 @@
     }
   ],
   "juego": "Mario",
-  "revision": "2026-12-12T17:16:51Z"
+  "revision": "2026-12-12T23:18:32Z"
 }
