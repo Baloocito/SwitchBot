@@ -50,6 +50,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:810d07132a",
+        "text": "⚙️ Cargo Pouch Compact Zelda TOT… · $59.990"
+      },
+      "id": "810d07132a",
+      "nivel": "regular",
+      "nombre": "Cargo Pouch Compact Zelda TOTK for N.",
+      "pct": 14.3,
+      "texto": "🟠 <b>PRECIO REGULAR</b> · −14%\n<b>Cargo Pouch Compact Zelda TOTK for N.</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$59.990</b> en Falabella 🏪 <i>vende Sniper</i>\n💡 Apenas 14% bajo la referencia\n   Ahorras $10.000 frente al «antes» que marca la tienda ($69.990)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $59.990 (1 dic, Falabella) · máximo $59.990\n   ▄▄▄▄▄  últimos 5 días\n🔎 Confianza baja: una sola tienda y 5 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/160583768/hori-cargo-pouch-compact-zelda-totk-for-n-switch\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:abf6d69808",
         "text": "⚙️ The Legend of Zelda: Breath o… S2 · $62.990"
       },
@@ -146,5 +158,5 @@
     }
   ],
   "juego": "Zelda",
-  "revision": "2026-12-12T05:17:36Z"
+  "revision": "2026-12-12T11:16:38Z"
 }
