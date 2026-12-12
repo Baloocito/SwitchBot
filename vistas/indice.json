@@ -1,20 +1,20 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 34,
+    "Lider": 35,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
   "fisicos": 315,
-  "pendientes": 0,
+  "pendientes": 1,
   "proximo": {
     "desde": "2026-12-17",
     "hasta": "2027-01-06",
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-12T11:16:38Z",
+  "revision": "2026-12-12T17:16:51Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -190,7 +190,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -561,7 +561,7 @@
     },
     {
       "juego": "Metroid",
-      "linea": "🟢 <b>Metroid</b> — 📦 5 desde $44.990\n   🟢 Metroid Dread",
+      "linea": "🟢 <b>Metroid</b> — 📦 5 desde $39.990\n   🟢 Metroid Dread",
       "nombres": [
         "metroid dread",
         "metroid prime 4 beyond",
@@ -754,7 +754,7 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends arceus",
         "pokemon legends za 2",
