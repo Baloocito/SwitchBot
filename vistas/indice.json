@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 37,
+    "Lider": 38,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 312,
+  "fisicos": 311,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-13T05:17:06Z",
+  "revision": "2026-12-13T11:17:10Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -636,7 +636,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990\n   🟢 OKAMI HD",
+      "linea": "🟢 <b>Okami</b> — 📦 2 desde $34.990\n   🟢 OKAMI HD",
       "nombres": [
         "okami hd"
       ],
@@ -645,9 +645,8 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 60 desde US$1.92\n   🟢 Batora: Lost Haven −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 58 desde US$1.92\n   🟢 Batora: Lost Haven −90%",
       "nombres": [
-        "a little golf journey",
         "ace attorney anthology",
         "batora lost haven",
         "before we leave",
@@ -656,7 +655,6 @@
         "bioshock legacy collection",
         "bioshock legacy edition",
         "blasphemous blasphemous 2 bundle",
-        "bpm bullets per minute",
         "bravery and greed",
         "capcom fighting collection",
         "capcom fighting collection 2",
@@ -993,9 +991,10 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "🟢 <b>Super Smash Bros</b> — 📦 1 desde $99.990\n   🟢 Pro Controller edición Super Smash Bros",
+      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $51.990\n   🟢 Pro Controller edición Super Smash Bros",
       "nombres": [
-        "pro controller edicion super smash bros"
+        "pro controller edicion super smash bros",
+        "super smash bros ultimate"
       ],
       "orden": 1,
       "slug": "super-smash-bros"
