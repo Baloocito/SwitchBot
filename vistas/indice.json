@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 36,
+    "Lider": 37,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 315,
+  "fisicos": 312,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-12T23:18:32Z",
+  "revision": "2026-12-13T05:17:06Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -297,7 +297,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990\n   🟢 FINAL FANTASY IX −22%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990\n   🟢 FINAL FANTASY IX −22%",
       "nombres": [
         "crisis core final fantasy vii reunion",
         "final fantasy",
@@ -305,7 +305,6 @@
         "final fantasy resonance",
         "final fantasy tactics the ivalice chronicles",
         "final fantasy vi",
-        "final fantasy vii",
         "final fantasy vii remake intergrade",
         "final fantasy vii revelation",
         "final fantasy viii remastered",
@@ -470,7 +469,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 19 desde $29.900\n   🟢 Mario + Rabbids Kingdom Battle −40%",
+      "linea": "🟢 <b>Mario</b> — 📦 19 desde $29.900\n   🟢 HORIPAD Turbo Wireless for N. - Universe Mario",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -718,11 +717,10 @@
     },
     {
       "juego": "Overcooked",
-      "linea": "🟢 <b>Overcooked</b> — 📦 3 desde $39.990 · 🎮 1 desde US$1.92\n   🟢 Overcooked Special Edition −87%",
+      "linea": "🟢 <b>Overcooked</b> — 📦 2 desde $44.990 · 🎮 1 desde US$1.92\n   🟢 Overcooked Special Edition −87%",
       "nombres": [
         "overcooked 2",
         "overcooked all you can eat",
-        "overcooked edition",
         "overcooked special edition"
       ],
       "orden": 1,
@@ -828,9 +826,10 @@
     },
     {
       "juego": "Ring Fit",
-      "linea": "⚪ <b>Ring Fit</b> — 📦 1 desde $119.990",
+      "linea": "⚪ <b>Ring Fit</b> — 📦 2 desde $8.430",
       "nombres": [
-        "ring fit adventure con ring con y correa para pierna"
+        "ring fit adventure con ring con y correa para pierna",
+        "set proteccion ring fit"
       ],
       "orden": 4,
       "slug": "ring-fit"
@@ -925,11 +924,11 @@
     },
     {
       "juego": "Split Fiction / It Takes Two",
-      "linea": "🟠 <b>Split Fiction / It Takes Two</b> — 📦 1 desde $44.900",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $44.900",
       "nombres": [
         "it takes two"
       ],
-      "orden": 3,
+      "orden": 4,
       "slug": "split-fiction-it-takes-two"
     },
     {
@@ -1145,5 +1144,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 464
+  "total": 463
 }
