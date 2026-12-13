@@ -14,6 +14,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:8552460467",
+        "text": "⚙️ Xenoblade Chroonicles 2 S2 · $79.690"
+      },
+      "id": "8552460467",
+      "nivel": "compra",
+      "nombre": "Xenoblade Chroonicles 2",
+      "pct": 4.8,
+      "texto": "🟢 <b>COMPRA YA</b>\n<b>Xenoblade Chroonicles 2</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$79.690</b> en Falabella 🏪 <i>vende Africca</i>\n💡 Es el precio más bajo que he visto\n   Ahorras $4.000 frente a su precio típico ($83.690)\n🏷️ La tienda marca «antes $110.990» (−28%)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $79.690 (13 dic, Falabella) · típico $83.690 · máximo $83.690\n   █████████████████████████████▁  últimos 30 días\n🔎 Confianza media: 1 tienda y 61 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/158472557/xenoblade-chroonicles-2-nintendo-switch-2\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:5158151104",
         "text": "⚙️ Xenoblade Chronicles 2: Torna… · $54.990"
       },
@@ -62,18 +74,6 @@
     },
     {
       "boton": {
-        "callback_data": "a:8552460467",
-        "text": "⚙️ Xenoblade Chroonicles 2 S2 · $83.690"
-      },
-      "id": "8552460467",
-      "nivel": "compra",
-      "nombre": "Xenoblade Chroonicles 2",
-      "pct": 0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>Xenoblade Chroonicles 2</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$83.690</b> en Falabella 🏪 <i>vende Africca</i>\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $110.990» (−25%)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $83.690 (14 oct, Falabella) · típico $83.690 · máximo $83.690\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🔎 Confianza media: 1 tienda y 61 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/158472557/xenoblade-chroonicles-2-nintendo-switch-2\">Ir a comprar en Falabella</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
         "callback_data": "a:1b2a6a49e2",
         "text": "⚙️ Xenoblade Chronicles 2 S2 · $69.900"
       },
@@ -98,5 +98,5 @@
     }
   ],
   "juego": "Xenoblade",
-  "revision": "2026-12-13T11:17:10Z"
+  "revision": "2026-12-13T17:17:35Z"
 }
