@@ -1,7 +1,7 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 39,
+    "Lider": 40,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-13T17:17:35Z",
+  "revision": "2026-12-13T23:18:37Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -95,7 +95,7 @@
     },
     {
       "juego": "Borderlands",
-      "linea": "🟢 <b>Borderlands</b> — 📦 2 desde $24.990\n   🟢 Borderlands 3 Ultimate Edition",
+      "linea": "🟢 <b>Borderlands</b> — 📦 1 desde $24.990\n   🟢 Borderlands 3 Ultimate Edition",
       "nombres": [
         "borderlands 3 ultimate edition"
       ],
@@ -190,7 +190,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -749,9 +749,10 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends arceus",
+        "pokemon legends z a",
         "pokemon legends za 2",
         "pokemon lets go pikachu",
         "pokemon scarlet",
@@ -1082,13 +1083,14 @@
     },
     {
       "juego": "Xenoblade",
-      "linea": "🟢 <b>Xenoblade</b> — 📦 8 desde $34.990\n   🟢 Xenoblade Chronicles 3 −7%",
+      "linea": "🟢 <b>Xenoblade</b> — 📦 9 desde $34.990\n   🟢 Xenoblade Chronicles 3 −7%",
       "nombres": [
         "xenoblade chronicles 2",
         "xenoblade chronicles 2 torna the golden country",
         "xenoblade chronicles 3",
         "xenoblade chronicles definitive edition",
-        "xenoblade chroonicles 2"
+        "xenoblade chroonicles 2",
+        "xenoblade chroonicles 3"
       ],
       "orden": 1,
       "slug": "xenoblade"

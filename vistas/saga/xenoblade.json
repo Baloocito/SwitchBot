@@ -74,6 +74,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:dc5c9af5f2",
+        "text": "⚙️ Xenoblade Chroonicles 3 S2 · $83.690"
+      },
+      "id": "dc5c9af5f2",
+      "nivel": "regular",
+      "nombre": "Xenoblade Chroonicles 3",
+      "pct": 24.6,
+      "texto": "🟠 <b>PRECIO REGULAR</b> · −25%\n<b>Xenoblade Chroonicles 3</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$83.690</b> en Falabella 🏪 <i>vende Africca</i>\n💡 Apenas 25% bajo la referencia\n   Ahorras $27.300 frente al «antes» que marca la tienda ($110.990)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $83.690 (13 dic, Falabella) · máximo $83.690\n   Historial recién empezando: en 7 días sabré su precio típico\n🔎 Confianza baja: una sola tienda y 1 día de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/161301460/xenoblade-chroonicles-3-nintendo-switch-2\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:1b2a6a49e2",
         "text": "⚙️ Xenoblade Chronicles 2 S2 · $69.900"
       },
@@ -98,5 +110,5 @@
     }
   ],
   "juego": "Xenoblade",
-  "revision": "2026-12-13T17:17:35Z"
+  "revision": "2026-12-13T23:18:37Z"
 }
