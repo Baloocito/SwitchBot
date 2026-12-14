@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 41,
+    "Lider": 42,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 309,
+  "fisicos": 307,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-14T05:19:49Z",
+  "revision": "2026-12-14T11:17:26Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -149,16 +149,6 @@
       "slug": "chrono-mana"
     },
     {
-      "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 📦 2 desde $32.990\n   🟢 CONTRA: ROGUE CORPS −12%",
-      "nombres": [
-        "contra operation galuga",
-        "contra rogue corps"
-      ],
-      "orden": 1,
-      "slug": "contra"
-    },
-    {
       "juego": "Crash / Spyro",
       "linea": "🟢 <b>Crash / Spyro</b> — 📦 4 desde $28.000 · 🎮 1 desde US$8.69\n   🟢 Spyro Reignited Trilogy −75%",
       "nombres": [
@@ -200,7 +190,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -224,6 +214,15 @@
       ],
       "orden": 4,
       "slug": "digimon-story-time-stranger"
+    },
+    {
+      "juego": "Disco Elysium",
+      "linea": "🟢 <b>Disco Elysium</b> — 🎮 1 desde US$6.95\n   🟢 Disco Elysium - The Final Cut −75%",
+      "nombres": [
+        "disco elysium the final cut"
+      ],
+      "orden": 1,
+      "slug": "disco-elysium"
     },
     {
       "juego": "Donkey Kong",
@@ -1026,10 +1025,9 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900 · 🎮 1 desde US$1.92\n   🟢 Tales of Autumn −84%",
+      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900\n   🟢 Tales of Graces f Remastered",
       "nombres": [
         "tales of arise beyond the dawn edition",
-        "tales of autumn",
         "tales of berseria remastered",
         "tales of graces f remastered",
         "tales of symphonia remastered",
@@ -1154,5 +1152,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 466
+  "total": 463
 }
