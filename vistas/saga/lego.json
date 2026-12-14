@@ -53,6 +53,32 @@
     },
     {
       "boton": {
+        "callback_data": "a:3a55816950",
+        "text": "⚙️ LEGO Party! · US$17.29"
+      },
+      "con_fisico": false,
+      "id": "3a55816950",
+      "nivel": "compra",
+      "nombre": "LEGO Party!",
+      "pct": 40.2,
+      "texto": "🟢 <b>COMPRA YA</b> · −40%\n<b>LEGO Party!</b>\n🕹️ Switch 1 · 🎮 Digital (eShop)\n💰 <b>US$17.29</b> ≈ $17.896 en 🇨🇱 Chile\n   Precio en la tienda: $17.899 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$28.89 → ahorras US$11.60 · ⏳ termina el 4 ene (en 21 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-party-switch/\">US$17.29</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/lego-party-switch/\">US$17.41</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/lego-party-switch/\">US$18.14</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/lego-party-switch/\">US$20.71</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/lego-party-switch/\">US$20.86</a>\n   El más caro: 🇺🇸 US$23.99\n📈 Mínimo US$17.29 (14 dic en 🇨🇱 Chile)\n   ████████▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-party-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
+        "callback_data": "a:ee6ea9abe2",
+        "text": "⚙️ LEGO Party! - Nintendo Switch… S2 · US$17.29"
+      },
+      "con_fisico": false,
+      "id": "ee6ea9abe2",
+      "nivel": "compra",
+      "nombre": "LEGO Party! - Nintendo Switch 2 Edition",
+      "pct": 40.2,
+      "texto": "🟢 <b>COMPRA YA</b> · −40%\n<b>LEGO Party! - Nintendo Switch 2 Edition</b>\n🕹️ Switch 2 · 🎮 Digital (eShop)\n💰 <b>US$17.29</b> ≈ $17.896 en 🇨🇱 Chile\n   Precio en la tienda: $17.899 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$28.89 → ahorras US$11.60 · ⏳ termina el 4 ene (en 21 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-party-nintendo-switch-2-edition-switch-2/\">US$17.29</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/lego-party-nintendo-switch-2-edition-switch-2/\">US$17.41</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/lego-party-nintendo-switch-2-edition-switch-2/\">US$18.14</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/lego-party-nintendo-switch-2-edition-switch-2/\">US$20.71</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/lego-party-nintendo-switch-2-edition-switch-2/\">US$20.86</a>\n   El más caro: 🇺🇸 US$23.99\n📈 Mínimo US$17.29 (14 dic en 🇨🇱 Chile)\n   ████████▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-party-nintendo-switch-2-edition-switch-2/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:784ef5f3e3",
         "text": "⚙️ LEGO Harry Potter Collection · $44.990"
       },
@@ -126,5 +152,5 @@
     }
   ],
   "juego": "LEGO",
-  "revision": "2026-12-14T11:17:26Z"
+  "revision": "2026-12-14T17:19:51Z"
 }

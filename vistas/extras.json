@@ -890,7 +890,7 @@
           "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
         },
         {
-          "precio": 35990.0,
+          "precio": 34990.0,
           "tienda": "Falabella",
           "titulo": "Microsd Select Plus 128Gb",
           "url": "https://www.falabella.com/falabella-cl/product/16839129/Microsd-Select-Plus-128Gb-Kingston"
@@ -907,6 +907,27 @@
       "tienda": "Paris",
       "tipo": "normal",
       "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 27990.0,
+          "tienda": "Falabella",
+          "titulo": "Micro Sd Android 128Gb",
+          "url": "https://www.falabella.com/falabella-cl/product/4051704/Sandisk-Micro-Sd-Android-128Gb"
+        }
+      ],
+      "gb": 128,
+      "marca": "SanDisk",
+      "min_hist": 22990.0,
+      "nombre": "microSD 128 GB · SanDisk",
+      "pct": -21.7,
+      "por_gb": 219,
+      "precio": 27990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Falabella",
+      "tipo": "normal",
+      "url": "https://www.falabella.com/falabella-cl/product/4051704/Sandisk-Micro-Sd-Android-128Gb"
     },
     {
       "avisos": [
@@ -951,7 +972,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-14T11:17:26Z",
+  "revision": "2026-12-14T17:19:51Z",
   "seguimientos": [
     {
       "avisos": [
