@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 43,
+    "Lider": 44,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 317,
+  "fisicos": 319,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-14T17:19:51Z",
+  "revision": "2026-12-14T23:17:06Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -39,7 +39,7 @@
     },
     {
       "juego": "Animal Crossing",
-      "linea": "⚪ <b>Animal Crossing</b> — 📦 2 desde $56.990",
+      "linea": "⚪ <b>Animal Crossing</b> — 📦 2 desde $57.990",
       "nombres": [
         "animal crossing new horizons"
       ],
@@ -348,12 +348,12 @@
     },
     {
       "juego": "Hades",
-      "linea": "🟢 <b>Hades</b> — 📦 2 desde $44.990\n   🟢 Hades II",
+      "linea": "⚪ <b>Hades</b> — 📦 2 desde $49.900",
       "nombres": [
         "hades",
         "hades ii"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "hades"
     },
     {
@@ -432,7 +432,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 6 desde $17.900 · 🎮 6 desde US$2.80\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 6 desde $12.900 · 🎮 6 desde US$2.80\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego city undercover",
         "lego dc super villains",
@@ -606,7 +606,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $32.900 · 🎮 3 desde US$5.22\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $29.900 · 🎮 3 desde US$5.22\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat legacy kollection"
@@ -656,7 +656,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 58 desde US$1.92\n   🟢 Batora: Lost Haven −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 60 desde US$1.92\n   🟢 Batora: Lost Haven −90%",
       "nombres": [
         "ace attorney anthology",
         "batora lost haven",
@@ -671,6 +671,7 @@
         "capcom fighting collection 2",
         "cassette beasts",
         "coffee talk",
+        "court of darkness captivations kiss",
         "cricket through the ages",
         "crossing souls",
         "dragon ball xenoverse 2 for nintendo switch",
@@ -684,6 +685,7 @@
         "karmazoo",
         "killer frequency",
         "king of seas",
+        "kingdom two crowns",
         "little nightmares complete edition",
         "little nightmares enhanced edition complete edition",
         "little nightmares ii",
@@ -759,9 +761,8 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 8 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $54.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
-        "pokemon legends arceus",
         "pokemon legends z a",
         "pokemon legends za 2",
         "pokemon lets go pikachu",
@@ -951,7 +952,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $22.900 · 🎮 2 desde US$4.00\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $14.900 · 🎮 2 desde US$4.00\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1138,7 +1139,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 HORIPAD Turbo - The Legend of Zelda",
+      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −12%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1157,5 +1158,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 472
+  "total": 473
 }
