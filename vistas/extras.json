@@ -280,7 +280,7 @@
         }
       ],
       "marca": "Logitech G",
-      "min_hist": 79990.0,
+      "min_hist": 49990.0,
       "nombre": "Audífonos Gamer Logitech G335 Negro",
       "pct": 0,
       "precio": 49990.0,
@@ -543,24 +543,6 @@
     {
       "avisos": [
         {
-          "precio": 199990.0,
-          "tarjeta": 189990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/80716012/audifono-gamer-astro-a20-x-logitech"
-        }
-      ],
-      "marca": "Astro",
-      "min_hist": 209990.0,
-      "nombre": "Audífono Gamer Astro A20 X",
-      "pct": 4.8,
-      "precio": 199990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/80716012/audifono-gamer-astro-a20-x-logitech"
-    },
-    {
-      "avisos": [
-        {
           "precio": 249990.0,
           "tarjeta": null,
           "tienda": "Bestmart",
@@ -711,7 +693,7 @@
     {
       "avisos": [
         {
-          "precio": 664990.0,
+          "precio": 629990.0,
           "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
         }
@@ -720,8 +702,8 @@
       "min_hist": 589990.0,
       "modelo": "Switch 2",
       "nombre": "Consola Nintendo Switch 2 + Mario Kart World + 3 Meses Nintendo Switch Online",
-      "pct": 2.9,
-      "precio": 664990.0,
+      "pct": 7.4,
+      "precio": 629990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
     },
@@ -762,6 +744,23 @@
     {
       "avisos": [
         {
+          "precio": 349990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80627204/Consola%20Switch%20Oled%20White%20Bu%20Nintendo"
+        }
+      ],
+      "bundle": false,
+      "min_hist": 349990.0,
+      "modelo": "Switch OLED",
+      "nombre": "Consola Switch Oled White Bu",
+      "pct": 0.0,
+      "precio": 349990.0,
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/80627204/Consola%20Switch%20Oled%20White%20Bu%20Nintendo"
+    },
+    {
+      "avisos": [
+        {
           "precio": 359990.0,
           "tienda": "Bestmart",
           "url": "https://bestmart.cl/products/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nintendo-switch-online"
@@ -792,23 +791,6 @@
       "precio": 389990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 409990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/80627204/Consola%20Switch%20Oled%20White%20Bu%20Nintendo"
-        }
-      ],
-      "bundle": false,
-      "min_hist": 349990.0,
-      "modelo": "Switch OLED",
-      "nombre": "Consola Switch Oled White Bu",
-      "pct": -17.1,
-      "precio": 409990.0,
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/80627204/Consola%20Switch%20Oled%20White%20Bu%20Nintendo"
     }
   ],
   "memorias": [
@@ -972,7 +954,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-14T23:17:06Z",
+  "revision": "2026-12-15T05:29:35Z",
   "seguimientos": [
     {
       "avisos": [
