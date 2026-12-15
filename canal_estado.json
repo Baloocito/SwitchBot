@@ -156,19 +156,13 @@
     },
     "2026-12-15": {
       "bombazos": 1,
-      "posts": 1,
-      "slots": []
+      "posts": 2,
+      "slots": [
+        "top"
+      ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-16T11:35-03:00",
-      "ids": [
-        "19a554d6c0"
-      ],
-      "message_id": 187,
-      "slot": "bombazo"
-    },
     {
       "fecha": "2026-11-16T13:35-03:00",
       "ids": [
@@ -1912,6 +1906,18 @@
       ],
       "message_id": 391,
       "slot": "bombazo"
+    },
+    {
+      "fecha": "2026-12-15T09:05-03:00",
+      "ids": [
+        "715865961a",
+        "0d2902e25f",
+        "c044b8d6ab",
+        "412edbf7c2",
+        "0ba98ab82e"
+      ],
+      "message_id": 392,
+      "slot": "top"
     }
   ],
   "publicados": {
@@ -1948,6 +1954,16 @@
     "0b70e9e314": {
       "fecha": "2026-11-15",
       "precio": 36660,
+      "slot": "top"
+    },
+    "0ba98ab82e": {
+      "fecha": "2026-12-15",
+      "precio": 2000,
+      "slot": "top"
+    },
+    "0d2902e25f": {
+      "fecha": "2026-12-15",
+      "precio": 6150,
       "slot": "top"
     },
     "0ef0c57b49": {
@@ -2151,7 +2167,7 @@
       "slot": "top"
     },
     "412edbf7c2": {
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-15",
       "precio": 4800,
       "slot": "top"
     },
@@ -2421,9 +2437,9 @@
       "slot": "pack"
     },
     "715865961a": {
-      "fecha": "2026-12-12",
-      "precio": 22900.0,
-      "slot": "fisicos"
+      "fecha": "2026-12-15",
+      "precio": 14900.0,
+      "slot": "top"
     },
     "720c42fbf1": {
       "fecha": "2026-11-16",
@@ -2746,9 +2762,9 @@
       "slot": "pack"
     },
     "c044b8d6ab": {
-      "fecha": "2026-12-12",
-      "precio": 17900.0,
-      "slot": "fisicos"
+      "fecha": "2026-12-15",
+      "precio": 12900.0,
+      "slot": "top"
     },
     "c08073529b": {
       "fecha": "2026-11-29",
@@ -3509,5 +3525,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-15T08:35:32.206812-03:00"
+  "ultimo_post": "2026-12-15T09:05:35.133412-03:00"
 }
