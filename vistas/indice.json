@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 45,
+    "Lider": 46,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 314,
+  "fisicos": 317,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-15T05:29:35Z",
+  "revision": "2026-12-15T12:18:55Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -150,8 +150,9 @@
     },
     {
       "juego": "Crash / Spyro",
-      "linea": "🟢 <b>Crash / Spyro</b> — 📦 2 desde $28.000 · 🎮 1 desde US$8.66\n   🟢 Spyro Reignited Trilogy −75%",
+      "linea": "🟢 <b>Crash / Spyro</b> — 📦 4 desde $28.000 · 🎮 1 desde US$8.66\n   🟢 Spyro Reignited Trilogy −75%",
       "nombres": [
+        "crash bandicoot 4 its about time",
         "crash bandicoot n sane trilogy",
         "spyro reignited trilogy"
       ],
@@ -532,7 +533,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 6 desde US$3.35\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 4 desde $34.900 · 🎮 6 desde US$3.35\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -540,6 +541,7 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
+        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -568,7 +570,7 @@
     },
     {
       "juego": "Metroid",
-      "linea": "⚪ <b>Metroid</b> — 📦 4 desde $39.990",
+      "linea": "⚪ <b>Metroid</b> — 📦 4 desde $44.990",
       "nombres": [
         "metroid dread",
         "metroid prime 4 beyond",
@@ -654,7 +656,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 61 desde US$1.93\n   🟢 Batora: Lost Haven −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 62 desde US$1.93\n   🟢 Batora: Lost Haven −90%",
       "nombres": [
         "ace attorney anthology",
         "batora lost haven",
@@ -712,6 +714,7 @@
         "star renegades",
         "star wars outlaws gold edition",
         "starseeker astroneer expeditions",
+        "strange horticulture",
         "the king of fighters xiii global match",
         "the knight witch",
         "the serpent rogue",
@@ -896,13 +899,16 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 5 desde $29.990\n   🟢 SONIC FORCES",
+      "linea": "🟢 <b>Sonic</b> — 📦 8 desde $29.990\n   🟢 Sonic Double Pack",
       "nombres": [
         "sonic classic collection",
+        "sonic double pack",
         "sonic forces",
         "sonic frontiers definitive edition",
         "sonic modern collection",
-        "sonic racing crossworlds"
+        "sonic racing crossworlds",
+        "sonic superstars",
+        "sonic x shadow generations"
       ],
       "orden": 1,
       "slug": "sonic"
@@ -998,7 +1004,7 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $51.990\n   🟢 Pro Controller edición Super Smash Bros",
+      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $54.990\n   🟢 Pro Controller edición Super Smash Bros",
       "nombres": [
         "pro controller edicion super smash bros",
         "super smash bros ultimate"
@@ -1104,11 +1110,11 @@
     },
     {
       "juego": "Xenoblade X",
-      "linea": "⚪ <b>Xenoblade X</b> — 📦 1 desde $54.900",
+      "linea": "🟢 <b>Xenoblade X</b> — 📦 2 desde $54.900\n   🟢 Xenoblade Chronicles X: Definitive Edition",
       "nombres": [
         "xenoblade chronicles x definitive edition"
       ],
-      "orden": 4,
+      "orden": 1,
       "slug": "xenoblade-x"
     },
     {
@@ -1153,5 +1159,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 463
+  "total": 471
 }
