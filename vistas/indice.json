@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 46,
+    "Lider": 47,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 317,
+  "fisicos": 316,
   "pendientes": 0,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-15T12:18:55Z",
+  "revision": "2026-12-15T18:18:41Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -48,8 +48,9 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $29.990\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 4 desde $24.900\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
       "nombres": [
+        "assassins creed iii remastered",
         "assassins creed the ezio collection",
         "assassins creed the rebel collection"
       ],
@@ -306,7 +307,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990\n   🟢 FINAL FANTASY IX −22%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990\n   🟢 FINAL FANTASY IX −22%",
       "nombres": [
         "crisis core final fantasy vii reunion",
         "final fantasy",
@@ -317,6 +318,7 @@
         "final fantasy vii remake intergrade",
         "final fantasy vii revelation",
         "final fantasy viii remastered",
+        "final fantasy x x 2 hd remaster",
         "final fantasy xii the zodiac age",
         "world of final fantasy maxima"
       ],
@@ -437,6 +439,7 @@
         "lego city undercover",
         "lego dc super villains",
         "lego harry potter collection",
+        "lego horizon adventures",
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
@@ -729,10 +732,9 @@
     },
     {
       "juego": "Overcooked",
-      "linea": "🟢 <b>Overcooked</b> — 📦 2 desde $44.990 · 🎮 1 desde US$1.93\n   🟢 Overcooked Special Edition −90%",
+      "linea": "🟢 <b>Overcooked</b> — 📦 1 desde $44.990 · 🎮 1 desde US$1.93\n   🟢 Overcooked Special Edition −90%",
       "nombres": [
         "overcooked 2",
-        "overcooked all you can eat",
         "overcooked special edition"
       ],
       "orden": 1,
@@ -932,15 +934,6 @@
       ],
       "orden": 1,
       "slug": "splatoon"
-    },
-    {
-      "juego": "Split Fiction / It Takes Two",
-      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $49.900",
-      "nombres": [
-        "it takes two"
-      ],
-      "orden": 4,
-      "slug": "split-fiction-it-takes-two"
     },
     {
       "juego": "Star Fox",
