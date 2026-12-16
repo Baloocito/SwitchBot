@@ -1,7 +1,7 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 47,
+    "Lider": 48,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,11 +14,11 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-15T18:18:41Z",
+  "revision": "2026-12-16T00:18:48Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
-      "linea": "🟢 <b>Ace Attorney</b> — 📦 3 desde $34.990 · 🎮 4 desde US$5.23\n   🟢 Phoenix Wright: Ace Attorney Trilogy −75%",
+      "linea": "🟢 <b>Ace Attorney</b> — 📦 3 desde $34.990 · 🎮 4 desde US$5.19\n   🟢 Phoenix Wright: Ace Attorney Trilogy −75%",
       "nombres": [
         "ace attorney investigations collection",
         "apollo justice ace attorney trilogy",
@@ -48,9 +48,8 @@
     },
     {
       "juego": "Assassin's Creed",
-      "linea": "🟢 <b>Assassin's Creed</b> — 📦 4 desde $24.900\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
+      "linea": "🟢 <b>Assassin's Creed</b> — 📦 3 desde $29.990\n   🟢 ASSASSIN’S CREED THE EZIO COLLECTION",
       "nombres": [
-        "assassins creed iii remastered",
         "assassins creed the ezio collection",
         "assassins creed the rebel collection"
       ],
@@ -77,7 +76,7 @@
     },
     {
       "juego": "Batman",
-      "linea": "🟢 <b>Batman</b> — 🎮 1 desde US$31.22\n   🟢 LEGO Batman: Legacy of the Dark Knight −40%",
+      "linea": "🟢 <b>Batman</b> — 🎮 1 desde US$31.13\n   🟢 LEGO Batman: Legacy of the Dark Knight −40%",
       "nombres": [
         "lego batman legacy of the dark knight"
       ],
@@ -200,7 +199,7 @@
     },
     {
       "juego": "Dead Cells",
-      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$8.67\n   🟢 Dead Cells −50%",
+      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$8.64\n   🟢 Dead Cells −50%",
       "nombres": [
         "dead cells"
       ],
@@ -218,7 +217,7 @@
     },
     {
       "juego": "Disco Elysium",
-      "linea": "🟢 <b>Disco Elysium</b> — 🎮 1 desde US$7.04\n   🟢 Disco Elysium - The Final Cut −75%",
+      "linea": "🟢 <b>Disco Elysium</b> — 🎮 1 desde US$6.98\n   🟢 Disco Elysium - The Final Cut −75%",
       "nombres": [
         "disco elysium the final cut"
       ],
@@ -262,7 +261,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -279,9 +278,10 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
       "nombres": [
-        "ea sports fc 26"
+        "ea sports fc 26",
+        "ea sports fc 27"
       ],
       "orden": 1,
       "slug": "ea-sports-fc"
@@ -369,7 +369,7 @@
     },
     {
       "juego": "Hogwarts Legacy",
-      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.69\n   🟢 Hogwarts Legacy −90%",
+      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.65\n   🟢 Hogwarts Legacy −90%",
       "nombres": [
         "hogwarts legacy"
       ],
@@ -423,9 +423,10 @@
     },
     {
       "juego": "Kirby",
-      "linea": "⚪ <b>Kirby</b> — 📦 3 desde $54.990",
+      "linea": "⚪ <b>Kirby</b> — 📦 4 desde $54.990",
       "nombres": [
         "kirby air riders",
+        "kirby and the forgotten land",
         "kirby and the forgotten land star crossed world",
         "kirby star allies"
       ],
@@ -434,12 +435,11 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 6 desde $12.900 · 🎮 6 desde US$2.83\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $12.900 · 🎮 6 desde US$2.81\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego city undercover",
         "lego dc super villains",
         "lego harry potter collection",
-        "lego horizon adventures",
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
@@ -473,7 +473,7 @@
     },
     {
       "juego": "lollipop",
-      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990 · 🎮 2 desde US$21.91\n   🟢 LOLLIPOP CHAINSAW RePOP −45%",
+      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990 · 🎮 2 desde US$21.74\n   🟢 LOLLIPOP CHAINSAW RePOP −45%",
       "nombres": [
         "lollipop chainsaw repop",
         "lollipop chainsaw repop nintendo switch 2 edition"
@@ -526,7 +526,7 @@
     },
     {
       "juego": "Marvel",
-      "linea": "🟢 <b>Marvel</b> — 📦 2 desde $19.900 · 🎮 1 desde US$4.40\n   🟢 LEGO Marvel Super Heroes −85%",
+      "linea": "🟢 <b>Marvel</b> — 📦 2 desde $19.900 · 🎮 1 desde US$4.36\n   🟢 LEGO Marvel Super Heroes −85%",
       "nombres": [
         "lego marvel super heroes",
         "marvel vs capcom fighting collection arcade classics"
@@ -536,7 +536,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 4 desde $34.900 · 🎮 6 desde US$3.35\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 6 desde US$3.34\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -594,7 +594,7 @@
     },
     {
       "juego": "Monster Hunter",
-      "linea": "🟢 <b>Monster Hunter</b> — 📦 10 desde $17.990 · 🎮 1 desde US$32.35\n   🟢 Monster Hunter Stories 3: Twisted Reflection −45%",
+      "linea": "🟢 <b>Monster Hunter</b> — 📦 10 desde $17.990 · 🎮 1 desde US$32.26\n   🟢 Monster Hunter Stories 3: Twisted Reflection −45%",
       "nombres": [
         "monster hunter generations ultimate",
         "monster hunter rise",
@@ -609,7 +609,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $29.900 · 🎮 3 desde US$5.20\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $29.900 · 🎮 3 desde US$5.19\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat legacy kollection"
@@ -732,9 +732,10 @@
     },
     {
       "juego": "Overcooked",
-      "linea": "🟢 <b>Overcooked</b> — 📦 1 desde $44.990 · 🎮 1 desde US$1.93\n   🟢 Overcooked Special Edition −90%",
+      "linea": "🟢 <b>Overcooked</b> — 📦 2 desde $44.990 · 🎮 1 desde US$1.93\n   🟢 Overcooked Special Edition −90%",
       "nombres": [
         "overcooked 2",
+        "overcooked all you can eat",
         "overcooked special edition"
       ],
       "orden": 1,
@@ -754,9 +755,8 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $54.900\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
-        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -767,8 +767,8 @@
       "juego": "Pokémon",
       "linea": "🟢 <b>Pokémon</b> — 📦 7 desde $54.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
-        "pokemon legends z a",
         "pokemon legends za 2",
+        "pokemon lets go eevee",
         "pokemon lets go pikachu",
         "pokemon scarlet",
         "pokemon sword",
@@ -789,7 +789,7 @@
     },
     {
       "juego": "Pragmata",
-      "linea": "🟢 <b>Pragmata</b> — 📦 2 desde $74.990 · 🎮 1 desde US$34.59\n   🟢 PRAGMATA −33%",
+      "linea": "🟢 <b>Pragmata</b> — 📦 2 desde $74.990 · 🎮 1 desde US$34.49\n   🟢 PRAGMATA −33%",
       "nombres": [
         "pragmata"
       ],
@@ -818,7 +818,7 @@
     },
     {
       "juego": "Resident Evil",
-      "linea": "🟢 <b>Resident Evil</b> — 📦 5 desde $39.900 · 🎮 4 desde US$5.76\n   🟢 Resident Evil Revelations −60%",
+      "linea": "🟢 <b>Resident Evil</b> — 📦 5 desde $39.900 · 🎮 4 desde US$5.74\n   🟢 Resident Evil Revelations −60%",
       "nombres": [
         "resident evil",
         "resident evil 7 biohazard gold edition",
@@ -831,7 +831,7 @@
     },
     {
       "juego": "Resident Evil Requiem",
-      "linea": "🟢 <b>Resident Evil Requiem</b> — 📦 3 desde $64.900 · 🎮 1 desde US$33.53\n   🟢 Resident Evil Requiem −43%",
+      "linea": "🟢 <b>Resident Evil Requiem</b> — 📦 2 desde $64.900 · 🎮 1 desde US$33.43\n   🟢 Resident Evil Requiem −43%",
       "nombres": [
         "resident evil requiem"
       ],
@@ -936,6 +936,15 @@
       "slug": "splatoon"
     },
     {
+      "juego": "Split Fiction / It Takes Two",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $49.900",
+      "nombres": [
+        "it takes two"
+      ],
+      "orden": 4,
+      "slug": "split-fiction-it-takes-two"
+    },
+    {
       "juego": "Star Fox",
       "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $50.990\n   🟢 Star Fox",
       "nombres": [
@@ -946,7 +955,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $14.900 · 🎮 2 desde US$3.99\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $14.900 · 🎮 2 desde US$3.98\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -968,7 +977,7 @@
     },
     {
       "juego": "Story of Seasons",
-      "linea": "🟢 <b>Story of Seasons</b> — 📦 12 desde $29.990 · 🎮 1 desde US$48.66\n   🟢 Harvest Moon: Mad Dash −14%",
+      "linea": "🟢 <b>Story of Seasons</b> — 📦 12 desde $29.990 · 🎮 1 desde US$48.67\n   🟢 Harvest Moon: Mad Dash −14%",
       "nombres": [
         "harvest moon echoes of teradea nintendo switch 2 edition",
         "harvest moon light of hope europeo",
@@ -985,7 +994,7 @@
     },
     {
       "juego": "Street Fighter",
-      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $29.900 · 🎮 2 desde US$7.46\n   🟢 Street Fighter 30th Anniversary Collection −67%",
+      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $29.900 · 🎮 2 desde US$7.44\n   🟢 Street Fighter 30th Anniversary Collection −67%",
       "nombres": [
         "street fighter 30 anniversary collection",
         "street fighter 30th anniversary collection",
@@ -1007,7 +1016,7 @@
     },
     {
       "juego": "Switch Sports",
-      "linea": "🟢 <b>Switch Sports</b> — 📦 7 desde $26.990\n   🟢 EA SPORTS FC26 −40%",
+      "linea": "🟢 <b>Switch Sports</b> — 📦 8 desde $26.990\n   🟢 EA SPORTS FC26 −40%",
       "nombres": [
         "ea sports fc26",
         "instant sports tennis sniper",
@@ -1022,7 +1031,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900 · 🎮 6 desde US$7.09\n   🟢 Tales of Symphonia Remastered −75%",
+      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900 · 🎮 6 desde US$7.03\n   🟢 Tales of Symphonia Remastered −75%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of berseria remastered",
@@ -1122,18 +1131,19 @@
     },
     {
       "juego": "Ys",
-      "linea": "🟢 <b>Ys</b> — 📦 3 desde $54.990\n   🟢 Ys Ix: Monstrom Nox - Pact Edition - Sniper",
+      "linea": "🟢 <b>Ys</b> — 📦 4 desde $54.990\n   🟢 Ys Ix: Monstrom Nox - Pact Edition - Sniper",
       "nombres": [
         "ys ix monstrom nox pact edition sniper",
         "ys ix monstrum nox",
-        "ys viii lacrimosa of dana"
+        "ys viii lacrimosa of dana",
+        "ys x nordics"
       ],
       "orden": 1,
       "slug": "ys"
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −12%",
+      "linea": "🟢 <b>Zelda</b> — 📦 15 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −12%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1152,5 +1162,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 471
+  "total": 473
 }
