@@ -50,18 +50,6 @@
     },
     {
       "boton": {
-        "callback_data": "a:c94d4a87cb",
-        "text": "⚙️ Pro Controller + Display The … S2 · $169.990"
-      },
-      "id": "c94d4a87cb",
-      "nivel": "regular",
-      "nombre": "Pro Controller + Display The Legend of Zelda 40th Anniversary Japones",
-      "pct": 15.0,
-      "texto": "🟠 <b>PRECIO REGULAR</b> · −15%\n<b>Pro Controller + Display The Legend of Zelda 40th Anniversary Japones</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$169.990</b> en Paris 🏪 <i>vende Mathogames Store</i>\n💡 Apenas 15% bajo la referencia\n   Ahorras $30.000 frente al «antes» que marca la tienda ($199.990)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $169.990 (14 dic, Paris) · máximo $169.990\n   ▄▄▄  últimos 3 días\n🔎 Confianza baja: una sola tienda y 3 días de historial\n🛒 <a href=\"https://www.paris.cl/pro-controller-nintendo-switch-2-display-the-legend-of-zelda-40th-anniversary-japones-MKW4ICY3LP.html\">Ir a comprar en Paris</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
         "callback_data": "a:176ba7b1e3",
         "text": "⚙️ Adventure Pack Legend Of Zeld… · $44.990"
       },
@@ -94,6 +82,18 @@
       "nombre": "The Legend of Zelda 40th Anniversary Edition",
       "pct": 0,
       "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>The Legend of Zelda 40th Anniversary Edition</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$834.990</b> en Falabella 🏪 <i>vende Zoombigdeal</i>\n💡 Está a su precio de siempre\n🏷️ La tienda marca «antes $949.990» (−12%)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $814.990 (19 nov, Falabella) · típico $834.990 · máximo $834.990\n   ▅▅▁▁▁▁▁▃██████████████████████  últimos 30 días\n🔎 Confianza media: 1 tienda y 40 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/159672239/nintendo-switch-2-the-legend-of-zelda-40th-anniversary-edition\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
+        "callback_data": "a:c94d4a87cb",
+        "text": "⚙️ Pro Controller + Display – Th… S2 · $169.990"
+      },
+      "id": "c94d4a87cb",
+      "nivel": "normal",
+      "nombre": "Pro Controller + Display – The Legend of Zelda 40th Anniversary Japones",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Pro Controller + Display – The Legend of Zelda 40th Anniversary Japones</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$169.990</b> en Falabella 🏪 <i>vende Mathogames</i>\n💡 Está a su precio de siempre\n🏷️ La tienda marca «antes $179.990» (−6%)\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://www.falabella.com/falabella-cl/product/161202684/pro-controller-nintendo-switch-2-display-the-legend-of-zelda-40th-anniversary-japones\">$169.990 Falabella</a> 🏪 Mathogames\n   🥈 <a href=\"https://www.paris.cl/pro-controller-nintendo-switch-2-display-the-legend-of-zelda-40th-anniversary-japones-MKW4ICY3LP.html\">$169.990 Paris</a> 🏪 Mathogames Store (+$0)\n📈 Mínimo $169.990 (14 dic, Paris) · máximo $169.990\n   ▄▄▄  últimos 3 días\n🔎 Confianza media: 2 tiendas y 3 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/161202684/pro-controller-nintendo-switch-2-display-the-legend-of-zelda-40th-anniversary-japones\">Ir a comprar en Falabella</a>",
       "tipo": "fisico"
     },
     {
@@ -158,5 +158,5 @@
     }
   ],
   "juego": "Zelda",
-  "revision": "2026-12-16T06:29:43Z"
+  "revision": "2026-12-16T13:29:45Z"
 }

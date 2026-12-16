@@ -1,12 +1,12 @@
 {
   "evento": null,
   "fallos": {
-    "Lider": 49,
+    "Lider": 50,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 314,
+  "fisicos": 311,
   "pendientes": 1,
   "proximo": {
     "desde": "2026-12-17",
@@ -14,7 +14,7 @@
     "nombre": "Ofertas de fin de año eShop",
     "nota": "fechas estimadas"
   },
-  "revision": "2026-12-16T06:29:43Z",
+  "revision": "2026-12-16T13:29:45Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -248,10 +248,9 @@
     },
     {
       "juego": "Dragon Ball",
-      "linea": "🟢 <b>Dragon Ball</b> — 📦 5 desde $29.990\n   🟢 DRAGON BALL FighterZ",
+      "linea": "🟢 <b>Dragon Ball</b> — 📦 4 desde $29.990\n   🟢 DRAGON BALL FighterZ",
       "nombres": [
         "dragon ball fighterz",
-        "dragon ball z kakarot",
         "dragon ball z kakarot a new power awakens set",
         "dragon ball z kakarot daima edition snipercl",
         "super dragon ball heroes world mission"
@@ -278,10 +277,9 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $7.990\n   🟢 EA SPORTS FC 26 −60%",
       "nombres": [
-        "ea sports fc 26",
-        "ea sports fc 27"
+        "ea sports fc 26"
       ],
       "orden": 1,
       "slug": "ea-sports-fc"
@@ -432,11 +430,10 @@
     },
     {
       "juego": "Kirby",
-      "linea": "⚪ <b>Kirby</b> — 📦 4 desde $54.990",
+      "linea": "⚪ <b>Kirby</b> — 📦 3 desde $54.990",
       "nombres": [
         "kirby air riders",
         "kirby and the forgotten land",
-        "kirby and the forgotten land star crossed world",
         "kirby star allies"
       ],
       "orden": 4,
@@ -560,10 +557,9 @@
     },
     {
       "juego": "Metal Gear",
-      "linea": "🟢 <b>Metal Gear</b> — 📦 5 desde $39.900\n   🟢 METAL GEAR SOLID: MASTER COLLECTION VOL.2 DAY 1 ED",
+      "linea": "🟢 <b>Metal Gear</b> — 📦 3 desde $39.900\n   🟢 METAL GEAR SOLID: MASTER COLLECTION VOL.2 DAY 1 ED",
       "nombres": [
         "metal gear solid master collection vol 1",
-        "metal gear solid master collection vol 2",
         "metal gear solid master collection vol 2 day 1 ed",
         "metal gear solid master collection vol 2 day one ed"
       ],
@@ -667,7 +663,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 62 desde US$1.93\n   🟢 Batora: Lost Haven −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 61 desde US$1.93\n   🟢 Batora: Lost Haven −90%",
       "nombres": [
         "ace attorney anthology",
         "batora lost haven",
@@ -682,7 +678,6 @@
         "capcom fighting collection 2",
         "cassette beasts",
         "coffee talk",
-        "court of darkness captivations kiss",
         "cricket through the ages",
         "crossing souls",
         "dragon ball xenoverse 2 for nintendo switch",
@@ -910,14 +905,13 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $29.990\n   🟢 SONIC FORCES",
+      "linea": "🟢 <b>Sonic</b> — 📦 5 desde $29.990\n   🟢 SONIC FORCES",
       "nombres": [
         "sonic classic collection",
         "sonic forces",
         "sonic frontiers definitive edition",
         "sonic modern collection",
-        "sonic racing crossworlds",
-        "sonic x shadow generations"
+        "sonic racing crossworlds"
       ],
       "orden": 1,
       "slug": "sonic"
@@ -941,6 +935,15 @@
       ],
       "orden": 1,
       "slug": "splatoon"
+    },
+    {
+      "juego": "Split Fiction / It Takes Two",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $49.900",
+      "nombres": [
+        "it takes two"
+      ],
+      "orden": 4,
+      "slug": "split-fiction-it-takes-two"
     },
     {
       "juego": "Star Fox",
@@ -1158,5 +1161,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 467
+  "total": 461
 }
