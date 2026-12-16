@@ -507,24 +507,6 @@
     {
       "avisos": [
         {
-          "precio": 124990.0,
-          "tarjeta": null,
-          "tienda": "Bestmart",
-          "url": "https://bestmart.cl/products/audifonos-gamer-inalambricos-jbl-quantum-650-multiplataforma"
-        }
-      ],
-      "marca": "JBL",
-      "min_hist": 119990.0,
-      "nombre": "Audífonos Gamer Inalámbricos JBL Quantum 650 Multiplataforma",
-      "pct": 0.0,
-      "precio": 124990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Bestmart",
-      "url": "https://bestmart.cl/products/audifonos-gamer-inalambricos-jbl-quantum-650-multiplataforma"
-    },
-    {
-      "avisos": [
-        {
           "precio": 179990.0,
           "tarjeta": 169990.0,
           "tienda": "Falabella",
@@ -632,24 +614,7 @@
     {
       "avisos": [
         {
-          "precio": 589990.0,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 589990.0,
-      "modelo": "Switch 2",
-      "nombre": "Consola Nintendo Switch 2 + EA Sports FC 27",
-      "pct": 3.3,
-      "precio": 589990.0,
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 609990.0,
+          "precio": 599990.0,
           "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
         }
@@ -658,13 +623,18 @@
       "min_hist": 579990.0,
       "modelo": "Switch 2",
       "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
-      "pct": 6.2,
-      "precio": 609990.0,
+      "pct": 7.7,
+      "precio": 599990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
     },
     {
       "avisos": [
+        {
+          "precio": 599990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-2-142747999.html"
+        },
         {
           "precio": 609990.0,
           "tienda": "Bestmart",
@@ -674,21 +644,33 @@
           "precio": 629900.0,
           "tienda": "TodoJuegos",
           "url": "https://www.todojuegos.cl/Productos/NS2/Consola-Nintendo-Switch-2/?ref=buscador"
-        },
-        {
-          "precio": 659990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/80872527/consola-nintendo-switch-2-neon-blue-neon-red"
         }
       ],
       "bundle": false,
       "min_hist": 599990.0,
       "modelo": "Switch 2",
       "nombre": "Consola Switch 2 Mkw",
-      "pct": 0.0,
-      "precio": 609990.0,
-      "tienda": "Bestmart",
-      "url": "https://bestmart.cl/products/consola-nintendo-switch-2-negro"
+      "pct": 1.6,
+      "precio": 599990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-142747999.html"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 619990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 589990.0,
+      "modelo": "Switch 2",
+      "nombre": "Consola Nintendo Switch 2 + EA Sports FC 27",
+      "pct": -1.6,
+      "precio": 619990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
     },
     {
       "avisos": [
@@ -954,7 +936,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-16T00:18:48Z",
+  "revision": "2026-12-16T06:29:43Z",
   "seguimientos": [
     {
       "avisos": [
