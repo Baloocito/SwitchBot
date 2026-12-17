@@ -483,6 +483,19 @@
     },
     {
       "boton": {
+        "callback_data": "a:bbcbb6b7aa",
+        "text": "⚙️ Worms Armageddon: Anniversary… · US$3.76"
+      },
+      "con_fisico": false,
+      "id": "bbcbb6b7aa",
+      "nivel": "compra",
+      "nombre": "Worms Armageddon: Anniversary Edition",
+      "pct": 75.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −75%\n<b>Worms Armageddon: Anniversary Edition</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$3.76</b> ≈ $3.832 en 🇲🇽 México\n   Precio en la tienda: MX$74,99 MXN\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$15.03 → ahorras US$11.27 · ⏳ termina el 8 ene (en 22 días)\n🌎 <b>Por país</b>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/worms-armageddon-anniversary-edition-switch/\">US$3.76</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/worms-armageddon-anniversary-edition-switch/\">US$3.90</a>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/worms-armageddon-anniversary-edition-switch/\">US$4.88</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/worms-armageddon-anniversary-edition-switch/\">US$5.87</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/worms-armageddon-anniversary-edition-switch/\">US$6.24</a>\n   El más caro: 🇨🇴 US$28.20\n📈 Mínimo US$3.76 (17 dic en 🇲🇽 México)\n   ██████████████████████▇▁  últimos 24 días\n🛒 <a href=\"https://www.nintendo.com/es-mx/store/products/worms-armageddon-anniversary-edition-switch/\">Ver en la eShop de México</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:96350d69b2",
         "text": "⚙️ Little Nightmares Enhanced Ed… S2 · US$5.52"
       },
@@ -1000,5 +1013,5 @@
     }
   ],
   "juego": "🔍 Otros juegos",
-  "revision": "2026-12-17T09:18:13Z"
+  "revision": "2026-12-17T10:17:44Z"
 }
