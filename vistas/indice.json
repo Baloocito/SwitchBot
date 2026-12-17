@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 58,
+    "Lider": 59,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 335,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-17T10:17:44Z",
+  "revision": "2026-12-17T11:17:22Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -384,7 +384,7 @@
     },
     {
       "juego": "Hogwarts Legacy",
-      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.71\n   🟢 Hogwarts Legacy −90%",
+      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 3 desde $59.990 · 🎮 2 desde US$4.71\n   🟢 Hogwarts Legacy −90%",
       "nombres": [
         "hogwarts legacy"
       ],
@@ -1177,5 +1177,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 484
+  "total": 485
 }
