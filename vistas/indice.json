@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 59,
+    "Lider": 60,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 335,
+  "fisicos": 339,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-17T11:17:22Z",
+  "revision": "2026-12-17T12:19:24Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -384,7 +384,7 @@
     },
     {
       "juego": "Hogwarts Legacy",
-      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 3 desde $59.990 · 🎮 2 desde US$4.71\n   🟢 Hogwarts Legacy −90%",
+      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.990 · 🎮 2 desde US$4.71\n   🟢 Hogwarts Legacy −90%",
       "nombres": [
         "hogwarts legacy"
       ],
@@ -673,7 +673,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 75 desde US$1.93\n   🟢 Batora: Lost Haven −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 79 desde US$1.93\n   🟢 Blasphemous −90%",
       "nombres": [
         "ace attorney anthology",
         "batora lost haven",
@@ -682,6 +682,7 @@
         "bioshock infinite legacy edition",
         "bioshock legacy collection",
         "bioshock legacy edition",
+        "blasphemous",
         "blasphemous blasphemous 2 bundle",
         "borderlands collection pandoras box",
         "bravery and greed",
@@ -692,6 +693,7 @@
         "cricket through the ages",
         "crossing souls",
         "dragon ball xenoverse 2 for nintendo switch",
+        "dredge",
         "dynamite fishing world games",
         "epic chef",
         "fatal frame ii crimson butterfly remake",
@@ -712,6 +714,7 @@
         "minit",
         "mosaic",
         "mother russia bleeds",
+        "moving out 2",
         "moving out moving out 2 bundle",
         "mutazione",
         "narita boy",
@@ -752,7 +755,8 @@
         "worms w m d",
         "xcom 2 collection",
         "yohane the parhelion blaze in the deepblue",
-        "yokus island express"
+        "yokus island express",
+        "you suck at parking"
       ],
       "orden": 1,
       "slug": "otros-juegos"
@@ -770,9 +774,8 @@
     },
     {
       "juego": "Persona",
-      "linea": "🟢 <b>Persona</b> — 📦 5 desde $28.990\n   🟢 Persona 5 Tactica",
+      "linea": "🟢 <b>Persona</b> — 📦 4 desde $28.990\n   🟢 Persona 5 Tactica",
       "nombres": [
-        "persona 3 reload",
         "persona 5 royal",
         "persona 5 strikers",
         "persona 5 tactica"
@@ -960,6 +963,15 @@
       ],
       "orden": 1,
       "slug": "splatoon"
+    },
+    {
+      "juego": "Split Fiction / It Takes Two",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $49.900",
+      "nombres": [
+        "it takes two"
+      ],
+      "orden": 4,
+      "slug": "split-fiction-it-takes-two"
     },
     {
       "juego": "Star Fox",
@@ -1177,5 +1189,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 485
+  "total": 488
 }
