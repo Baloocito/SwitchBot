@@ -11,10 +11,10 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 339,
+  "fisicos": 340,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-17T13:18:06Z",
+  "revision": "2026-12-17T13:29:40Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -206,7 +206,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
       "nombres": [
         "dave the diver"
       ],
@@ -673,7 +673,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 79 desde US$1.93\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 80 desde US$1.93\n   🟢 Blasphemous −90%",
       "nombres": [
         "ace attorney anthology",
         "batora lost haven",
@@ -701,6 +701,7 @@
         "ghost trick phantom detective",
         "going under",
         "guilty gear strive nintendo switch edition",
+        "human fall flat",
         "i hate running backwards",
         "karmazoo",
         "killer frequency",
@@ -1190,5 +1191,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 488
+  "total": 490
 }

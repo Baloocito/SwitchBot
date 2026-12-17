@@ -600,6 +600,19 @@
     },
     {
       "boton": {
+        "callback_data": "a:92c8911169",
+        "text": "⚙️ Human: Fall Flat · US$4.27"
+      },
+      "con_fisico": true,
+      "id": "92c8911169",
+      "nivel": "compra",
+      "nombre": "Human: Fall Flat",
+      "pct": 70.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −70%\n<b>Human: Fall Flat</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$4.27</b> ≈ $4.352 en 🇨🇱 Chile\n   Precio en la tienda: $4.350 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$14.23 → ahorras US$9.96 · ⏳ termina el 6 ene (en 20 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/human-fall-flat-switch/\">US$4.27</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/human-fall-flat-switch/\">US$5.18</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/human-fall-flat-switch/\">US$5.20</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/human-fall-flat-switch/\">US$5.26</a>\n   🇨🇴 <a href=\"https://www.nintendo.com/es-co/store/products/human-fall-flat-switch/\">US$5.94</a>\n   El más caro: 🇵🇪 US$6.04\n📦 Físico: $41.990 en MegaGames → el digital te ahorra $37.638\n📈 Mínimo US$4.27 (17 dic en 🇨🇱 Chile)\n   ▇▆▇▇▇▇▇█▇▇▆▅▅▆▇▁  últimos 16 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/human-fall-flat-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:439dd5143e",
         "text": "⚙️ Little Nightmares II · US$6.80"
       },
@@ -1065,5 +1078,5 @@
     }
   ],
   "juego": "🔍 Otros juegos",
-  "revision": "2026-12-17T13:18:06Z"
+  "revision": "2026-12-17T13:29:40Z"
 }
