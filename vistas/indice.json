@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 62,
+    "Lider": 63,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 337,
+  "fisicos": 339,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-17T15:19:16Z",
+  "revision": "2026-12-17T16:18:25Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -622,7 +622,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 🎮 3 desde US$5.20\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $29.900 · 🎮 3 desde US$5.20\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat legacy kollection"
@@ -1190,5 +1190,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 485
+  "total": 488
 }
