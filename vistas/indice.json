@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 66,
+    "Lider": 67,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 369,
+  "fisicos": 374,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-17T20:30:06Z",
+  "revision": "2026-12-17T22:20:43Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -215,7 +215,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -559,7 +559,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 2 desde $34.900 · 🎮 6 desde US$3.35\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 6 desde US$3.35\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -567,6 +567,7 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
+        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -660,7 +661,7 @@
     },
     {
       "juego": "Octopath Traveler",
-      "linea": "🟢 <b>Octopath Traveler</b> — 📦 7 desde $44.990\n   🟢 OCTOPATH TRAVELER 0",
+      "linea": "🟢 <b>Octopath Traveler</b> — 📦 7 desde $4.999\n   🟢 OCTOPATH TRAVELER II −89%",
       "nombres": [
         "octopath traveler",
         "octopath traveler 0",
@@ -680,9 +681,10 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 96 desde US$1.93\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 100 desde US$1.93\n   🟢 Blasphemous −90%",
       "nombres": [
         "ace attorney anthology",
+        "arcade classics anniversary collection",
         "batora lost haven",
         "before we leave",
         "bioshock 2 legacy edition",
@@ -691,6 +693,7 @@
         "bioshock legacy edition",
         "blasphemous",
         "blasphemous blasphemous 2 bundle",
+        "bloodstained ritual of the night",
         "blue prince",
         "borderlands collection pandoras box",
         "bravery and greed",
@@ -727,6 +730,7 @@
         "little nightmares ii enhanced edition",
         "mega man cyber wave pack",
         "minit",
+        "moonlighter",
         "mosaic",
         "mother russia bleeds",
         "moving out 2",
@@ -766,6 +770,7 @@
         "super crazy rhythm castle",
         "survival kids",
         "teenage mutant ninja turtles the cowabunga collection",
+        "terraria",
         "the king of fighters xiii global match",
         "the knight witch",
         "the serpent rogue",
@@ -971,7 +976,7 @@
     },
     {
       "juego": "Soul Reaver",
-      "linea": "🟢 <b>Soul Reaver</b> — 📦 1 desde $36.990 · 🎮 1 desde US$6.87\n   🟢 Legacy of Kain Soul Reaver 1&amp;2 Remastered −75%",
+      "linea": "🟢 <b>Soul Reaver</b> — 📦 1 desde $42.990 · 🎮 1 desde US$6.87\n   🟢 Legacy of Kain Soul Reaver 1&amp;2 Remastered −75%",
       "nombres": [
         "legacy of kain soul reaver 1 2 remastered"
       ],
@@ -990,6 +995,15 @@
       "slug": "splatoon"
     },
     {
+      "juego": "Split Fiction / It Takes Two",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $49.900",
+      "nombres": [
+        "it takes two"
+      ],
+      "orden": 4,
+      "slug": "split-fiction-it-takes-two"
+    },
+    {
       "juego": "Star Fox",
       "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $50.990\n   🟢 Star Fox",
       "nombres": [
@@ -1000,7 +1014,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $14.900 · 🎮 11 desde US$3.99\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $14.900 · 🎮 11 desde US$3.99\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1009,7 +1023,6 @@
         "star wars dark forces remaster",
         "star wars episode i jedi power battles",
         "star wars episode i racer",
-        "star wars heritage pack",
         "star wars jedi knight jedi academy",
         "star wars knights of the old republic",
         "star wars knights of the old republic ii the sith lords",
@@ -1084,7 +1097,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900 · 🎮 6 desde US$7.11\n   🟢 Tales of Symphonia Remastered −75%",
+      "linea": "🟢 <b>Tales of</b> — 📦 6 desde $29.900 · 🎮 6 desde US$7.11\n   🟢 Tales of Symphonia Remastered −75%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of berseria remastered",
@@ -1214,5 +1227,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 517
+  "total": 522
 }
