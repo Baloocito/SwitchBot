@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 65,
+    "Lider": 66,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 353,
+  "fisicos": 369,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-17T18:29:52Z",
+  "revision": "2026-12-17T20:30:06Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -215,7 +215,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
       "nombres": [
         "dave the diver"
       ],
@@ -286,7 +286,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -680,7 +680,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 80 desde US$1.93\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 96 desde US$1.93\n   🟢 Blasphemous −90%",
       "nombres": [
         "ace attorney anthology",
         "batora lost haven",
@@ -691,25 +691,32 @@
         "bioshock legacy edition",
         "blasphemous",
         "blasphemous blasphemous 2 bundle",
+        "blue prince",
         "borderlands collection pandoras box",
         "bravery and greed",
         "capcom fighting collection",
         "capcom fighting collection 2",
         "cassette beasts",
+        "castlevania collections bundle",
         "coffee talk",
         "cricket through the ages",
         "crossing souls",
+        "darwins paradox",
+        "dicey dungeons",
         "dragon ball xenoverse 2 for nintendo switch",
         "dredge",
         "dynamite fishing world games",
         "epic chef",
+        "etrange overlord",
         "fatal frame ii crimson butterfly remake",
         "fatal frame mask of the lunar eclipse",
         "ghost trick phantom detective",
         "going under",
+        "gradius origins",
         "guilty gear strive nintendo switch edition",
         "human fall flat",
         "i hate running backwards",
+        "into the breach",
         "karmazoo",
         "killer frequency",
         "king of seas",
@@ -730,6 +737,7 @@
         "neo the world ends with you",
         "ni no kuni ii revenant kingdom princes edition",
         "night call",
+        "ninja five o",
         "not a hero super snazzy edition",
         "olija",
         "olliolli world",
@@ -744,6 +752,7 @@
         "red dead redemption nintendo switch 2 edition",
         "reigns game of thrones",
         "risk of rain 2",
+        "ritual of raven",
         "rogue heroes ruins of tasos",
         "rollercoaster tycoon classic",
         "romance of the three kingdoms 8 remake",
@@ -753,6 +762,10 @@
         "starseeker astroneer expeditions",
         "strange horticulture",
         "stunt kite party",
+        "super bomberman r 2",
+        "super crazy rhythm castle",
+        "survival kids",
+        "teenage mutant ninja turtles the cowabunga collection",
         "the king of fighters xiii global match",
         "the knight witch",
         "the serpent rogue",
@@ -764,7 +777,10 @@
         "xcom 2 collection",
         "yohane the parhelion blaze in the deepblue",
         "yokus island express",
-        "you suck at parking"
+        "you suck at parking",
+        "yu gi oh early days collection",
+        "yu gi oh legacy of the duelist link evolution",
+        "yu gi oh rush duel dawn of the battle royale"
       ],
       "orden": 1,
       "slug": "otros-juegos"
@@ -901,7 +917,7 @@
     },
     {
       "juego": "Sea of Stars",
-      "linea": "🟢 <b>Sea of Stars</b> — 📦 1 desde $44.990\n   🟢 Sea of Stars",
+      "linea": "🟢 <b>Sea of Stars</b> — 📦 2 desde $44.990\n   🟢 Sea of Stars",
       "nombres": [
         "sea of stars"
       ],
@@ -1198,5 +1214,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 498
+  "total": 517
 }
