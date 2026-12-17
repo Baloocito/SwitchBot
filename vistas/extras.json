@@ -3,7 +3,7 @@
     {
       "avisos": [
         {
-          "precio": 16990.0,
+          "precio": 13990.0,
           "tarjeta": null,
           "tienda": "Bestmart",
           "url": "https://bestmart.cl/products/audifonos-gamer-redragon-hylas-h260w-rgb-blanco"
@@ -12,8 +12,8 @@
       "marca": "Redragon",
       "min_hist": 13990.0,
       "nombre": "Audífonos Gamer Redragon HYLAS H260W RGB - Blanco",
-      "pct": 0.0,
-      "precio": 16990.0,
+      "pct": 17.7,
+      "precio": 13990.0,
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/audifonos-gamer-redragon-hylas-h260w-rgb-blanco"
@@ -363,7 +363,7 @@
     {
       "avisos": [
         {
-          "precio": 58990.0,
+          "precio": 55990.0,
           "tarjeta": null,
           "tienda": "Bestmart",
           "url": "https://bestmart.cl/products/audifonos-inalambricos-redragon-zeus-h510-pro"
@@ -372,8 +372,8 @@
       "marca": "Redragon",
       "min_hist": 54990.0,
       "nombre": "Audífonos Gamer Inalámbricos Redragon Zeus Pro H510-PRO Bluetooth Soni",
-      "pct": 0.0,
-      "precio": 58990.0,
+      "pct": 5.1,
+      "precio": 55990.0,
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/audifonos-inalambricos-redragon-zeus-h510-pro"
@@ -510,7 +510,7 @@
           "precio": 179990.0,
           "tarjeta": 169990.0,
           "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/80791300/audifonos-gamer-inalambrico-g522-light-logitech"
+          "url": "https://www.falabella.com/falabella-cl/product/80791302/audifonos-gamer-inalambrico-g522-light-logitech"
         }
       ],
       "marca": "logitech g",
@@ -520,7 +520,7 @@
       "precio": 179990.0,
       "ref_tipo": "tipico",
       "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/80791300/audifonos-gamer-inalambrico-g522-light-logitech"
+      "url": "https://www.falabella.com/falabella-cl/product/80791302/audifonos-gamer-inalambrico-g522-light-logitech"
     },
     {
       "avisos": [
@@ -563,6 +563,23 @@
     {
       "avisos": [
         {
+          "precio": 299990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80627203/consola-nintendo-switch-neon-mario-wonder-bundle"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 299990.0,
+      "modelo": "Switch",
+      "nombre": "Consola Switch Neon + Mario Wonder Bundle",
+      "pct": 0.0,
+      "precio": 299990.0,
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/80627203/consola-nintendo-switch-neon-mario-wonder-bundle"
+    },
+    {
+      "avisos": [
+        {
           "precio": 309990.0,
           "tienda": "Bestmart",
           "url": "https://bestmart.cl/products/consola-nintendo-switch-modelo-super-mario-bros-wonder-bundle-descarga-del-juego-completo-3-meses-de-suscripcion-a-nintendo-switch-online-lt2"
@@ -593,40 +610,6 @@
       "precio": 339990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-neon-super-mario-bros-wonder-3-meses-nso-207497999.html"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 349990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/80627203/Consola%20Switch%201%201%20Neon%20Bund%20Nintendo"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 299990.0,
-      "modelo": "Switch",
-      "nombre": "Consola Switch Neon + Mario Wonder Bundle",
-      "pct": -16.7,
-      "precio": 349990.0,
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/80627203/Consola%20Switch%201%201%20Neon%20Bund%20Nintendo"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 599990.0,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 579990.0,
-      "modelo": "Switch 2",
-      "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
-      "pct": 7.7,
-      "precio": 599990.0,
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
     },
     {
       "avisos": [
@@ -692,7 +675,24 @@
     {
       "avisos": [
         {
-          "precio": 679990.0,
+          "precio": 639990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 579990.0,
+      "modelo": "Switch 2",
+      "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
+      "pct": 0.8,
+      "precio": 639990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 639990.0,
           "tienda": "Bestmart",
           "url": "https://bestmart.cl/products/consola-nintendo-switch-2-nintendo-switch-sports-resort"
         }
@@ -701,10 +701,27 @@
       "min_hist": 619990.0,
       "modelo": "Switch 2",
       "nombre": "Consola Nintendo Switch 2 + Nintendo Switch Sports Resort",
-      "pct": 0.0,
-      "precio": 679990.0,
+      "pct": 5.9,
+      "precio": 639990.0,
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/consola-nintendo-switch-2-nintendo-switch-sports-resort"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 839990.0,
+          "tienda": "Bestmart",
+          "url": "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario"
+        }
+      ],
+      "bundle": true,
+      "min_hist": null,
+      "modelo": "Switch 2",
+      "nombre": "Consola Nintendo Switch 2 The Legend of Zelda Edición 40 Aniversario",
+      "pct": 0,
+      "precio": 839990.0,
+      "tienda": "Bestmart",
+      "url": "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario"
     },
     {
       "avisos": [
@@ -936,7 +953,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-17T02:18:53Z",
+  "revision": "2026-12-17T03:19:02Z",
   "seguimientos": [
     {
       "avisos": [

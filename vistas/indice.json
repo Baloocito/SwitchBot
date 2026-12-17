@@ -1,20 +1,20 @@
 {
-  "evento": null,
+  "evento": {
+    "desde": "2026-12-17",
+    "hasta": "2027-01-06",
+    "nombre": "Ofertas de fin de año eShop",
+    "nota": "fechas estimadas"
+  },
   "fallos": {
-    "Lider": 52,
+    "Lider": 53,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
   "fisicos": 333,
   "pendientes": 0,
-  "proximo": {
-    "desde": "2026-12-17",
-    "hasta": "2027-01-06",
-    "nombre": "Ofertas de fin de año eShop",
-    "nota": "fechas estimadas"
-  },
-  "revision": "2026-12-17T02:18:53Z",
+  "proximo": null,
+  "revision": "2026-12-17T03:19:02Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -276,7 +276,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -1038,7 +1038,7 @@
     },
     {
       "juego": "Switch Sports",
-      "linea": "🟢 <b>Switch Sports</b> — 📦 8 desde $26.990\n   🟢 EA SPORTS FC26 −40%",
+      "linea": "🟢 <b>Switch Sports</b> — 📦 7 desde $26.990\n   🟢 EA SPORTS FC26 −40%",
       "nombres": [
         "ea sports fc26",
         "instant sports tennis sniper",
