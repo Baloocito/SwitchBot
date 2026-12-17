@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 63,
+    "Lider": 64,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 339,
+  "fisicos": 353,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-17T16:18:25Z",
+  "revision": "2026-12-17T17:19:45Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -161,6 +161,16 @@
       ],
       "orden": 1,
       "slug": "civilization"
+    },
+    {
+      "juego": "Contra",
+      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.49\n   🟢 Contra Anniversary Collection −60%",
+      "nombres": [
+        "contra anniversary collection",
+        "contra operation galuga"
+      ],
+      "orden": 1,
+      "slug": "contra"
     },
     {
       "juego": "Crash / Spyro",
@@ -902,7 +912,7 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$6.75\n   🟢 Shantae: Half-Genie Hero −50%",
       "nombres": [
         "shantae half genie hero",
         "shantae half genie hero ultimate edition"
@@ -947,11 +957,11 @@
     },
     {
       "juego": "Soul Reaver",
-      "linea": "⚪ <b>Soul Reaver</b> — 📦 1 desde $36.990",
+      "linea": "🟢 <b>Soul Reaver</b> — 📦 1 desde $36.990 · 🎮 1 desde US$6.87\n   🟢 Legacy of Kain Soul Reaver 1&amp;2 Remastered −75%",
       "nombres": [
         "legacy of kain soul reaver 1 2 remastered"
       ],
-      "orden": 4,
+      "orden": 1,
       "slug": "soul-reaver"
     },
     {
@@ -966,15 +976,6 @@
       "slug": "splatoon"
     },
     {
-      "juego": "Split Fiction / It Takes Two",
-      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $49.900",
-      "nombres": [
-        "it takes two"
-      ],
-      "orden": 4,
-      "slug": "split-fiction-it-takes-two"
-    },
-    {
       "juego": "Star Fox",
       "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $50.990\n   🟢 Star Fox",
       "nombres": [
@@ -985,13 +986,22 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $14.900 · 🎮 2 desde US$3.99\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $14.900 · 🎮 11 desde US$3.99\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
+        "star wars battlefront classic collection",
+        "star wars bounty hunter",
         "star wars dark forces remaster",
+        "star wars episode i jedi power battles",
+        "star wars episode i racer",
         "star wars heritage pack",
-        "star wars racer and commando combo n"
+        "star wars jedi knight jedi academy",
+        "star wars knights of the old republic",
+        "star wars knights of the old republic ii the sith lords",
+        "star wars racer and commando combo n",
+        "star wars republic commando",
+        "star wars the force unleashed"
       ],
       "orden": 1,
       "slug": "star-wars"
@@ -1190,5 +1200,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 488
+  "total": 501
 }
