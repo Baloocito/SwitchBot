@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 53,
+    "Lider": 54,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 333,
+  "fisicos": 334,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-17T03:19:02Z",
+  "revision": "2026-12-17T04:29:44Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -164,10 +164,9 @@
     },
     {
       "juego": "Crash / Spyro",
-      "linea": "🟢 <b>Crash / Spyro</b> — 📦 4 desde $28.000 · 🎮 1 desde US$8.63\n   🟢 Spyro Reignited Trilogy −75%",
+      "linea": "🟢 <b>Crash / Spyro</b> — 📦 3 desde $28.000 · 🎮 1 desde US$8.63\n   🟢 Spyro Reignited Trilogy −75%",
       "nombres": [
         "crash 4 bandicoot",
-        "crash bandicoot 4 its about time",
         "crash bandicoot n sane trilogy",
         "spyro reignited trilogy"
       ],
@@ -205,7 +204,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
       "nombres": [
         "dave the diver"
       ],
@@ -276,7 +275,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -293,7 +292,7 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 2 desde $7.990\n   🟢 EA SPORTS FC 26 −60%",
       "nombres": [
         "ea sports fc 26"
       ],
@@ -361,6 +360,15 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
+    },
+    {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -549,7 +557,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 6 desde US$3.35\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 2 desde $34.900 · 🎮 6 desde US$3.35\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -557,7 +565,6 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
-        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -779,8 +786,9 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 −6%",
       "nombres": [
+        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -830,9 +838,10 @@
     },
     {
       "juego": "Rayman",
-      "linea": "⚪ <b>Rayman</b> — 📦 3 desde $29.900",
+      "linea": "⚪ <b>Rayman</b> — 📦 4 desde $29.900",
       "nombres": [
         "rayman 30th anniversary edition",
+        "rayman legends",
         "rayman legends definitive edition",
         "rayman legends retold"
       ],
@@ -894,8 +903,9 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990\n   🟢 Shantae: Half- Genie Hero Ultimate Edition",
       "nombres": [
+        "shantae half genie hero",
         "shantae half genie hero ultimate edition"
       ],
       "orden": 1,
@@ -924,10 +934,9 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $29.990\n   🟢 Sonic Double Pack",
+      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $29.990\n   🟢 SONIC FORCES",
       "nombres": [
         "sonic classic collection",
-        "sonic double pack",
         "sonic forces",
         "sonic frontiers definitive edition",
         "sonic modern collection",
@@ -1183,5 +1192,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 484
+  "total": 485
 }
