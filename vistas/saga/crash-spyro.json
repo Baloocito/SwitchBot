@@ -27,6 +27,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:7179f52e5e",
+        "text": "⚙️ Crash Bandicoot 4: It’s About… · $39.990"
+      },
+      "id": "7179f52e5e",
+      "nivel": "normal",
+      "nombre": "Crash Bandicoot 4: It’s About Time",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Crash Bandicoot 4: It’s About Time</b>\n🕹️ Switch 1 · 📦 Físico · Crash / Spyro\n💰 <b>$39.990</b> en MegaGames\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $34.990 (28 oct, Sniper) · típico $39.990 · máximo $49.990\n   ▁█████████████████████████████  últimos 30 días\n🎮 Digital: US$34.51 ≈ $35.174 en 🇧🇷 Brasil\n   ➜ El digital es $4.816 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($39.990): el descuento no es real\n🔎 Confianza media: 1 tienda y 65 días de historial\n🛒 <a href=\"https://megagames.cl/producto/switch/juegos-nsw/crash-bandicoot-4-its-about-time-nsw/\">Ir a comprar en MegaGames</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:f18504111d",
         "text": "⚙️ Spyro Reignited Trilogy · $34.900"
       },
@@ -51,5 +63,5 @@
     }
   ],
   "juego": "Crash / Spyro",
-  "revision": "2026-12-17T06:26:08Z"
+  "revision": "2026-12-17T06:38:51Z"
 }
