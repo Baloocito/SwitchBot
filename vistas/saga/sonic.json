@@ -2,15 +2,16 @@
   "items": [
     {
       "boton": {
-        "callback_data": "a:5ef2beb13a",
-        "text": "⚙️ Sonic Double Pack · $37.990"
+        "callback_data": "a:01130b2cb9",
+        "text": "⚙️ SONIC PICO PARK S2 · US$4.71"
       },
-      "id": "5ef2beb13a",
+      "con_fisico": false,
+      "id": "01130b2cb9",
       "nivel": "compra",
-      "nombre": "Sonic Double Pack",
-      "pct": 0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>Sonic Double Pack</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$37.990</b> en MegaGames\n💡 Es el precio más bajo que he visto\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $37.990 (19 oct, MegaGames) · típico $37.990 · máximo $37.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($37.990): el descuento no es real\n🔎 Confianza media: 1 tienda y 60 días de historial\n🛒 <a href=\"https://megagames.cl/producto/switch/juegos-nsw/sonic-double-pack-nsw/\">Ir a comprar en MegaGames</a>",
-      "tipo": "fisico"
+      "nombre": "SONIC PICO PARK",
+      "pct": 20.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −20%\n<b>SONIC PICO PARK</b>\n🕹️ Switch 2 · 🎮 Digital (eShop)\n💰 <b>US$4.71</b> ≈ $4.801 en 🇨🇱 Chile\n   Precio en la tienda: $4.799 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$5.89 → ahorras US$1.18 · ⏳ termina el 5 ene (en 19 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/sonic-pico-park-switch-2/\">US$4.71</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/sonic-pico-park-switch-2/\">US$5.13</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/sonic-pico-park-switch-2/\">US$5.21</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/sonic-pico-park-switch-2/\">US$5.50</a>\n   🇨🇴 <a href=\"https://www.nintendo.com/es-co/store/products/sonic-pico-park-switch-2/\">US$6.13</a>\n   El más caro: 🇺🇸 US$7.99\n📈 Mínimo US$4.71 (17 dic en 🇨🇱 Chile)\n   ████▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/sonic-pico-park-switch-2/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
     },
     {
       "boton": {
@@ -74,5 +75,5 @@
     }
   ],
   "juego": "Sonic",
-  "revision": "2026-12-17T17:19:45Z"
+  "revision": "2026-12-17T18:29:52Z"
 }
