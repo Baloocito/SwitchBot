@@ -155,19 +155,14 @@
     },
     "2026-12-17": {
       "bombazos": 2,
-      "posts": 3,
+      "posts": 4,
       "slots": [
-        "top"
+        "top",
+        "proximos"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-18T16:35-03:00",
-      "ids": [],
-      "message_id": 203,
-      "slot": "tarde"
-    },
     {
       "fecha": "2026-11-18T18:35-03:00",
       "ids": [
@@ -1902,6 +1897,12 @@
       ],
       "message_id": 407,
       "slot": "bombazo"
+    },
+    {
+      "fecha": "2026-12-17T12:05-03:00",
+      "ids": [],
+      "message_id": 408,
+      "slot": "proximos"
     }
   ],
   "publicados": {
@@ -3460,5 +3461,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-17T11:05:35.973585-03:00"
+  "ultimo_post": "2026-12-17T12:05:39.531496-03:00"
 }
