@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 61,
+    "Lider": 62,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 340,
+  "fisicos": 337,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-17T13:29:40Z",
+  "revision": "2026-12-17T15:19:16Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -206,7 +206,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -427,11 +427,10 @@
     },
     {
       "juego": "Kingdom Hearts",
-      "linea": "🟢 <b>Kingdom Hearts</b> — 📦 3 desde $48.990\n   🟢 Kingdom Hearts Collection I-III (Europeo) −12%",
+      "linea": "🟢 <b>Kingdom Hearts</b> — 📦 2 desde $69.900\n   🟢 Kingdom Hearts Collection I-III (Europeo) −12%",
       "nombres": [
         "kingdom hearts collection i iii",
-        "kingdom hearts collection i iii europeo",
-        "kingdom hearts melody of memory"
+        "kingdom hearts collection i iii europeo"
       ],
       "orden": 1,
       "slug": "kingdom-hearts"
@@ -532,7 +531,7 @@
     },
     {
       "juego": "Mario + Rabbids",
-      "linea": "⚪ <b>Mario + Rabbids</b> — 📦 1 desde $24.900",
+      "linea": "⚪ <b>Mario + Rabbids</b> — 📦 1 desde $44.990",
       "nombres": [
         "rabbids party of legends"
       ],
@@ -623,7 +622,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $29.900 · 🎮 3 desde US$5.20\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 🎮 3 desde US$5.20\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat legacy kollection"
@@ -1191,5 +1190,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 490
+  "total": 485
 }
