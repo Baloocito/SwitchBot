@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 56,
+    "Lider": 57,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 336,
+  "fisicos": 334,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-17T08:16:38Z",
+  "revision": "2026-12-17T09:18:13Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -277,10 +277,9 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
       "nombres": [
         "dragon quest builders",
-        "dragon quest builders 2",
         "dragon quest i ii hd 2d remake",
         "dragon quest iii hd 2d remake",
         "dragon quest monsters the dark prince",
@@ -932,12 +931,12 @@
       "linea": "🟢 <b>Sonic</b> — 📦 7 desde $29.990\n   🟢 Sonic Double Pack",
       "nombres": [
         "sonic classic collection",
+        "sonic colors ultimate",
         "sonic double pack",
         "sonic forces",
         "sonic frontiers definitive edition",
         "sonic modern collection",
-        "sonic racing crossworlds",
-        "sonic superstars"
+        "sonic racing crossworlds"
       ],
       "orden": 1,
       "slug": "sonic"
@@ -1160,7 +1159,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −17%",
+      "linea": "🟢 <b>Zelda</b> — 📦 12 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −12%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1178,5 +1177,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 487
+  "total": 484
 }
