@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 78,
+    "Lider": 79,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 399,
+  "fisicos": 402,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-18T13:17:33Z",
+  "revision": "2026-12-18T14:29:42Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -219,7 +219,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
       "nombres": [
         "dave the diver"
       ],
@@ -337,8 +337,9 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $39.990\n   🟢 FINAL FANTASY −20%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990\n   🟢 FINAL FANTASY −20%",
       "nombres": [
+        "crisis core final fantasy vii reunion",
         "final fantasy",
         "final fantasy ix",
         "final fantasy resonance",
@@ -376,6 +377,15 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
+    },
+    {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -563,7 +573,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 6 desde US$3.38\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 2 desde $34.900 · 🎮 6 desde US$3.38\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -571,7 +581,6 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
-        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -830,8 +839,9 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 −6%",
       "nombres": [
+        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1149,7 +1159,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990\n   🟢 TRIANGLE STRATEGY",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990\n   🟢 TRIANGLE STRATEGY",
       "nombres": [
         "triangle strategy"
       ],
@@ -1239,5 +1249,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 548
+  "total": 552
 }
