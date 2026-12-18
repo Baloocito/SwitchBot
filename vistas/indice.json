@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 74,
+    "Lider": 75,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 379,
+  "fisicos": 384,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-18T09:17:44Z",
+  "revision": "2026-12-18T10:17:55Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -376,6 +376,15 @@
       "slug": "fire-emblem"
     },
     {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
+    },
+    {
       "juego": "Hades",
       "linea": "⚪ <b>Hades</b> — 📦 2 desde $49.900",
       "nombres": [
@@ -683,7 +692,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 95 desde US$1.93\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 99 desde US$1.93\n   🟢 Blasphemous −90%",
       "nombres": [
         "ace attorney anthology",
         "arcade classics anniversary collection",
@@ -759,6 +768,7 @@
         "ritual of raven",
         "rogue heroes ruins of tasos",
         "romance of the three kingdoms 8 remake",
+        "slime rancher plortable edition",
         "star renegades",
         "star wars outlaws gold edition",
         "starseeker astroneer expeditions",
@@ -774,6 +784,9 @@
         "townscaper",
         "under night in birth ii sys celes",
         "wall world 2",
+        "warriors abyss",
+        "wild hearts s",
+        "wo long fallen dynasty complete edition",
         "worms armageddon anniversary edition",
         "worms w m d",
         "xcom 2 collection",
@@ -812,8 +825,9 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 −6%",
       "nombres": [
+        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1221,5 +1235,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 525
+  "total": 531
 }
