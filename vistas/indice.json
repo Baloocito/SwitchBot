@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 72,
+    "Lider": 73,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 374,
+  "fisicos": 373,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-18T05:30:23Z",
+  "revision": "2026-12-18T07:30:05Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -215,7 +215,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -286,7 +286,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -371,15 +371,6 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
-    },
-    {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -822,9 +813,8 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4 −6%",
       "nombres": [
-        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -969,9 +959,10 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 5 desde $29.990\n   🟢 SONIC FORCES",
+      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $29.990\n   🟢 SONIC FORCES",
       "nombres": [
         "sonic classic collection",
+        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers definitive edition",
         "sonic modern collection",
@@ -1233,5 +1224,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 521
+  "total": 520
 }
