@@ -41,6 +41,19 @@
     },
     {
       "boton": {
+        "callback_data": "a:19a554d6c0",
+        "text": "⚙️ LEGO Bricktales · US$1.96"
+      },
+      "con_fisico": false,
+      "id": "19a554d6c0",
+      "nivel": "compra",
+      "nombre": "LEGO Bricktales",
+      "pct": 82.7,
+      "texto": "🟢 <b>COMPRA YA</b> · −83%\n<b>LEGO Bricktales</b>\n🕹️ Switch 1 · 🎮 Digital (eShop)\n💰 <b>US$1.96</b> ≈ $1.989 en 🇨🇱 Chile\n   Precio en la tienda: $1.990 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$11.33 → ahorras US$9.37 · ⏳ termina el 5 ene (en 18 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-bricktales-switch/\">US$1.96</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/lego-bricktales-switch/\">US$2.09</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/lego-bricktales-switch/\">US$2.16</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/lego-bricktales-switch/\">US$2.16</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/lego-bricktales-switch/\">US$2.35</a>\n   El más caro: 🇺🇸 US$2.99\n📈 Mínimo US$1.96 (18 dic en 🇨🇱 Chile)\n   ██▇▇▇▇███████████████████████▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-bricktales-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:c044b8d6ab",
         "text": "⚙️ The LEGO Movie 2 Videogame · $12.900"
       },
@@ -128,5 +141,5 @@
     }
   ],
   "juego": "LEGO",
-  "revision": "2026-12-18T16:45:13Z"
+  "revision": "2026-12-18T18:18:17Z"
 }
