@@ -170,6 +170,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:4d27091322",
+        "text": "⚙️ Super Mario Galaxy 2 · $59.900"
+      },
+      "id": "4d27091322",
+      "nivel": "normal",
+      "nombre": "Super Mario Galaxy 2",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Super Mario Galaxy 2</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$59.900</b> en TodoJuegos\n💡 Está a su precio de siempre\n🏬 <b>Comparación (3 tiendas)</b>\n   🥇 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Super-Mario-Galaxy-Super-Mario-Galaxy-2/?ref=buscador\">$59.900 TodoJuegos</a>\n   🥈 <a href=\"https://www.paris.cl/juego-nintendo-switch-super-mario-galaxy-super-mario-galaxy-2-284580999.html\">$69.990 Paris</a> (+$10.090)\n   🥉 <a href=\"https://8-bits.cl/products/super-mario-galaxy-super-mario-galaxy-2-nsw\">$69.990 8 Bits</a> (+$10.090)\n📈 Mínimo $54.000 (27 oct, TodoJuegos) · típico $59.900 · máximo $64.990\n   ███████▁▁▁▁▁▁▁▁████████▇▇▇▇███  últimos 30 días\n🎮 Digital: US$38.09 ≈ $38.648 en 🇨🇦 Canadá\n   ➜ El digital es $21.252 más barato, pero no se puede revender\n📅 Antes de Ofertas de fin de año eShop estaba a $55.000: ¡hoy está MÁS CARO!\n💼 <b>Margen</b>: las otras tiendas lo venden a $69.990 → ~$10.090 (14%) de diferencia\n🔎 Confianza alta: 3 tiendas y 66 días de historial\n🛒 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Super-Mario-Galaxy-Super-Mario-Galaxy-2/?ref=buscador\">Ir a comprar en TodoJuegos</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:e77b7d7247",
         "text": "⚙️ Super Mario Party Jamboree · $54.900"
       },
@@ -218,5 +230,5 @@
     }
   ],
   "juego": "Mario",
-  "revision": "2026-12-18T12:18:51Z"
+  "revision": "2026-12-18T13:17:33Z"
 }
