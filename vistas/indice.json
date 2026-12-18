@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 69,
+    "Lider": 70,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 372,
+  "fisicos": 374,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-18T01:19:59Z",
+  "revision": "2026-12-18T02:18:22Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -215,7 +215,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -286,7 +286,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -476,9 +476,11 @@
     },
     {
       "juego": "Like a Dragon / Yakuza",
-      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 6 desde $44.990\n   🟢 Yakuza Kiwami 2",
+      "linea": "🟢 <b>Like a Dragon / Yakuza</b> — 📦 8 desde $44.990\n   🟢 Yakuza 0",
       "nombres": [
+        "yakuza 0",
         "yakuza 0 directora s cut",
+        "yakuza 0 directors cut",
         "yakuza kiwami",
         "yakuza kiwami 2"
       ],
@@ -1096,7 +1098,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900 · 🎮 6 desde US$7.14\n   🟢 Tales of Symphonia Remastered −75%",
+      "linea": "🟢 <b>Tales of</b> — 📦 6 desde $29.900 · 🎮 6 desde US$7.14\n   🟢 Tales of Symphonia Remastered −75%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of berseria remastered",
@@ -1151,15 +1153,6 @@
       ],
       "orden": 4,
       "slug": "unicorn-overlord"
-    },
-    {
-      "juego": "Wario",
-      "linea": "⚪ <b>Wario</b> — 📦 1 desde $39.990",
-      "nombres": [
-        "wario ware move it sniper cl"
-      ],
-      "orden": 4,
-      "slug": "wario"
     },
     {
       "juego": "Xenoblade",
@@ -1226,5 +1219,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 521
+  "total": 523
 }
