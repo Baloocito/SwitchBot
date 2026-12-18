@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 76,
+    "Lider": 77,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 382,
+  "fisicos": 394,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-18T11:18:00Z",
+  "revision": "2026-12-18T12:18:51Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -577,10 +577,9 @@
     },
     {
       "juego": "Metal Gear",
-      "linea": "🟢 <b>Metal Gear</b> — 📦 5 desde $39.900\n   🟢 METAL GEAR SOLID: MASTER COLLECTION VOL.2 DAY 1 ED",
+      "linea": "🟢 <b>Metal Gear</b> — 📦 3 desde $39.900\n   🟢 METAL GEAR SOLID: MASTER COLLECTION VOL.2 DAY 1 ED",
       "nombres": [
         "metal gear solid master collection vol 1",
-        "metal gear solid master collection vol 2",
         "metal gear solid master collection vol 2 day 1 ed",
         "metal gear solid master collection vol 2 day one ed"
       ],
@@ -684,7 +683,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 99 desde US$1.93\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 109 desde US$1.93\n   🟢 Blasphemous −90%",
       "nombres": [
         "ace attorney anthology",
         "arcade classics anniversary collection",
@@ -711,8 +710,13 @@
         "dicey dungeons",
         "dragon ball xenoverse 2 for nintendo switch",
         "dredge",
+        "dynasty warriors 8 xtreme legends definitive edition",
+        "dynasty warriors 9 empires",
+        "dynasty warriors origins",
         "epic chef",
         "etrange overlord",
+        "fairy tail",
+        "fairy tail 2",
         "fatal frame ii crimson butterfly remake",
         "fatal frame mask of the lunar eclipse",
         "ghost trick phantom detective",
@@ -744,6 +748,8 @@
         "ni no kuni ii revenant kingdom princes edition",
         "night call",
         "ninja five o",
+        "ninja gaiden master collection",
+        "ninja gaiden master collection deluxe edition",
         "not a hero super snazzy edition",
         "olija",
         "olliolli world",
@@ -760,6 +766,7 @@
         "ritual of raven",
         "rogue heroes ruins of tasos",
         "romance of the three kingdoms 8 remake",
+        "samurai warriors 5",
         "slime rancher plortable edition",
         "star renegades",
         "star wars outlaws gold edition",
@@ -770,9 +777,11 @@
         "survival kids",
         "teenage mutant ninja turtles the cowabunga collection",
         "terraria",
+        "the good life",
         "the king of fighters xiii global match",
         "the knight witch",
         "the serpent rogue",
+        "touken ranbu warriors",
         "townscaper",
         "under night in birth ii sys celes",
         "wall world 2",
@@ -1208,19 +1217,23 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 7 desde $44.990\n   🟢 Cargo Pouch Compact Zelda TOTK for N.",
+      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −17%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
         "horipad turbo the legend of zelda",
         "pro controller display the legend of zelda 40th anniversary japones",
         "pro controller zelda 40th anniversary",
+        "the legend of zelda 40th anniversary edition",
         "the legend of zelda 40th anniversary edition bundle tomodachi life game card",
+        "the legend of zelda breath of the wild",
+        "the legend of zelda echoes of wisdom",
+        "the legend of zelda ocarina of time",
         "the legend of zelda tears of the kingdom"
       ],
       "orden": 1,
       "slug": "zelda"
     }
   ],
-  "total": 524
+  "total": 539
 }
