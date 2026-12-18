@@ -155,20 +155,14 @@
       ]
     },
     "2026-12-18": {
-      "bombazos": 1,
-      "posts": 2,
+      "bombazos": 2,
+      "posts": 3,
       "slots": [
         "top"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-19T12:05-03:00",
-      "ids": [],
-      "message_id": 210,
-      "slot": "proximos"
-    },
     {
       "fecha": "2026-11-19T13:35-03:00",
       "ids": [
@@ -1904,6 +1898,14 @@
       ],
       "message_id": 414,
       "slot": "top"
+    },
+    {
+      "fecha": "2026-12-18T11:05-03:00",
+      "ids": [
+        "ddc40ee155"
+      ],
+      "message_id": 415,
+      "slot": "bombazo"
     }
   ],
   "publicados": {
@@ -2922,6 +2924,11 @@
       "precio": 3370,
       "slot": "pack"
     },
+    "ddc40ee155": {
+      "fecha": "2026-12-18",
+      "precio": 27990,
+      "slot": "bombazo"
+    },
     "ddfbd77ded": {
       "fecha": "2026-11-23",
       "precio": 43390,
@@ -3473,5 +3480,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-18T09:35:38.203384-03:00"
+  "ultimo_post": "2026-12-18T11:05:39.543293-03:00"
 }
