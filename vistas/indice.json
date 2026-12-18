@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 73,
+    "Lider": 74,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 373,
+  "fisicos": 379,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-18T07:30:05Z",
+  "revision": "2026-12-18T09:17:44Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -58,18 +58,21 @@
     },
     {
       "juego": "Atelier",
-      "linea": "🟢 <b>Atelier</b> — 📦 11 desde $39.990\n   🟢 Atelier Lulua ~The Scion of Arland~ −10%",
+      "linea": "🟢 <b>Atelier</b> — 📦 11 desde $39.990 · 🎮 11 desde US$13.71\n   🟢 Atelier Marie Remake: The Alchemist of Salburg −70%",
       "nombres": [
         "atelier dusk trilogy deluxe pack",
         "atelier lulua the scion of arland",
+        "atelier marie remake the alchemist of salburg",
         "atelier mysterious trilogy sniper",
         "atelier resleriana the red alchemist the white guardian",
         "atelier ryza 2 lost legends the secret fairy dx",
         "atelier ryza 3 alchemist of the end the secret key dx",
         "atelier ryza 3 sniper",
+        "atelier ryza ever darkness the secret hideout dx",
         "atelier sophie 2 el alquimista de un sueno misterioso",
         "atelier sophie 2 the alchemist of the mysterious dream",
-        "atelier yumia the alchemist of memories the envisioned land"
+        "atelier yumia the alchemist of memories the envisioned land",
+        "atelier yumia the alchemist of memories the envisioned land nintendo switch 2 edition"
       ],
       "orden": 1,
       "slug": "atelier"
@@ -215,7 +218,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
       "nombres": [
         "dave the diver"
       ],
@@ -286,7 +289,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990\n   🟢 DRAGON QUEST MONSTERS: The Withered World −16%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -446,11 +449,10 @@
     },
     {
       "juego": "Kirby",
-      "linea": "⚪ <b>Kirby</b> — 📦 4 desde $54.990",
+      "linea": "⚪ <b>Kirby</b> — 📦 3 desde $54.990",
       "nombres": [
         "kirby air riders",
         "kirby and the forgotten land",
-        "kirby and the forgotten land star crossed world",
         "kirby star allies"
       ],
       "orden": 4,
@@ -559,7 +561,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 2 desde $34.900 · 🎮 6 desde US$3.38\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 6 desde US$3.38\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -567,6 +569,7 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
+        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -680,7 +683,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 99 desde US$1.93\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 95 desde US$1.93\n   🟢 Blasphemous −90%",
       "nombres": [
         "ace attorney anthology",
         "arcade classics anniversary collection",
@@ -707,7 +710,6 @@
         "dicey dungeons",
         "dragon ball xenoverse 2 for nintendo switch",
         "dredge",
-        "dynamite fishing world games",
         "epic chef",
         "etrange overlord",
         "fatal frame ii crimson butterfly remake",
@@ -750,7 +752,6 @@
         "pepper grinder",
         "pga tour 2k25",
         "plateup",
-        "rad rodgers radical edition",
         "red dead redemption",
         "red dead redemption nintendo switch 2 edition",
         "reigns game of thrones",
@@ -758,12 +759,10 @@
         "ritual of raven",
         "rogue heroes ruins of tasos",
         "romance of the three kingdoms 8 remake",
-        "spitlings",
         "star renegades",
         "star wars outlaws gold edition",
         "starseeker astroneer expeditions",
         "strange horticulture",
-        "stunt kite party",
         "super bomberman r 2",
         "super crazy rhythm castle",
         "survival kids",
@@ -959,10 +958,9 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $29.990\n   🟢 SONIC FORCES",
+      "linea": "🟢 <b>Sonic</b> — 📦 5 desde $29.990\n   🟢 SONIC FORCES",
       "nombres": [
         "sonic classic collection",
-        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers definitive edition",
         "sonic modern collection",
@@ -982,13 +980,12 @@
     },
     {
       "juego": "Splatoon",
-      "linea": "🟢 <b>Splatoon</b> — 📦 3 desde $57.990\n   🟢 Splatoon 3",
+      "linea": "⚪ <b>Splatoon</b> — 📦 2 desde $57.990",
       "nombres": [
         "splatoon 2",
-        "splatoon 3",
         "splatoon raiders"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "splatoon"
     },
     {
@@ -1224,5 +1221,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 520
+  "total": 525
 }
