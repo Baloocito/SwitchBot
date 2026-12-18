@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 75,
+    "Lider": 76,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 384,
+  "fisicos": 382,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-18T10:17:55Z",
+  "revision": "2026-12-18T11:18:00Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -218,7 +218,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -374,15 +374,6 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
-    },
-    {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -586,9 +577,10 @@
     },
     {
       "juego": "Metal Gear",
-      "linea": "🟢 <b>Metal Gear</b> — 📦 3 desde $39.900\n   🟢 METAL GEAR SOLID: MASTER COLLECTION VOL.2 DAY 1 ED",
+      "linea": "🟢 <b>Metal Gear</b> — 📦 5 desde $39.900\n   🟢 METAL GEAR SOLID: MASTER COLLECTION VOL.2 DAY 1 ED",
       "nombres": [
         "metal gear solid master collection vol 1",
+        "metal gear solid master collection vol 2",
         "metal gear solid master collection vol 2 day 1 ed",
         "metal gear solid master collection vol 2 day one ed"
       ],
@@ -825,9 +817,8 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4 −6%",
       "nombres": [
-        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1217,23 +1208,19 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 13 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −12%",
+      "linea": "🟢 <b>Zelda</b> — 📦 7 desde $44.990\n   🟢 Cargo Pouch Compact Zelda TOTK for N.",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
         "horipad turbo the legend of zelda",
         "pro controller display the legend of zelda 40th anniversary japones",
         "pro controller zelda 40th anniversary",
-        "the legend of zelda 40th anniversary edition",
         "the legend of zelda 40th anniversary edition bundle tomodachi life game card",
-        "the legend of zelda breath of the wild",
-        "the legend of zelda echoes of wisdom",
-        "the legend of zelda ocarina of time",
         "the legend of zelda tears of the kingdom"
       ],
       "orden": 1,
       "slug": "zelda"
     }
   ],
-  "total": 531
+  "total": 524
 }
