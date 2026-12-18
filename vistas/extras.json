@@ -292,42 +292,6 @@
       "avisos": [
         {
           "precio": 49990.0,
-          "tarjeta": 44990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/17292988/Audifono-Headset-Redragon-H510-Rgb-Zeus-X"
-        }
-      ],
-      "marca": "redragon",
-      "min_hist": 49990.0,
-      "nombre": "Audífono Headset H510 Rgb Zeus X",
-      "pct": 0.0,
-      "precio": 49990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/17292988/Audifono-Headset-Redragon-H510-Rgb-Zeus-X"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 49990.0,
-          "tarjeta": 44990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/17292990/Audifono-Headset-Redragon-H510W-RGB-Zeus-X-White"
-        }
-      ],
-      "marca": "redragon",
-      "min_hist": 49990.0,
-      "nombre": "Audífono Headset H510W RGB Zeus X White",
-      "pct": 0.0,
-      "precio": 49990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/17292990/Audifono-Headset-Redragon-H510W-RGB-Zeus-X-White"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 49990.0,
           "tarjeta": null,
           "tienda": "Sniper",
           "url": "https://sniper.cl/products/headset-turtle-beach-ear-force-recon-60p-sniper-game"
@@ -507,6 +471,24 @@
     {
       "avisos": [
         {
+          "precio": 139990.0,
+          "tarjeta": 134990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80748507/audifonos-gaming-inalambricos-hyperx-cloud-alpha"
+        }
+      ],
+      "marca": "hyperx",
+      "min_hist": 139990.0,
+      "nombre": "Audífonos Gaming Inalámbricos Cloud Alpha",
+      "pct": 0.0,
+      "precio": 139990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/80748507/audifonos-gaming-inalambricos-hyperx-cloud-alpha"
+    },
+    {
+      "avisos": [
+        {
           "precio": 179990.0,
           "tarjeta": 169990.0,
           "tienda": "Falabella",
@@ -580,23 +562,6 @@
     {
       "avisos": [
         {
-          "precio": 309990.0,
-          "tienda": "Bestmart",
-          "url": "https://bestmart.cl/products/consola-nintendo-switch-modelo-super-mario-bros-wonder-bundle-descarga-del-juego-completo-3-meses-de-suscripcion-a-nintendo-switch-online-lt2"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 299990.0,
-      "modelo": "Switch",
-      "nombre": "Consola Nintendo Switch Neon + Super Mario Bros. Wonder + 3 meses Nintendo Switc",
-      "pct": 0.0,
-      "precio": 309990.0,
-      "tienda": "Bestmart",
-      "url": "https://bestmart.cl/products/consola-nintendo-switch-modelo-super-mario-bros-wonder-bundle-descarga-del-juego-completo-3-meses-de-suscripcion-a-nintendo-switch-online-lt2"
-    },
-    {
-      "avisos": [
-        {
           "precio": 339990.0,
           "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-neon-super-mario-bros-wonder-3-meses-nso-207497999.html"
@@ -610,6 +575,40 @@
       "precio": 339990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-neon-super-mario-bros-wonder-3-meses-nso-207497999.html"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 349990.0,
+          "tienda": "Bestmart",
+          "url": "https://bestmart.cl/products/consola-switch-1-1-neon-mario-kart-8-deluxe-bundle"
+        }
+      ],
+      "bundle": true,
+      "min_hist": null,
+      "modelo": "Switch",
+      "nombre": "Consola Switch 1.1 Neon Mario Kart 8 Deluxe Bundle",
+      "pct": 0,
+      "precio": 349990.0,
+      "tienda": "Bestmart",
+      "url": "https://bestmart.cl/products/consola-switch-1-1-neon-mario-kart-8-deluxe-bundle"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 349990.0,
+          "tienda": "Bestmart",
+          "url": "https://bestmart.cl/products/consola-nintendo-switch-v2-neon-con-mario-kart-8-deluxe"
+        }
+      ],
+      "bundle": false,
+      "min_hist": 319990.0,
+      "modelo": "Switch",
+      "nombre": "Consola Nintendo Switch V2 Neon con Mario Kart 8 Deluxe",
+      "pct": 0.0,
+      "precio": 349990.0,
+      "tienda": "Bestmart",
+      "url": "https://bestmart.cl/products/consola-nintendo-switch-v2-neon-con-mario-kart-8-deluxe"
     },
     {
       "avisos": [
@@ -684,7 +683,7 @@
       "min_hist": 579990.0,
       "modelo": "Switch 2",
       "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
-      "pct": 0.8,
+      "pct": 0.0,
       "precio": 639990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
@@ -715,13 +714,30 @@
         }
       ],
       "bundle": true,
-      "min_hist": null,
+      "min_hist": 839990.0,
       "modelo": "Switch 2",
       "nombre": "Consola Nintendo Switch 2 The Legend of Zelda Edición 40 Aniversario",
       "pct": 0,
       "precio": 839990.0,
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 899990.0,
+          "tienda": "Bestmart",
+          "url": "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada"
+        }
+      ],
+      "bundle": true,
+      "min_hist": null,
+      "modelo": "Switch 2",
+      "nombre": "Pack Consola Nintendo Switch 2 Zelda Edición 40 Aniversario + Ocarina of Time Ca",
+      "pct": 0,
+      "precio": 899990.0,
+      "tienda": "Bestmart",
+      "url": "https://bestmart.cl/products/pack-consola-nintendo-switch-2-zelda-edicion-40-aniversario-ocarina-of-time-caratula-metalizada"
     },
     {
       "avisos": [
@@ -739,6 +755,23 @@
       "precio": 949990.0,
       "tienda": "Sniper",
       "url": "https://sniper.cl/products/consola-nintendo-switch-2-zelda-40th-aniv-edition-eu"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 349990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 329990.0,
+      "modelo": "Switch OLED",
+      "nombre": "Consola Nintendo Switch Oled + Super Mario Bros Wonder + 3 meses NSO",
+      "pct": 10.3,
+      "precio": 349990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
     },
     {
       "avisos": [
@@ -773,23 +806,6 @@
       "precio": 359990.0,
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nintendo-switch-online"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 389990.0,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 329990.0,
-      "modelo": "Switch OLED",
-      "nombre": "Consola Nintendo Switch Oled + Super Mario Bros Wonder + 3 meses NSO",
-      "pct": 0.0,
-      "precio": 389990.0,
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
     }
   ],
   "memorias": [
@@ -923,10 +939,10 @@
       "marca": "SanDisk",
       "min_hist": 94990.0,
       "nombre": "microSD 256 GB · SanDisk",
-      "pct": 0,
+      "pct": 0.0,
       "por_gb": 371,
       "precio": 94990.0,
-      "ref_tipo": null,
+      "ref_tipo": "tipico",
       "tienda": "Falabella",
       "tipo": "normal",
       "url": "https://www.falabella.com/falabella-cl/product/80890206/micro-sd-sandisk-256gb-extreme"
@@ -953,7 +969,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-18T02:18:22Z",
+  "revision": "2026-12-18T03:22:37Z",
   "seguimientos": [
     {
       "avisos": [
