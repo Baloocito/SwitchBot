@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 91,
+    "Lider": 92,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 413,
+  "fisicos": 411,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-19T07:17:46Z",
+  "revision": "2026-12-19T08:18:50Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -1096,12 +1096,11 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $59.990\n   🟢 Pro Controller edición Super Smash Bros",
+      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $59.990",
       "nombres": [
-        "pro controller edicion super smash bros",
         "super smash bros ultimate"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "super-smash-bros"
     },
     {
@@ -1161,7 +1160,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990\n   🟢 TRIANGLE STRATEGY",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990\n   🟢 TRIANGLE STRATEGY",
       "nombres": [
         "triangle strategy"
       ],
@@ -1251,5 +1250,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 564
+  "total": 562
 }
