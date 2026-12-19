@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 10,
+    "Lider": 11,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 415,
+  "fisicos": 441,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-19T19:19:59Z",
+  "revision": "2026-12-19T20:18:43Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -220,7 +220,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -380,15 +380,6 @@
       "slug": "fire-emblem"
     },
     {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
-    },
-    {
       "juego": "Hades",
       "linea": "⚪ <b>Hades</b> — 📦 2 desde $49.900",
       "nombres": [
@@ -425,15 +416,6 @@
       ],
       "orden": 1,
       "slug": "hollow-knight"
-    },
-    {
-      "juego": "Hyrule Warriors",
-      "linea": "🟢 <b>Hyrule Warriors</b> — 📦 1 desde $74.990\n   🟢 Hyrule Warriors: Age of Calamity",
-      "nombres": [
-        "hyrule warriors age of calamity"
-      ],
-      "orden": 1,
-      "slug": "hyrule-warriors"
     },
     {
       "juego": "Just Dance",
@@ -707,10 +689,12 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 118 desde US$1.93\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 147 desde US$1.93\n   🟢 Blasphemous −90%",
       "nombres": [
+        "a memoir blue",
         "ace attorney anthology",
         "arcade classics anniversary collection",
+        "ashen",
         "batora lost haven",
         "before we leave",
         "bioshock 2 legacy edition",
@@ -727,6 +711,7 @@
         "capcom fighting collection 2",
         "cassette beasts",
         "castlevania collections bundle",
+        "cocoon",
         "coffee talk",
         "cricket through the ages",
         "crossing souls",
@@ -734,6 +719,7 @@
         "dead by daylight",
         "deltarune",
         "dicey dungeons",
+        "donut county",
         "dragon ball xenoverse 2 for nintendo switch",
         "dredge",
         "dynasty warriors 8 xtreme legends definitive edition",
@@ -747,20 +733,29 @@
         "fatal frame mask of the lunar eclipse",
         "ghost trick phantom detective",
         "going under",
+        "gorogoa",
         "gradius origins",
         "guilty gear strive nintendo switch edition",
+        "hindsight",
         "how to steal your best friends girlfriend on halloween",
         "human fall flat",
+        "i am dead",
         "i hate running backwards",
+        "if found",
         "into the breach",
         "karmazoo",
+        "kentucky route zero tv edition",
         "killer frequency",
         "king of seas",
         "kingdom two crowns",
+        "last stop",
         "little nightmares complete edition",
         "little nightmares enhanced edition complete edition",
         "little nightmares ii",
         "little nightmares ii enhanced edition",
+        "lorelei and the laser eyes",
+        "lorelei and the laser eyes nintendo switch 2 edition",
+        "maquette",
         "mega man cyber wave pack",
         "minit",
         "moonlighter",
@@ -768,10 +763,12 @@
         "mother russia bleeds",
         "moving out 2",
         "moving out moving out 2 bundle",
+        "mundaun",
         "mutazione",
         "narita boy",
         "nba 2k27",
         "neo the world ends with you",
+        "neon white",
         "ni no kuni ii revenant kingdom princes edition",
         "night call",
         "ninja five o",
@@ -782,6 +779,8 @@
         "olliolli world",
         "onimusha 2 samurais destiny",
         "onimusha warlords",
+        "open roads",
+        "outer wilds",
         "pac man museum",
         "pepper grinder",
         "pga tour 2k25",
@@ -794,31 +793,42 @@
         "rogue heroes ruins of tasos",
         "romance of the three kingdoms 8 remake",
         "samurai warriors 5",
+        "sayonara wild hearts lorelei and the laser eyes bundle",
+        "sayonara wild hearts nintendo switch 2 edition",
         "slime rancher plortable edition",
+        "solar ash",
         "star renegades",
         "star wars outlaws gold edition",
         "starseeker astroneer expeditions",
         "steamworld build",
         "steamworld heist ii",
         "strange horticulture",
+        "stray",
         "super bomberman r 2",
         "super crazy rhythm castle",
         "survival kids",
         "teenage mutant ninja turtles the cowabunga collection",
+        "telling lies",
         "terraria",
+        "the artful escape",
         "the good life",
         "the king of fighters xiii global match",
         "the knight witch",
+        "the pathless",
         "the serpent rogue",
+        "thirsty suitors",
+        "to a t",
         "toki",
         "touken ranbu warriors",
         "townscaper",
+        "twelve minutes",
         "under night in birth ii sys celes",
         "undertale",
         "viewfinder",
         "wall world 2",
         "warriors abyss",
         "wavetale",
+        "what remains of edith finch",
         "wild hearts s",
         "wo long fallen dynasty complete edition",
         "worms armageddon anniversary edition",
@@ -859,9 +869,8 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4 −6%",
       "nombres": [
-        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1116,7 +1125,7 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $62.990",
+      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $59.990",
       "nombres": [
         "super smash bros ultimate"
       ],
@@ -1180,7 +1189,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990\n   🟢 TRIANGLE STRATEGY",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990\n   🟢 TRIANGLE STRATEGY",
       "nombres": [
         "triangle strategy"
       ],
@@ -1270,5 +1279,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 570
+  "total": 594
 }
