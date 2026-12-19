@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 6,
+    "Lider": 7,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 413,
+  "fisicos": 410,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-19T15:19:16Z",
+  "revision": "2026-12-19T16:18:37Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -220,7 +220,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -380,15 +380,6 @@
       "slug": "fire-emblem"
     },
     {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
-    },
-    {
       "juego": "Hades",
       "linea": "⚪ <b>Hades</b> — 📦 2 desde $49.900",
       "nombres": [
@@ -425,15 +416,6 @@
       ],
       "orden": 1,
       "slug": "hollow-knight"
-    },
-    {
-      "juego": "Hyrule Warriors",
-      "linea": "🟢 <b>Hyrule Warriors</b> — 📦 1 desde $74.990\n   🟢 Hyrule Warriors: Age of Calamity",
-      "nombres": [
-        "hyrule warriors age of calamity"
-      ],
-      "orden": 1,
-      "slug": "hyrule-warriors"
     },
     {
       "juego": "Just Dance",
@@ -641,7 +623,7 @@
     },
     {
       "juego": "Monster Hunter",
-      "linea": "🟢 <b>Monster Hunter</b> — 📦 10 desde $17.990 · 🎮 1 desde US$32.88\n   🟢 Monster Hunter Stories 3: Twisted Reflection −45%",
+      "linea": "🟢 <b>Monster Hunter</b> — 📦 11 desde $17.990 · 🎮 1 desde US$32.88\n   🟢 Monster Hunter Stories 3: Twisted Reflection −45%",
       "nombres": [
         "monster hunter generations ultimate",
         "monster hunter rise",
@@ -858,9 +840,8 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4 −6%",
       "nombres": [
-        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1179,7 +1160,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990\n   🟢 TRIANGLE STRATEGY",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990\n   🟢 TRIANGLE STRATEGY",
       "nombres": [
         "triangle strategy"
       ],
@@ -1269,5 +1250,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 567
+  "total": 563
 }
