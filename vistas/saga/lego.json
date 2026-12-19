@@ -66,6 +66,32 @@
     },
     {
       "boton": {
+        "callback_data": "a:6e6aa0b427",
+        "text": "⚙️ LEGO Voyagers · US$7.35"
+      },
+      "con_fisico": false,
+      "id": "6e6aa0b427",
+      "nivel": "compra",
+      "nombre": "LEGO Voyagers",
+      "pct": 50.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −50%\n<b>LEGO Voyagers</b>\n🕹️ Switch 1 · 🎮 Digital (eShop)\n💰 <b>US$7.35</b> ≈ $7.449 en 🇨🇱 Chile\n   Precio en la tienda: $7.450 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$14.70 → ahorras US$7.35 · ⏳ termina el 10 ene (en 22 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-voyagers-switch/\">US$7.35</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/lego-voyagers-switch/\">US$8.02</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/lego-voyagers-switch/\">US$8.20</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/lego-voyagers-switch/\">US$9.50</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/lego-voyagers-switch/\">US$11.26</a>\n   El más caro: 🇺🇸 US$12.49\n📈 Mínimo US$7.35 (19 dic en 🇨🇱 Chile)\n   █████████████████████████████▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-voyagers-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
+        "callback_data": "a:255ad73f9a",
+        "text": "⚙️ LEGO Voyagers S2 · US$7.35"
+      },
+      "con_fisico": false,
+      "id": "255ad73f9a",
+      "nivel": "compra",
+      "nombre": "LEGO Voyagers",
+      "pct": 50.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −50%\n<b>LEGO Voyagers</b>\n🕹️ Switch 2 · 🎮 Digital (eShop)\n💰 <b>US$7.35</b> ≈ $7.449 en 🇨🇱 Chile\n   Precio en la tienda: $7.450 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$14.70 → ahorras US$7.35 · ⏳ termina el 10 ene (en 22 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-voyagers-switch-2/\">US$7.35</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/lego-voyagers-switch-2/\">US$8.02</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/lego-voyagers-switch-2/\">US$8.20</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/lego-voyagers-switch-2/\">US$9.50</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/lego-voyagers-switch-2/\">US$11.26</a>\n   El más caro: 🇺🇸 US$12.49\n📈 Mínimo US$7.35 (19 dic en 🇨🇱 Chile)\n   █████████████████████████████▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/lego-voyagers-switch-2/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:3a55816950",
         "text": "⚙️ LEGO Party! · US$17.63"
       },
@@ -141,5 +167,5 @@
     }
   ],
   "juego": "LEGO",
-  "revision": "2026-12-19T16:18:37Z"
+  "revision": "2026-12-19T17:20:10Z"
 }
