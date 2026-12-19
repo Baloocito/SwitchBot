@@ -1,7 +1,7 @@
 {
   "alarmas": {
     "datos_viejos": "2026-10-20T05:05:34.013783-03:00",
-    "tiendas": "2026-12-19|['Lider (11)']"
+    "tiendas": "2026-12-19|['Lider (12)']"
   },
   "cola": {},
   "dias": {
@@ -156,25 +156,16 @@
     },
     "2026-12-19": {
       "bombazos": 2,
-      "posts": 5,
+      "posts": 6,
       "slots": [
         "top",
         "pack",
-        "tarde"
+        "tarde",
+        "fisicos"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-20T18:35-03:00",
-      "ids": [
-        "1da27b5b8c",
-        "7328910a87",
-        "d5d3cc617f"
-      ],
-      "message_id": 220,
-      "slot": "fisicos"
-    },
     {
       "fecha": "2026-11-20T21:05-03:00",
       "ids": [
@@ -1895,6 +1886,14 @@
       "ids": [],
       "message_id": 424,
       "slot": "tarde"
+    },
+    {
+      "fecha": "2026-12-19T18:35-03:00",
+      "ids": [
+        "2016283a1b"
+      ],
+      "message_id": 425,
+      "slot": "fisicos"
     }
   ],
   "publicados": {
@@ -2061,6 +2060,11 @@
     "1eabaf9b27": {
       "fecha": "2026-12-01",
       "precio": 39000.0,
+      "slot": "fisicos"
+    },
+    "2016283a1b": {
+      "fecha": "2026-12-19",
+      "precio": 29990.0,
       "slot": "fisicos"
     },
     "21f8f72b7a": {
@@ -3472,5 +3476,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-19T16:35:38.398940-03:00"
+  "ultimo_post": "2026-12-19T18:35:37.054749-03:00"
 }
