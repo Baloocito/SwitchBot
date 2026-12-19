@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 1,
+    "Lider": 2,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 410,
+  "fisicos": 411,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-19T10:17:18Z",
+  "revision": "2026-12-19T11:17:09Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -168,10 +168,11 @@
     },
     {
       "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.52\n   🟢 Contra Anniversary Collection −60%",
+      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990 · 🎮 2 desde US$5.52\n   🟢 Contra Anniversary Collection −60%",
       "nombres": [
         "contra anniversary collection",
-        "contra operation galuga"
+        "contra operation galuga",
+        "contra rogue corps"
       ],
       "orden": 1,
       "slug": "contra"
@@ -219,7 +220,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -850,11 +851,12 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $54.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 6 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends za 2",
         "pokemon lets go pikachu",
         "pokemon scarlet",
+        "pokemon shining pearl",
         "pokemon violet"
       ],
       "orden": 1,
@@ -1250,5 +1252,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 563
+  "total": 564
 }
