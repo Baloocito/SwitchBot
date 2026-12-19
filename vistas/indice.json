@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 3,
+    "Lider": 4,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 411,
+  "fisicos": 412,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-19T12:19:04Z",
+  "revision": "2026-12-19T13:17:07Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -1161,7 +1161,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990\n   🟢 TRIANGLE STRATEGY",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990\n   🟢 TRIANGLE STRATEGY",
       "nombres": [
         "triangle strategy"
       ],
@@ -1251,5 +1251,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 563
+  "total": 564
 }
