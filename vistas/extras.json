@@ -22,6 +22,24 @@
       "avisos": [
         {
           "precio": 29990.0,
+          "tarjeta": null,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
+        }
+      ],
+      "marca": "HyperX",
+      "min_hist": 39990.0,
+      "nombre": "Audífonos Gamers HyperX Cloud Stinger 3",
+      "pct": 25.0,
+      "precio": 29990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 29990.0,
           "tarjeta": 28990.0,
           "tienda": "Falabella",
           "url": "https://www.falabella.com/falabella-cl/product/80753979/audifonos-gaming-hyperx-cloud-stinger-2"
@@ -143,24 +161,6 @@
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/audifonos-inalambricos-redragon-ire-h848b-blanco-azul"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 39990.0,
-          "tarjeta": null,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
-        }
-      ],
-      "marca": "HyperX",
-      "min_hist": 39990.0,
-      "nombre": "Audífonos Gamers HyperX Cloud Stinger 3",
-      "pct": 0.0,
-      "precio": 39990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
     },
     {
       "avisos": [
@@ -545,6 +545,23 @@
     {
       "avisos": [
         {
+          "precio": 159990.0,
+          "tienda": "8 Bits",
+          "url": "https://8-bits.cl/products/joy-con-set-skyward-sword-edition"
+        }
+      ],
+      "bundle": true,
+      "min_hist": null,
+      "modelo": "Switch",
+      "nombre": "Nintendo Switch Joy-Con Set Skyward Sword Edition",
+      "pct": 0,
+      "precio": 159990.0,
+      "tienda": "8 Bits",
+      "url": "https://8-bits.cl/products/joy-con-set-skyward-sword-edition"
+    },
+    {
+      "avisos": [
+        {
           "precio": 299990.0,
           "tienda": "Falabella",
           "url": "https://www.falabella.com/falabella-cl/product/80627203/consola-nintendo-switch-neon-mario-wonder-bundle"
@@ -585,7 +602,7 @@
         }
       ],
       "bundle": true,
-      "min_hist": null,
+      "min_hist": 349990.0,
       "modelo": "Switch",
       "nombre": "Consola Switch 1.1 Neon Mario Kart 8 Deluxe Bundle",
       "pct": 0,
@@ -613,33 +630,6 @@
     {
       "avisos": [
         {
-          "precio": 599990.0,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-2-142747999.html"
-        },
-        {
-          "precio": 609990.0,
-          "tienda": "Bestmart",
-          "url": "https://bestmart.cl/products/consola-nintendo-switch-2-negro"
-        },
-        {
-          "precio": 629900.0,
-          "tienda": "TodoJuegos",
-          "url": "https://www.todojuegos.cl/Productos/NS2/Consola-Nintendo-Switch-2/?ref=buscador"
-        }
-      ],
-      "bundle": false,
-      "min_hist": 599990.0,
-      "modelo": "Switch 2",
-      "nombre": "Consola Switch 2 Mkw",
-      "pct": 1.6,
-      "precio": 599990.0,
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-2-142747999.html"
-    },
-    {
-      "avisos": [
-        {
           "precio": 619990.0,
           "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
@@ -657,19 +647,24 @@
     {
       "avisos": [
         {
-          "precio": 629990.0,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
+          "precio": 629900.0,
+          "tienda": "TodoJuegos",
+          "url": "https://www.todojuegos.cl/Productos/NS2/Consola-Nintendo-Switch-2/?ref=buscador"
+        },
+        {
+          "precio": 659990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80872527/consola-nintendo-switch-2-neon-blue-neon-red"
         }
       ],
-      "bundle": true,
-      "min_hist": 589990.0,
+      "bundle": false,
+      "min_hist": 599990.0,
       "modelo": "Switch 2",
-      "nombre": "Consola Nintendo Switch 2 + Mario Kart World + 3 Meses Nintendo Switch Online",
-      "pct": 7.4,
-      "precio": 629990.0,
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
+      "nombre": "Consola Switch 2 Mkw",
+      "pct": -3.3,
+      "precio": 629900.0,
+      "tienda": "TodoJuegos",
+      "url": "https://www.todojuegos.cl/Productos/NS2/Consola-Nintendo-Switch-2/?ref=buscador"
     },
     {
       "avisos": [
@@ -708,6 +703,23 @@
     {
       "avisos": [
         {
+          "precio": 664990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 589990.0,
+      "modelo": "Switch 2",
+      "nombre": "Consola Nintendo Switch 2 + Mario Kart World + 3 Meses Nintendo Switch Online",
+      "pct": 2.2,
+      "precio": 664990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
+    },
+    {
+      "avisos": [
+        {
           "precio": 839990.0,
           "tienda": "Bestmart",
           "url": "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario"
@@ -731,7 +743,7 @@
         }
       ],
       "bundle": true,
-      "min_hist": null,
+      "min_hist": 899990.0,
       "modelo": "Switch 2",
       "nombre": "Pack Consola Nintendo Switch 2 Zelda Edición 40 Aniversario + Ocarina of Time Ca",
       "pct": 0,
@@ -881,6 +893,33 @@
     {
       "avisos": [
         {
+          "precio": 25990.0,
+          "tienda": "Paris",
+          "titulo": "Tarjeta Kingston de Memoria Micro SD 128GB",
+          "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
+        },
+        {
+          "precio": 34990.0,
+          "tienda": "Falabella",
+          "titulo": "Microsd Select Plus 128Gb",
+          "url": "https://www.falabella.com/falabella-cl/product/16839129/Microsd-Select-Plus-128Gb-Kingston"
+        }
+      ],
+      "gb": 128,
+      "marca": "Kingston",
+      "min_hist": 24990.0,
+      "nombre": "microSD 128 GB · Kingston",
+      "pct": 0.0,
+      "por_gb": 203,
+      "precio": 25990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Paris",
+      "tipo": "normal",
+      "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
+    },
+    {
+      "avisos": [
+        {
           "precio": 29990.0,
           "tienda": "Falabella",
           "titulo": "Micro Sd Android 128Gb",
@@ -898,27 +937,6 @@
       "tienda": "Falabella",
       "tipo": "normal",
       "url": "https://www.falabella.com/falabella-cl/product/4051704/Sandisk-Micro-Sd-Android-128Gb"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 34990.0,
-          "tienda": "Falabella",
-          "titulo": "Microsd Select Plus 128Gb",
-          "url": "https://www.falabella.com/falabella-cl/product/16839129/Microsd-Select-Plus-128Gb-Kingston"
-        }
-      ],
-      "gb": 128,
-      "marca": "Kingston",
-      "min_hist": 24990.0,
-      "nombre": "microSD 128 GB · Kingston",
-      "pct": -34.6,
-      "por_gb": 273,
-      "precio": 34990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Falabella",
-      "tipo": "normal",
-      "url": "https://www.falabella.com/falabella-cl/product/16839129/Microsd-Select-Plus-128Gb-Kingston"
     },
     {
       "avisos": [
@@ -963,7 +981,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-19T02:30:23Z",
+  "revision": "2026-12-19T04:20:13Z",
   "seguimientos": [
     {
       "avisos": [

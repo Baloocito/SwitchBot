@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 87,
+    "Lider": 88,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 410,
+  "fisicos": 411,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-19T02:30:23Z",
+  "revision": "2026-12-19T04:20:13Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -338,7 +338,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990\n   🟢 FINAL FANTASY −20%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990\n   🟢 FINAL FANTASY −20%",
       "nombres": [
         "crisis core final fantasy vii reunion",
         "final fantasy",
@@ -349,6 +349,7 @@
         "final fantasy vii remake intergrade",
         "final fantasy vii revelation",
         "final fantasy viii remastered",
+        "final fantasy x x 2 hd remaster",
         "final fantasy xii the zodiac age",
         "world of final fantasy maxima"
       ],
@@ -564,7 +565,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 2 desde $34.900 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -572,6 +573,7 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
+        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -687,7 +689,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $19.900 · 🎮 117 desde US$1.93\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 118 desde US$1.93\n   🟢 Blasphemous −90%",
       "nombres": [
         "ace attorney anthology",
         "arcade classics anniversary collection",
@@ -729,6 +731,7 @@
         "going under",
         "gradius origins",
         "guilty gear strive nintendo switch edition",
+        "how to steal your best friends girlfriend on halloween",
         "human fall flat",
         "i hate running backwards",
         "into the breach",
@@ -789,6 +792,7 @@
         "the king of fighters xiii global match",
         "the knight witch",
         "the serpent rogue",
+        "toki",
         "touken ranbu warriors",
         "townscaper",
         "under night in birth ii sys celes",
@@ -1093,7 +1097,7 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $59.990\n   🟢 Pro Controller edición Super Smash Bros",
+      "linea": "🟢 <b>Super Smash Bros</b> — 📦 2 desde $62.990\n   🟢 Pro Controller edición Super Smash Bros",
       "nombres": [
         "pro controller edicion super smash bros",
         "super smash bros ultimate"
@@ -1248,5 +1252,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 560
+  "total": 564
 }
