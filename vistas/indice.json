@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 12,
+    "Lider": 13,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 441,
+  "fisicos": 442,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-19T21:17:57Z",
+  "revision": "2026-12-19T22:19:11Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -690,7 +690,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 147 desde US$1.93\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 149 desde US$1.93\n   🟢 Blasphemous −90%",
       "nombres": [
         "a memoir blue",
         "ace attorney anthology",
@@ -734,6 +734,7 @@
         "fatal frame mask of the lunar eclipse",
         "ghost trick phantom detective",
         "going under",
+        "gone home",
         "gorogoa",
         "gradius origins",
         "guilty gear strive nintendo switch edition",
@@ -794,6 +795,7 @@
         "rogue heroes ruins of tasos",
         "romance of the three kingdoms 8 remake",
         "samurai warriors 5",
+        "sayonara wild hearts",
         "sayonara wild hearts lorelei and the laser eyes bundle",
         "sayonara wild hearts nintendo switch 2 edition",
         "slime rancher plortable edition",
@@ -1165,7 +1167,7 @@
     },
     {
       "juego": "Tomodachi Life",
-      "linea": "⚪ <b>Tomodachi Life</b> — 📦 2 desde $69.990",
+      "linea": "⚪ <b>Tomodachi Life</b> — 📦 2 desde $78.990",
       "nombres": [
         "tomodachi life",
         "tomodachi life living the dream"
@@ -1217,7 +1219,7 @@
     },
     {
       "juego": "Xenoblade",
-      "linea": "🟢 <b>Xenoblade</b> — 📦 9 desde $34.990\n   🟢 Xenoblade Chronicles 3 −7%",
+      "linea": "🟢 <b>Xenoblade</b> — 📦 9 desde $34.990\n   🟢 Xenoblade Chroonicles 2",
       "nombres": [
         "xenoblade chronicles 2",
         "xenoblade chronicles 2 torna the golden country",
@@ -1280,5 +1282,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 595
+  "total": 597
 }

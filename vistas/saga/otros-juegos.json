@@ -535,6 +535,19 @@
     },
     {
       "boton": {
+        "callback_data": "a:98188e2302",
+        "text": "⚙️ Gone Home · US$1.96"
+      },
+      "con_fisico": false,
+      "id": "98188e2302",
+      "nivel": "compra",
+      "nombre": "Gone Home",
+      "pct": 79.9,
+      "texto": "🟢 <b>COMPRA YA</b> · −80%\n<b>Gone Home</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$1.96</b> ≈ $1.986 en 🇨🇱 Chile\n   Precio en la tienda: $1.990 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$9.77 → ahorras US$7.81 · ⏳ termina el 10 ene (en 22 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/gone-home-switch/\">US$1.96</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/gone-home-switch/\">US$2.11</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/gone-home-switch/\">US$2.14</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/gone-home-switch/\">US$2.49</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/gone-home-switch/\">US$2.59</a>\n   El más caro: 🇺🇸 US$2.99\n📈 Mínimo US$1.96 (19 dic en 🇨🇱 Chile)\n   ██▇▆▆▅▅▄▅▁  últimos 10 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/gone-home-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:59d2c419e2",
         "text": "⚙️ BioShock 2: Legacy Edition · US$1.96"
       },
@@ -1417,6 +1430,19 @@
     },
     {
       "boton": {
+        "callback_data": "a:25015adb40",
+        "text": "⚙️ Sayonara Wild Hearts · US$4.32"
+      },
+      "con_fisico": false,
+      "id": "25015adb40",
+      "nivel": "compra",
+      "nombre": "Sayonara Wild Hearts",
+      "pct": 50.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −50%\n<b>Sayonara Wild Hearts</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$4.32</b> ≈ $4.378 en 🇧🇷 Brasil\n   Precio en la tienda: R$24,50 BRL\n💡 Oferta de −50% en la eShop\n🏷️ Normal US$8.64 → ahorras US$4.32 · ⏳ termina el 10 ene (en 22 días)\n🌎 <b>Por país</b>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/sayonara-wild-hearts-switch/\">US$4.32</a> ← el más barato\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/sayonara-wild-hearts-switch/\">US$4.39</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/sayonara-wild-hearts-switch/\">US$4.49</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/sayonara-wild-hearts-switch/\">US$5.61</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/sayonara-wild-hearts-switch/\">US$5.71</a>\n   El más caro: 🇺🇸 US$6.49\n📈 Mínimo US$4.22 (19 nov en 🇧🇷 Brasil)\n   ██▇▆▆▅▄▂▁▅  últimos 10 días\n🛒 <a href=\"https://www.nintendo.com/pt-br/store/products/sayonara-wild-hearts-switch/\">Ver en la eShop de Brasil</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:a5b49a211f",
         "text": "⚙️ Coffee Talk · US$3.60"
       },
@@ -1961,5 +1987,5 @@
     }
   ],
   "juego": "🔍 Otros juegos",
-  "revision": "2026-12-19T21:17:57Z"
+  "revision": "2026-12-19T22:19:11Z"
 }
