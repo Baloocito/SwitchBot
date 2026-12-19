@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 5,
+    "Lider": 6,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 411,
+  "fisicos": 413,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-19T14:19:51Z",
+  "revision": "2026-12-19T15:19:16Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -380,6 +380,15 @@
       "slug": "fire-emblem"
     },
     {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
+    },
+    {
       "juego": "Hades",
       "linea": "⚪ <b>Hades</b> — 📦 2 desde $49.900",
       "nombres": [
@@ -416,6 +425,15 @@
       ],
       "orden": 1,
       "slug": "hollow-knight"
+    },
+    {
+      "juego": "Hyrule Warriors",
+      "linea": "🟢 <b>Hyrule Warriors</b> — 📦 1 desde $74.990\n   🟢 Hyrule Warriors: Age of Calamity",
+      "nombres": [
+        "hyrule warriors age of calamity"
+      ],
+      "orden": 1,
+      "slug": "hyrule-warriors"
     },
     {
       "juego": "Just Dance",
@@ -511,7 +529,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 19 desde $29.900\n   🟢 HORIPAD Turbo Wireless for N. - Universe Mario",
+      "linea": "🟢 <b>Mario</b> — 📦 18 desde $29.900\n   🟢 HORIPAD Turbo Wireless for N. - Universe Mario",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -519,7 +537,6 @@
         "mario luigi brothership",
         "mario party superstars",
         "mario rabbids kingdom battle",
-        "mario rabbids kingdom sparks double pack",
         "mario rabbids sparks of hope",
         "mario tennis aces",
         "mario tennis fever",
@@ -841,8 +858,9 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4 −6%",
       "nombres": [
+        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1161,7 +1179,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990\n   🟢 TRIANGLE STRATEGY",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990\n   🟢 TRIANGLE STRATEGY",
       "nombres": [
         "triangle strategy"
       ],
@@ -1251,5 +1269,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 564
+  "total": 567
 }
