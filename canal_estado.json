@@ -1,7 +1,7 @@
 {
   "alarmas": {
     "datos_viejos": "2026-10-20T05:05:34.013783-03:00",
-    "tiendas": "2026-12-19|['Lider (6)']"
+    "tiendas": "2026-12-19|['Lider (7)']"
   },
   "cola": {},
   "dias": {
@@ -156,21 +156,14 @@
     },
     "2026-12-19": {
       "bombazos": 1,
-      "posts": 2,
+      "posts": 3,
       "slots": [
-        "top"
+        "top",
+        "pack"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-20T11:05-03:00",
-      "ids": [
-        "4052f2bd16"
-      ],
-      "message_id": 217,
-      "slot": "bombazo"
-    },
     {
       "fecha": "2026-11-20T13:35-03:00",
       "ids": [
@@ -1899,6 +1892,12 @@
       ],
       "message_id": 421,
       "slot": "top"
+    },
+    {
+      "fecha": "2026-12-19T13:35-03:00",
+      "ids": [],
+      "message_id": 422,
+      "slot": "pack"
     }
   ],
   "publicados": {
@@ -3091,7 +3090,7 @@
   "relleno": {
     "clasicos": "2026-12-18",
     "memorias": "2026-12-18",
-    "proximos": "2026-12-16"
+    "proximos": "2026-12-19"
   },
   "relleno_juegos": {
     "039a569829": "2026-12-18",
@@ -3465,5 +3464,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-19T09:05:38.576609-03:00"
+  "ultimo_post": "2026-12-19T13:35:45.330740-03:00"
 }
