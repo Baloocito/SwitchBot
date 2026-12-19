@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 2,
+    "Lider": 3,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 411,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-19T11:17:09Z",
+  "revision": "2026-12-19T12:19:04Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -851,12 +851,11 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 6 desde $49.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $54.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends za 2",
         "pokemon lets go pikachu",
         "pokemon scarlet",
-        "pokemon shining pearl",
         "pokemon violet"
       ],
       "orden": 1,
@@ -1252,5 +1251,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 564
+  "total": 563
 }
