@@ -3004,13 +3004,13 @@
   },
   "0c77608b20": {
     "clave": "hogwarts legacy|Switch 2",
-    "juego": "🔍 Otros juegos",
+    "juego": "Hogwarts Legacy",
     "min": 59000.0,
     "moneda": "CLP",
     "nombre": "Hogwarts Legacy",
     "plataforma": "Switch 2",
     "precio": 74900.0,
-    "saga": "otros-juegos",
+    "saga": "hogwarts-legacy",
     "tienda": "TodoJuegos",
     "tipo": "fisico",
     "url": "https://www.todojuegos.cl/Productos/NS2/Hogwarts-Legacy/?ref=buscador"
@@ -6761,13 +6761,13 @@
   },
   "1b1c236dc3": {
     "clave": "final fantasy x x 2 hd remaster|Switch",
-    "juego": "Final Fantasy",
+    "juego": "🔍 Otros juegos",
     "min": 34990.0,
     "moneda": "CLP",
     "nombre": "FINAL FANTASY X/X-2 HD Remaster",
     "plataforma": "Switch",
     "precio": 40990.0,
-    "saga": "final-fantasy",
+    "saga": "otros-juegos",
     "tienda": "MegaGames",
     "tipo": "fisico",
     "url": "https://megagames.cl/producto/switch/juegos-nsw/final-fantasy-x-x-2-hd-remaster-nsw/"
@@ -8378,11 +8378,11 @@
     "moneda": "CLP",
     "nombre": "ReMix",
     "plataforma": "Switch",
-    "precio": 31990.0,
+    "precio": 39990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/152021795/lol-surprise-remix-we-rule-the-world-nintendo-switch"
+    "url": "https://www.paris.cl/l-o-l-surprise-remix-we-rule-the-world-nintendo-switch-MKFHO752OK.html"
   },
   "21d75f89ea": {
     "clave": "70010000062122",
@@ -9231,13 +9231,13 @@
   },
   "2507b84430": {
     "clave": "mega man x legacy collection 2|Switch",
-    "juego": "Mega Man",
+    "juego": "🔍 Otros juegos",
     "min": 29000.0,
     "moneda": "CLP",
     "nombre": "Mega Man X Legacy Collection 2",
     "plataforma": "Switch",
     "precio": 34900.0,
-    "saga": "mega-man",
+    "saga": "otros-juegos",
     "tienda": "TodoJuegos",
     "tipo": "fisico",
     "url": "https://www.todojuegos.cl/Productos/NSWI/Mega-Man-X-Legacy-Collection-1-2/?ref=buscador"
@@ -9904,19 +9904,6 @@
     "tienda": "eShop BR",
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/sugoi-girls-sassy-heroine-switch/"
-  },
-  "27b7777048": {
-    "clave": "the legend of zelda breath of the wild|Switch",
-    "juego": "Zelda",
-    "min": 49000.0,
-    "moneda": "CLP",
-    "nombre": "The Legend of Zelda: Breath of the Wild",
-    "plataforma": "Switch",
-    "precio": 69990.0,
-    "saga": "zelda",
-    "tienda": "8 Bits",
-    "tipo": "fisico",
-    "url": "https://8-bits.cl/products/the-legend-of-zelda-breath-of-the-wild-nsw"
   },
   "27b9015ab2": {
     "clave": "70010000050016",
@@ -11797,11 +11784,11 @@
     "moneda": "CLP",
     "nombre": "Mega Man Legacy Collection",
     "plataforma": "Switch",
-    "precio": 49990.0,
+    "precio": 52990.0,
     "saga": "mega-man",
-    "tienda": "MegaGames",
+    "tienda": "8 Bits",
     "tipo": "fisico",
-    "url": "https://megagames.cl/producto/switch/juegos-nsw/mega-man-battle-network-legacy-collection-nsw/"
+    "url": "https://8-bits.cl/products/mega-man-battle-network-legacy-collection-nsw"
   },
   "2dddf28de4": {
     "clave": "70010000065365",
@@ -15130,6 +15117,19 @@
     "tienda": "eShop CO",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-co/store/products/inner-voices-switch/"
+  },
+  "3aa2b85d61": {
+    "clave": "mega man battle network legacy collection|Switch",
+    "juego": "🔍 Otros juegos",
+    "min": 49990.0,
+    "moneda": "CLP",
+    "nombre": "Mega Man Battle Network Legacy Collection",
+    "plataforma": "Switch",
+    "precio": 49990.0,
+    "saga": "otros-juegos",
+    "tienda": "MegaGames",
+    "tipo": "fisico",
+    "url": "https://megagames.cl/producto/switch/juegos-nsw/mega-man-battle-network-legacy-collection-nsw/"
   },
   "3ad2e24ad9": {
     "clave": "70010000087146",
@@ -19770,7 +19770,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148475144/fairy-tail-nintendo-switch-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/110418770/Fairy-Tail-Nintendo-Switch-Sniper"
   },
   "4e1c754f83": {
     "clave": "70010000015872",
@@ -24799,9 +24799,9 @@
     "plataforma": "Switch",
     "precio": 64990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/touhou-luna-nights-switch-snipercl"
+    "url": "https://www.falabella.com/falabella-cl/product/148190341/Touhou-Luna-Nights-Switch-SniperCL"
   },
   "5f28d1d0cb": {
     "clave": "70010000064575",
@@ -25085,9 +25085,9 @@
     "plataforma": "Switch",
     "precio": 39990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148490839/battle-chasers-nightwar-switch-fisico-sniper"
+    "url": "https://sniper.cl/products/battle-chasers-nightwar-switch-fisico-sniper-1"
   },
   "603f0faa2c": {
     "clave": "70010000040331",
@@ -27854,9 +27854,9 @@
     "plataforma": "Switch",
     "precio": 54990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/arc-of-alchemist-switch-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/148486354/arc-of-alchemist-switch-sniper"
   },
   "6bc9d8306b": {
     "clave": "70010000077172",
@@ -28588,13 +28588,13 @@
   },
   "6e5ab16cc3": {
     "clave": "star war heritage pack|Switch",
-    "juego": "🔍 Otros juegos",
+    "juego": "Star Wars",
     "min": 29000.0,
     "moneda": "CLP",
-    "nombre": "Star Wars Heritage Pack",
+    "nombre": "Star Wars: Heritage Pack",
     "plataforma": "Switch",
     "precio": 34900.0,
-    "saga": "otros-juegos",
+    "saga": "star-wars",
     "tienda": "TodoJuegos",
     "tipo": "fisico",
     "url": "https://www.todojuegos.cl/Productos/NSWI/Star-Wars--Heritage-Pack/?ref=buscador"
@@ -28916,7 +28916,7 @@
     "juego": "🔍 Otros juegos",
     "min": 34720.0,
     "moneda": "CLP",
-    "nombre": "Touhou Kobuto V: Burst Battle - Sniper",
+    "nombre": "Touhou Kobuto V Burst Battle",
     "plataforma": "Switch",
     "precio": 34720.0,
     "saga": "otros-juegos",
@@ -29117,7 +29117,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/146690865/demon-slayer-the-hinokami-chronicles-2-nintendo-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/150581136/demon-slayer-the-hinokami-chronicles-2-nintendo-switch"
   },
   "709de9d9f7": {
     "clave": "70010000031173",
@@ -29559,7 +29559,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148486454/Deathsmile-1-2-Nintendo-Switch-Sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/152347498/deathsmile-1-2-nintendo-switch-sniper"
   },
   "71e434e9b9": {
     "clave": "70010000020832",
@@ -30012,9 +30012,9 @@
     "plataforma": "Switch",
     "precio": 64990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148485997/13-sentinels-aegis-rim-switch-sniper"
+    "url": "https://www.paris.cl/13-sentinels-aegis-rim-switch-sniper-MK59UOGRJW.html"
   },
   "7465cae3ec": {
     "clave": "monster hunter wildland console bundle|Switch 2",
@@ -39459,13 +39459,13 @@
     "juego": "🔍 Otros juegos",
     "min": 54990.0,
     "moneda": "CLP",
-    "nombre": "Bubble Ghost - SniperCL",
+    "nombre": "Bubble Ghost - Sniper",
     "plataforma": "Switch",
     "precio": 54990.0,
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/143332571/Bubble-Ghost-Nintendo-Switch-SniperCL"
+    "url": "https://www.falabella.com/falabella-cl/product/152346928/bubble-ghost-nintendo-switch-sniper"
   },
   "98a9cdebdf": {
     "clave": "goodbye world|Switch",
@@ -40048,9 +40048,9 @@
     "plataforma": "Switch",
     "precio": 69990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/mandragora-whispers-of-the-witch-tree-nintendo-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/150698613/mandragora-whispers-of-the-witch-tree-nintendo-switch"
   },
   "9b1856af92": {
     "clave": "70010000115567",
@@ -40187,7 +40187,7 @@
     "juego": "🔍 Otros juegos",
     "min": 49990.0,
     "moneda": "CLP",
-    "nombre": "Rhythm Heaven™ Groove",
+    "nombre": "Rhythm Heaven Groove",
     "plataforma": "Switch",
     "precio": 49990.0,
     "saga": "otros-juegos",
@@ -41140,9 +41140,9 @@
     "plataforma": "Switch",
     "precio": 44990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/mato-anomalies-switch-fisico-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/155509719/mato-anomalies-switch-fisico-sniper"
   },
   "9f80d7b766": {
     "clave": "70010000115325",
@@ -41818,7 +41818,7 @@
     "saga": "doom",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148490815/doom-the-classics-collection-switch-fisico-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/152347140/doom-the-classics-collection-switch-fisico-sniper"
   },
   "a204c1fe05": {
     "clave": "70010000120309",
@@ -42784,13 +42784,13 @@
   },
   "a53189648e": {
     "clave": "contra rogue corps|Switch",
-    "juego": "🔍 Otros juegos",
+    "juego": "Contra",
     "min": 32990.0,
     "moneda": "CLP",
     "nombre": "CONTRA: ROGUE CORPS",
     "plataforma": "Switch",
     "precio": 32990.0,
-    "saga": "otros-juegos",
+    "saga": "contra",
     "tienda": "Sniper",
     "tipo": "fisico",
     "url": "https://sniper.cl/products/contra-rogue-corps-juego-fisico-nintendo-switch-sniper-1"
@@ -43473,13 +43473,13 @@
   },
   "a82048fba9": {
     "clave": "dave the diver|Switch",
-    "juego": "🔍 Otros juegos",
+    "juego": "Dave the Diver",
     "min": 30000.0,
     "moneda": "CLP",
     "nombre": "DAVE THE DIVER",
     "plataforma": "Switch",
     "precio": 34990.0,
-    "saga": "otros-juegos",
+    "saga": "dave-the-diver",
     "tienda": "Sniper",
     "tipo": "fisico",
     "url": "https://sniper.cl/products/dave-the-diver-anniversary-edition-nintendo-switch-fisico"
@@ -44195,9 +44195,9 @@
     "plataforma": "Switch",
     "precio": 44990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/151519024/piofiore-episodio-1926-switch-sniper"
+    "url": "https://sniper.cl/products/piofiore-episodio-1926-switch-sniper"
   },
   "ab312bb531": {
     "clave": "70010000048077",
@@ -51055,13 +51055,13 @@
     "juego": "🔍 Otros juegos",
     "min": 79990.0,
     "moneda": "CLP",
-    "nombre": "Japanese Rail Sim Journey To Kyoto - SniperCL",
+    "nombre": "Japanese Rail Sim: Journey To Kyoto",
     "plataforma": "Switch",
     "precio": 79990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/143334267/Japanese-Rail-Sim-Journey-To-Kyoto-Nintendo-Switch-SniperCL"
+    "url": "https://sniper.cl/products/japanese-rail-sim-journey-to-kyoto-nintendo-switch-1"
   },
   "c6f95a7733": {
     "clave": "70010000059256",
@@ -53564,7 +53564,7 @@
     "juego": "🔍 Otros juegos",
     "min": 34990.0,
     "moneda": "CLP",
-    "nombre": "Transformers Battlegrounds",
+    "nombre": "Transformers: Battlegrounds",
     "plataforma": "Switch",
     "precio": 34990.0,
     "saga": "otros-juegos",
@@ -56285,9 +56285,9 @@
     "plataforma": "Switch",
     "precio": 69990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/146187214/Patapon-1-+-2-Nintendo-Switch-Snipercl"
+    "url": "https://www.paris.cl/patapon-1-2-nintendo-switch-snipercl-MKRCWNPW43.html"
   },
   "da30b3ba48": {
     "clave": "street fighter 30th anniversary collection|Switch",
@@ -57271,11 +57271,11 @@
     "moneda": "CLP",
     "nombre": "Fae Farm",
     "plataforma": "Switch",
-    "precio": 24990.0,
+    "precio": 48990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Bestmart",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/151771312/fae-farm-switch-fisico-sniper"
+    "url": "https://bestmart.cl/products/fae-farm"
   },
   "dd551300a7": {
     "clave": "70010000083710",
@@ -60339,11 +60339,11 @@
     "moneda": "CLP",
     "nombre": "ANONYMOUS;CODE",
     "plataforma": "Switch",
-    "precio": 59990.0,
+    "precio": 60000.0,
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/124783768/Anonymous-Code-Switch-Fisico-Sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/159226420/anonymous-code-nintendo-switch"
   },
   "e9b30df1ec": {
     "clave": "70010000021856",
@@ -60422,6 +60422,19 @@
     "tienda": "eShop CA",
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/co-op-survivors-of-the-dark-bundle-switch/"
+  },
+  "e9faf33e5b": {
+    "clave": "ea sports fc 27|Switch 2",
+    "juego": "EA Sports FC",
+    "min": 59000.0,
+    "moneda": "CLP",
+    "nombre": "EA SPORTS FC 27",
+    "plataforma": "Switch 2",
+    "precio": 54990.0,
+    "saga": "ea-sports-fc",
+    "tienda": "Bestmart",
+    "tipo": "fisico",
+    "url": "https://bestmart.cl/products/juego-nintendo-switch-2-fc27-ea-sports"
   },
   "ea051f9bf6": {
     "clave": "inspector gadget mad time party|Switch",
@@ -62616,9 +62629,9 @@
     "plataforma": "Switch",
     "precio": 41990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/152094653/travis-strikes-again-no-more-heroes-switch-sniper"
+    "url": "https://sniper.cl/products/travis-strikes-again-no-more-heroes-switch-sniper-1"
   },
   "f3240706aa": {
     "clave": "70010000099661",
@@ -63825,9 +63838,9 @@
     "plataforma": "Switch",
     "precio": 69990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148191929/Illusion-of-Itehari-Switch-SniperCL"
+    "url": "https://sniper.cl/products/illusion-of-itehari-switch-snipercl"
   },
   "f7a378ab27": {
     "clave": "70010000076107",
