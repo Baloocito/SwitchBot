@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 29,
+    "Lider": 30,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 455,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-20T22:19:46Z",
+  "revision": "2026-12-20T23:29:36Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -338,7 +338,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990\n   🟢 FINAL FANTASY TACTICS - The Ivalice Chronicles −8%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990\n   🟢 FINAL FANTASY TACTICS - The Ivalice Chronicles −8%",
       "nombres": [
         "crisis core final fantasy vii reunion",
         "final fantasy",
@@ -349,7 +349,6 @@
         "final fantasy vii remake intergrade",
         "final fantasy vii revelation",
         "final fantasy viii remastered",
-        "final fantasy x x 2 hd remaster",
         "final fantasy xii the zodiac age",
         "world of final fantasy maxima"
       ],
@@ -511,8 +510,17 @@
       "slug": "lollipop"
     },
     {
+      "juego": "Luigi's Mansion",
+      "linea": "⚪ <b>Luigi's Mansion</b> — 📦 1 desde $65.000",
+      "nombres": [
+        "luigi s mansion 3"
+      ],
+      "orden": 4,
+      "slug": "luigis-mansion"
+    },
+    {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 19 desde $29.900\n   🟢 HORIPAD Turbo Wireless for N. - Universe Mario",
+      "linea": "🟢 <b>Mario</b> — 📦 18 desde $29.900\n   🟢 HORIPAD Turbo Wireless for N. - Universe Mario",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -525,7 +533,6 @@
         "mario tennis fever",
         "mario vs donkey kong",
         "new super mario bros u deluxe",
-        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario galaxy 2",
         "super mario party",
@@ -566,7 +573,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 2 desde $34.900 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -574,7 +581,6 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
-        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -1139,7 +1145,7 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $59.990",
+      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $62.990",
       "nombres": [
         "super smash bros ultimate"
       ],
@@ -1219,7 +1225,7 @@
     },
     {
       "juego": "Wario",
-      "linea": "🟠 <b>Wario</b> — 📦 2 desde $39.990",
+      "linea": "🟠 <b>Wario</b> — 📦 2 desde $53.990",
       "nombres": [
         "wario ware move it sniper cl",
         "wario were get it together"
@@ -1292,5 +1298,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 605
+  "total": 603
 }
