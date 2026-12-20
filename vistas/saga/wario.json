@@ -2,6 +2,18 @@
   "items": [
     {
       "boton": {
+        "callback_data": "a:739cf6290a",
+        "text": "⚙️ Wario Were Get It Together · $53.990"
+      },
+      "id": "739cf6290a",
+      "nivel": "regular",
+      "nombre": "Wario Were Get It Together",
+      "pct": 16.9,
+      "texto": "🟠 <b>PRECIO REGULAR</b> · −17%\n<b>Wario Were Get It Together</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$53.990</b> en Falabella 🏪 <i>vende Kaiojuegos</i>\n💡 Apenas 17% bajo la referencia\n   Ahorras $11.000 frente al «antes» que marca la tienda ($64.990)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $53.990 (20 dic, Falabella) · máximo $53.990\n   Historial recién empezando: en 7 días sabré su precio típico\n🔎 Confianza baja: una sola tienda y 1 día de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/151516729/wario-were-get-it-together-switch\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:cf80a10e0d",
         "text": "⚙️ Wario Ware: Move It - Sniper_… · $39.990"
       },
@@ -14,5 +26,5 @@
     }
   ],
   "juego": "Wario",
-  "revision": "2026-12-20T20:21:24Z"
+  "revision": "2026-12-20T22:19:46Z"
 }

@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 28,
+    "Lider": 29,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 453,
+  "fisicos": 455,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-20T20:21:24Z",
+  "revision": "2026-12-20T22:19:46Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -99,7 +99,7 @@
     },
     {
       "juego": "Borderlands",
-      "linea": "🟢 <b>Borderlands</b> — 📦 2 desde $24.990 · 🎮 4 desde US$4.15\n   🟢 Borderlands: Game of the Year Edition −80%",
+      "linea": "🟢 <b>Borderlands</b> — 📦 1 desde $24.990 · 🎮 4 desde US$4.15\n   🟢 Borderlands: Game of the Year Edition −80%",
       "nombres": [
         "borderlands 3 ultimate edition",
         "borderlands game of the year edition",
@@ -168,10 +168,11 @@
     },
     {
       "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.52\n   🟢 Contra Anniversary Collection −60%",
+      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990 · 🎮 2 desde US$5.52\n   🟢 Contra Anniversary Collection −60%",
       "nombres": [
         "contra anniversary collection",
-        "contra operation galuga"
+        "contra operation galuga",
+        "contra rogue corps"
       ],
       "orden": 1,
       "slug": "contra"
@@ -511,7 +512,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 18 desde $29.900\n   🟢 HORIPAD Turbo Wireless for N. - Universe Mario",
+      "linea": "🟢 <b>Mario</b> — 📦 19 desde $29.900\n   🟢 HORIPAD Turbo Wireless for N. - Universe Mario",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -524,6 +525,7 @@
         "mario tennis fever",
         "mario vs donkey kong",
         "new super mario bros u deluxe",
+        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario galaxy 2",
         "super mario party",
@@ -638,9 +640,10 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 3 desde $29.900 · 🎮 3 desde US$5.22\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 4 desde $29.900 · 🎮 3 desde US$5.22\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
+        "mortal kombat 11",
         "mortal kombat legacy kollection"
       ],
       "orden": 1,
@@ -890,8 +893,9 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 4 desde $69.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $54.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
+        "pokemon legends z a",
         "pokemon legends za 2",
         "pokemon scarlet",
         "pokemon violet"
@@ -1215,11 +1219,12 @@
     },
     {
       "juego": "Wario",
-      "linea": "⚪ <b>Wario</b> — 📦 1 desde $39.990",
+      "linea": "🟠 <b>Wario</b> — 📦 2 desde $39.990",
       "nombres": [
-        "wario ware move it sniper cl"
+        "wario ware move it sniper cl",
+        "wario were get it together"
       ],
-      "orden": 4,
+      "orden": 3,
       "slug": "wario"
     },
     {
@@ -1269,7 +1274,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 12 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −33%",
+      "linea": "🟢 <b>Zelda</b> — 📦 13 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −33%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1287,5 +1292,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 600
+  "total": 605
 }
