@@ -964,6 +964,19 @@
     },
     {
       "boton": {
+        "callback_data": "a:95bc412aef",
+        "text": "⚙️ Darkest Dungeon II · US$5.81"
+      },
+      "con_fisico": true,
+      "id": "95bc412aef",
+      "nivel": "compra",
+      "nombre": "Darkest Dungeon II",
+      "pct": 69.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −69%\n<b>Darkest Dungeon II</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$5.81</b> ≈ $5.888 en 🇨🇱 Chile\n   Precio en la tienda: $5.890 CLP\n💡 Oferta de −69% en la eShop\n🏷️ Normal US$18.75 → ahorras US$12.94 · ⏳ termina el 11 ene (en 22 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/darkest-dungeon-ii-switch/\">US$5.81</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/darkest-dungeon-ii-switch/\">US$5.90</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/darkest-dungeon-ii-switch/\">US$6.33</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/darkest-dungeon-ii-switch/\">US$6.87</a>\n   🇨🇴 <a href=\"https://www.nintendo.com/es-co/store/products/darkest-dungeon-ii-switch/\">US$7.68</a>\n   El más caro: 🇺🇸 US$12.39\n📦 Físico: $51.990 en Lider → el digital te ahorra $46.102\n📈 Mínimo US$5.68 (19 nov en 🇧🇷 Brasil)\n   ▇▆▆▆▆▆▇▇█████▇▇▆▆▆▅▄▃▁▁▃  últimos 24 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/darkest-dungeon-ii-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:439dd5143e",
         "text": "⚙️ Little Nightmares II · US$6.84"
       },
@@ -1948,19 +1961,6 @@
     },
     {
       "boton": {
-        "callback_data": "a:5457e4d93d",
-        "text": "⚙️ DYNASTY WARRIORS: ORIGINS S2 · US$41.59"
-      },
-      "con_fisico": false,
-      "id": "5457e4d93d",
-      "nivel": "bueno",
-      "nombre": "DYNASTY WARRIORS: ORIGINS",
-      "pct": 25.0,
-      "texto": "🟡 <b>BUEN PRECIO</b> · −25%\n<b>DYNASTY WARRIORS: ORIGINS</b>\n🕹️ Switch 2 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$41.59</b> ≈ $42.147 en 🇨🇦 Canadá\n   Precio en la tienda: CA$59,99 CAD\n💡 Oferta de −25% en la eShop\n🏷️ Normal US$55.45 → ahorras US$13.86 · ⏳ termina el 5 ene (en 16 días)\n🌎 <b>Por país</b>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/dynasty-warriors-origins-switch-2/\">US$41.59</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/dynasty-warriors-origins-switch-2/\">US$44.95</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/dynasty-warriors-origins-switch-2/\">US$44.99</a>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/dynasty-warriors-origins-switch-2/\">US$51.80</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/dynasty-warriors-origins-switch-2/\">US$52.26</a>\n   El más caro: 🇨🇴 US$63.09\n📈 Mínimo US$41.55 (18 dic en 🇨🇦 Canadá)\n   ████▆▆▆▆▅▄▄▄▄▄▄▃▃▁▁▁  últimos 20 días\n🛒 <a href=\"https://www.nintendo.com/en-ca/store/products/dynasty-warriors-origins-switch-2/\">Ver en la eShop de Canadá</a>",
-      "tipo": "digital"
-    },
-    {
-      "boton": {
         "callback_data": "a:f9bdbbe162",
         "text": "⚙️ DELTARUNE · US$14.92"
       },
@@ -1987,5 +1987,5 @@
     }
   ],
   "juego": "🔍 Otros juegos",
-  "revision": "2026-12-20T09:17:46Z"
+  "revision": "2026-12-20T10:19:19Z"
 }

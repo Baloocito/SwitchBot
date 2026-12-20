@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 20,
+    "Lider": 21,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 442,
+  "fisicos": 441,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-20T09:17:46Z",
+  "revision": "2026-12-20T10:19:19Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -168,11 +168,10 @@
     },
     {
       "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990 · 🎮 2 desde US$5.52\n   🟢 Contra Anniversary Collection −60%",
+      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.52\n   🟢 Contra Anniversary Collection −60%",
       "nombres": [
         "contra anniversary collection",
-        "contra operation galuga",
-        "contra rogue corps"
+        "contra operation galuga"
       ],
       "orden": 1,
       "slug": "contra"
@@ -714,6 +713,7 @@
         "coffee talk",
         "cricket through the ages",
         "crossing souls",
+        "darkest dungeon ii",
         "darwins paradox",
         "dead by daylight",
         "deltarune",
@@ -723,7 +723,6 @@
         "dredge",
         "dynasty warriors 8 xtreme legends definitive edition",
         "dynasty warriors 9 empires",
-        "dynasty warriors origins",
         "epic chef",
         "etrange overlord",
         "fairy tail",
@@ -1268,5 +1267,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 590
+  "total": 589
 }
