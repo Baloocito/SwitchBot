@@ -28,7 +28,7 @@
         }
       ],
       "marca": "HyperX",
-      "min_hist": 39990.0,
+      "min_hist": 29990.0,
       "nombre": "Audífonos Gamers HyperX Cloud Stinger 3",
       "pct": 25.0,
       "precio": 29990.0,
@@ -204,24 +204,6 @@
           "precio": 44990.0,
           "tarjeta": 42990.0,
           "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/17267593/Audifono-Headset-Blackshark-V2-X-Wired-Verde-Razer"
-        }
-      ],
-      "marca": "razer",
-      "min_hist": 44990.0,
-      "nombre": "Audífono Headset Blackshark V2 X Wired Verde",
-      "pct": 0.0,
-      "precio": 44990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/17267593/Audifono-Headset-Blackshark-V2-X-Wired-Verde-Razer"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 44990.0,
-          "tarjeta": 42990.0,
-          "tienda": "Falabella",
           "url": "https://www.falabella.com/falabella-cl/product/17292991/Audifono-Headset-Inalambrico-H848B-Redragon"
         }
       ],
@@ -282,9 +264,9 @@
       "marca": "Logitech G",
       "min_hist": 49990.0,
       "nombre": "Audífonos Gamer Logitech G335 Negro",
-      "pct": 0,
+      "pct": 0.0,
       "precio": 49990.0,
-      "ref_tipo": null,
+      "ref_tipo": "tipico",
       "tienda": "Paris",
       "url": "https://www.paris.cl/audifonos-gamer-logitech-g335-negro-672772999.html"
     },
@@ -551,7 +533,7 @@
         }
       ],
       "bundle": true,
-      "min_hist": null,
+      "min_hist": 159990.0,
       "modelo": "Switch",
       "nombre": "Nintendo Switch Joy-Con Set Skyward Sword Edition",
       "pct": 0,
@@ -630,6 +612,28 @@
     {
       "avisos": [
         {
+          "precio": 599990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-2-142747999.html"
+        },
+        {
+          "precio": 659990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/80872527/consola-nintendo-switch-2-neon-blue-neon-red"
+        }
+      ],
+      "bundle": false,
+      "min_hist": 599990.0,
+      "modelo": "Switch 2",
+      "nombre": "Consola Switch 2 Mkw",
+      "pct": 1.6,
+      "precio": 599990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-142747999.html"
+    },
+    {
+      "avisos": [
+        {
           "precio": 619990.0,
           "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
@@ -643,28 +647,6 @@
       "precio": 619990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 629900.0,
-          "tienda": "TodoJuegos",
-          "url": "https://www.todojuegos.cl/Productos/NS2/Consola-Nintendo-Switch-2/?ref=buscador"
-        },
-        {
-          "precio": 659990.0,
-          "tienda": "Falabella",
-          "url": "https://www.falabella.com/falabella-cl/product/80872527/consola-nintendo-switch-2-neon-blue-neon-red"
-        }
-      ],
-      "bundle": false,
-      "min_hist": 599990.0,
-      "modelo": "Switch 2",
-      "nombre": "Consola Switch 2 Mkw",
-      "pct": -3.3,
-      "precio": 629900.0,
-      "tienda": "TodoJuegos",
-      "url": "https://www.todojuegos.cl/Productos/NS2/Consola-Nintendo-Switch-2/?ref=buscador"
     },
     {
       "avisos": [
@@ -720,7 +702,7 @@
     {
       "avisos": [
         {
-          "precio": 839990.0,
+          "precio": 849990.0,
           "tienda": "Bestmart",
           "url": "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario"
         }
@@ -730,7 +712,7 @@
       "modelo": "Switch 2",
       "nombre": "Consola Nintendo Switch 2 The Legend of Zelda Edición 40 Aniversario",
       "pct": 0,
-      "precio": 839990.0,
+      "precio": 849990.0,
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/consola-nintendo-switch-2-the-legend-of-zelda-edicion-40-aniversario"
     },
@@ -825,12 +807,6 @@
       "avisos": [
         {
           "precio": 79990.0,
-          "tienda": "Bestmart",
-          "titulo": "Tarjeta microSD Express Samsung de 256GB para Nintendo Switch 2",
-          "url": "https://bestmart.cl/products/tarjeta-microsd-express-samsung-de-256gb-para-nintendo-switch-2"
-        },
-        {
-          "precio": 79990.0,
           "tienda": "8 Bits",
           "titulo": "Tarjeta de Memoria Micro SD Express Card 256GB Original Samsung para Nintendo Switch 2",
           "url": "https://8-bits.cl/products/tarjeta-de-memoria-micro-sd-express-card-256gb-original-samsung-para-nintendo-switch-2"
@@ -844,9 +820,9 @@
       "por_gb": 312,
       "precio": 79990.0,
       "ref_tipo": "tipico",
-      "tienda": "Bestmart",
+      "tienda": "8 Bits",
       "tipo": "express",
-      "url": "https://bestmart.cl/products/tarjeta-microsd-express-samsung-de-256gb-para-nintendo-switch-2"
+      "url": "https://8-bits.cl/products/tarjeta-de-memoria-micro-sd-express-card-256gb-original-samsung-para-nintendo-switch-2"
     },
     {
       "avisos": [
@@ -981,7 +957,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-20T01:31:51Z",
+  "revision": "2026-12-20T03:26:40Z",
   "seguimientos": [
     {
       "avisos": [
