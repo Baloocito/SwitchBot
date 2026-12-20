@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 27,
+    "Lider": 28,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 443,
+  "fisicos": 453,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-20T19:08:27Z",
+  "revision": "2026-12-20T20:21:24Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -99,7 +99,7 @@
     },
     {
       "juego": "Borderlands",
-      "linea": "🟢 <b>Borderlands</b> — 📦 1 desde $24.990 · 🎮 4 desde US$4.15\n   🟢 Borderlands: Game of the Year Edition −80%",
+      "linea": "🟢 <b>Borderlands</b> — 📦 2 desde $24.990 · 🎮 4 desde US$4.15\n   🟢 Borderlands: Game of the Year Edition −80%",
       "nombres": [
         "borderlands 3 ultimate edition",
         "borderlands game of the year edition",
@@ -218,7 +218,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "⚪ <b>Dave the Diver</b> — 📦 2 desde $34.990",
+      "linea": "⚪ <b>Dave the Diver</b> — 📦 1 desde $59.900",
       "nombres": [
         "dave the diver"
       ],
@@ -337,7 +337,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990\n   🟢 FINAL FANTASY TACTICS - The Ivalice Chronicles −8%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990\n   🟢 FINAL FANTASY TACTICS - The Ivalice Chronicles −8%",
       "nombres": [
         "crisis core final fantasy vii reunion",
         "final fantasy",
@@ -348,6 +348,7 @@
         "final fantasy vii remake intergrade",
         "final fantasy vii revelation",
         "final fantasy viii remastered",
+        "final fantasy x x 2 hd remaster",
         "final fantasy xii the zodiac age",
         "world of final fantasy maxima"
       ],
@@ -376,15 +377,6 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
-    },
-    {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -425,17 +417,8 @@
       "slug": "hollow-knight"
     },
     {
-      "juego": "Hyrule Warriors",
-      "linea": "🟢 <b>Hyrule Warriors</b> — 📦 1 desde $74.990\n   🟢 Hyrule Warriors: Age of Calamity",
-      "nombres": [
-        "hyrule warriors age of calamity"
-      ],
-      "orden": 1,
-      "slug": "hyrule-warriors"
-    },
-    {
       "juego": "Just Dance",
-      "linea": "🟢 <b>Just Dance</b> — 📦 7 desde $14.900\n   🟢 Just Dance 2017",
+      "linea": "🟢 <b>Just Dance</b> — 📦 7 desde $14.900\n   🟢 Just Dance Decades of Hits Edición limitada −20%",
       "nombres": [
         "just dance 2017",
         "just dance 2021",
@@ -581,7 +564,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 2 desde $34.900 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -589,6 +572,7 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
+        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -704,7 +688,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 150 desde US$1.93\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 159 desde US$1.93\n   🟢 Blasphemous −90%",
       "nombres": [
         "a memoir blue",
         "ace attorney anthology",
@@ -730,6 +714,7 @@
         "coffee talk",
         "cricket through the ages",
         "crossing souls",
+        "crown trick",
         "darkest dungeon",
         "darkest dungeon ii",
         "darwins paradox",
@@ -746,6 +731,7 @@
         "fairy tail",
         "fairy tail 2",
         "fatal frame ii crimson butterfly remake",
+        "fatal frame maiden of black water",
         "fatal frame mask of the lunar eclipse",
         "ghost trick phantom detective",
         "going under",
@@ -753,6 +739,7 @@
         "gorogoa",
         "gradius origins",
         "guilty gear strive nintendo switch edition",
+        "heavenly bodies",
         "hindsight",
         "how to steal your best friends girlfriend on halloween",
         "human fall flat",
@@ -775,6 +762,7 @@
         "maquette",
         "mega man cyber wave pack",
         "minit",
+        "monster sanctuary",
         "moonlighter",
         "mosaic",
         "mother russia bleeds",
@@ -801,7 +789,9 @@
         "pac man museum",
         "pepper grinder",
         "pga tour 2k25",
+        "planet alpha",
         "plateup",
+        "raging justice",
         "red dead redemption",
         "red dead redemption nintendo switch 2 edition",
         "reigns game of thrones",
@@ -813,8 +803,10 @@
         "sayonara wild hearts",
         "sayonara wild hearts lorelei and the laser eyes bundle",
         "sayonara wild hearts nintendo switch 2 edition",
+        "sheltered",
         "slime rancher plortable edition",
         "solar ash",
+        "spiritfall",
         "star renegades",
         "star wars outlaws gold edition",
         "starseeker astroneer expeditions",
@@ -824,6 +816,7 @@
         "stray",
         "super bomberman r 2",
         "super crazy rhythm castle",
+        "super magbot",
         "survival kids",
         "teenage mutant ninja turtles the cowabunga collection",
         "telling lies",
@@ -887,9 +880,8 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 4 desde $52.990\n   🟢 Pikmin 4",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4",
       "nombres": [
-        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1205,7 +1197,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990\n   🟢 TRIANGLE STRATEGY",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990\n   🟢 TRIANGLE STRATEGY",
       "nombres": [
         "triangle strategy"
       ],
@@ -1295,5 +1287,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 593
+  "total": 600
 }
