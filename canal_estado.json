@@ -1,7 +1,7 @@
 {
   "alarmas": {
     "datos_viejos": "2026-10-20T05:05:34.013783-03:00",
-    "tiendas": "2026-12-21|['Lider (39)']"
+    "tiendas": "2026-12-21|['Lider (40)']"
   },
   "cola": {},
   "dias": {
@@ -156,19 +156,14 @@
     },
     "2026-12-21": {
       "bombazos": 2,
-      "posts": 3,
+      "posts": 4,
       "slots": [
-        "top"
+        "top",
+        "pack"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-22T12:05-03:00",
-      "ids": [],
-      "message_id": 232,
-      "slot": "semanal"
-    },
     {
       "fecha": "2026-11-22T13:35-03:00",
       "ids": [],
@@ -1884,6 +1879,17 @@
       ],
       "message_id": 437,
       "slot": "bombazo"
+    },
+    {
+      "fecha": "2026-12-21T13:35-03:00",
+      "ids": [
+        "68949691fc",
+        "6a4ac9a278",
+        "3e8bac90f8",
+        "3c3f02b9f4"
+      ],
+      "message_id": 438,
+      "slot": "pack"
     }
   ],
   "publicados": {
@@ -2142,9 +2148,19 @@
       "precio": 17890,
       "slot": "pack"
     },
+    "3c3f02b9f4": {
+      "fecha": "2026-12-21",
+      "precio": 2980,
+      "slot": "pack"
+    },
     "3dc0255212": {
       "fecha": "2026-12-04",
       "precio": 16630,
+      "slot": "pack"
+    },
+    "3e8bac90f8": {
+      "fecha": "2026-12-21",
+      "precio": 2980,
       "slot": "pack"
     },
     "4052f2bd16": {
@@ -2358,9 +2374,9 @@
       "slot": "top"
     },
     "68949691fc": {
-      "fecha": "2026-12-14",
+      "fecha": "2026-12-21",
       "precio": 1990,
-      "slot": "top"
+      "slot": "pack"
     },
     "68ac8f6f0c": {
       "fecha": "2026-12-13",
@@ -2376,6 +2392,11 @@
       "fecha": "2026-12-18",
       "precio": 9820,
       "slot": "top"
+    },
+    "6a4ac9a278": {
+      "fecha": "2026-12-21",
+      "precio": 2980,
+      "slot": "pack"
     },
     "6ace80e616": {
       "fecha": "2026-12-03",
@@ -3450,5 +3471,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-21T10:35:56.780505-03:00"
+  "ultimo_post": "2026-12-21T13:35:38.398771-03:00"
 }
