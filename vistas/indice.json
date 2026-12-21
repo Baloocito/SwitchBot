@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 31,
+    "Lider": 32,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 461,
+  "fisicos": 464,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-21T02:39:44Z",
+  "revision": "2026-12-21T04:29:58Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -80,7 +80,7 @@
     },
     {
       "juego": "Batman",
-      "linea": "🟢 <b>Batman</b> — 🎮 1 desde US$31.70\n   🟢 LEGO Batman: Legacy of the Dark Knight −40%",
+      "linea": "🟢 <b>Batman</b> — 📦 1 desde $69.900 · 🎮 1 desde US$31.70\n   🟢 LEGO Batman: Legacy of the Dark Knight −40%",
       "nombres": [
         "lego batman legacy of the dark knight"
       ],
@@ -99,7 +99,7 @@
     },
     {
       "juego": "Borderlands",
-      "linea": "🟢 <b>Borderlands</b> — 📦 2 desde $24.990 · 🎮 4 desde US$4.16\n   🟢 Borderlands: Game of the Year Edition −80%",
+      "linea": "🟢 <b>Borderlands</b> — 📦 1 desde $24.990 · 🎮 4 desde US$4.16\n   🟢 Borderlands: Game of the Year Edition −80%",
       "nombres": [
         "borderlands 3 ultimate edition",
         "borderlands game of the year edition",
@@ -168,10 +168,11 @@
     },
     {
       "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.51\n   🟢 Contra Anniversary Collection −60%",
+      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990 · 🎮 2 desde US$5.51\n   🟢 Contra Anniversary Collection −60%",
       "nombres": [
         "contra anniversary collection",
-        "contra operation galuga"
+        "contra operation galuga",
+        "contra rogue corps"
       ],
       "orden": 1,
       "slug": "contra"
@@ -562,11 +563,11 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.900",
+      "linea": "🟠 <b>Mario Kart World</b> — 📦 1 desde $72.990",
       "nombres": [
         "mario kart world"
       ],
-      "orden": 4,
+      "orden": 3,
       "slug": "mario-kart-world"
     },
     {
@@ -714,10 +715,11 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 164 desde US$1.94\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 165 desde US$1.94\n   🟢 Blasphemous −90%",
       "nombres": [
         "a memoir blue",
         "ace attorney anthology",
+        "achilles bundle legends untold survivor",
         "arcade classics anniversary collection",
         "ashen",
         "batora lost haven",
@@ -1059,10 +1061,9 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $29.990\n   🟢 SONIC FORCES",
+      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $29.990\n   🟢 SONIC FORCES",
       "nombres": [
         "sonic classic collection",
-        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers definitive edition",
         "sonic modern collection",
@@ -1322,5 +1323,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 614
+  "total": 615
 }
