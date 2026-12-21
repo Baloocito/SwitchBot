@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 33,
+    "Lider": 34,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 461,
+  "fisicos": 449,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-21T06:29:56Z",
+  "revision": "2026-12-21T08:29:58Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -228,11 +228,11 @@
     },
     {
       "juego": "Dead Cells",
-      "linea": "🟢 <b>Dead Cells</b> — 📦 1 desde $34.990 · 🎮 1 desde US$8.80\n   🟢 Dead Cells −50%",
+      "linea": "⚪ <b>Dead Cells</b> — 📦 1 desde $34.990",
       "nombres": [
         "dead cells"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "dead-cells"
     },
     {
@@ -462,7 +462,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
@@ -471,6 +471,7 @@
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
+        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -520,12 +521,13 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 17 desde $29.900\n   🟢 HORIPAD Turbo Wireless for N. - Universe Mario",
+      "linea": "🟢 <b>Mario</b> — 📦 18 desde $29.900\n   🟢 HORIPAD Turbo Wireless for N. - Universe Mario",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
         "mario kart 8 deluxe",
         "mario luigi brothership",
+        "mario party superstars",
         "mario rabbids kingdom battle",
         "mario rabbids sparks of hope",
         "mario tennis aces",
@@ -696,7 +698,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 165 desde US$1.94\n   🟢 Blasphemous −90%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 149 desde US$1.94\n   🟢 Blasphemous −90%",
       "nombres": [
         "a memoir blue",
         "ace attorney anthology",
@@ -721,8 +723,6 @@
         "castlevania collections bundle",
         "cocoon",
         "coffee talk",
-        "cricket through the ages",
-        "crossing souls",
         "crown trick",
         "darkest dungeon",
         "darkest dungeon ii",
@@ -753,30 +753,22 @@
         "how to steal your best friends girlfriend on halloween",
         "human fall flat",
         "i am dead",
-        "i hate running backwards",
         "if found",
         "into the breach",
-        "karmazoo",
         "kentucky route zero tv edition",
         "killer frequency",
         "king of seas",
         "kingdom two crowns",
         "last stop",
-        "little nightmares complete edition",
-        "little nightmares enhanced edition complete edition",
-        "little nightmares ii",
-        "little nightmares ii enhanced edition",
         "lorelei and the laser eyes",
         "lorelei and the laser eyes nintendo switch 2 edition",
         "maquette",
         "mega man cyber wave pack",
         "metro 2033 redux",
         "metro last light redux",
-        "minit",
         "monster sanctuary",
         "moonlighter",
         "mosaic",
-        "mother russia bleeds",
         "moving out 2",
         "moving out moving out 2 bundle",
         "mundaun",
@@ -785,27 +777,21 @@
         "nba 2k27",
         "neo the world ends with you",
         "neon white",
-        "ni no kuni ii revenant kingdom princes edition",
         "night call",
         "ninja five o",
         "ninja gaiden master collection",
         "ninja gaiden master collection deluxe edition",
-        "not a hero super snazzy edition",
-        "olija",
         "olliolli world",
         "onimusha 2 samurais destiny",
         "onimusha warlords",
         "open roads",
         "outer wilds",
-        "pac man museum",
-        "pepper grinder",
         "pga tour 2k25",
         "planet alpha",
         "plateup",
         "raging justice",
         "red dead redemption",
         "red dead redemption nintendo switch 2 edition",
-        "reigns game of thrones",
         "risk of rain 2",
         "ritual of raven",
         "rogue heroes ruins of tasos",
@@ -1092,7 +1078,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $14.900 · 🎮 11 desde US$4.05\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $14.900 · 🎮 11 desde US$4.05\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1101,6 +1087,7 @@
         "star wars dark forces remaster",
         "star wars episode i jedi power battles",
         "star wars episode i racer",
+        "star wars heritage pack",
         "star wars jedi knight jedi academy",
         "star wars knights of the old republic",
         "star wars knights of the old republic ii the sith lords",
@@ -1150,7 +1137,7 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $62.990",
+      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $59.990",
       "nombres": [
         "super smash bros ultimate"
       ],
@@ -1197,7 +1184,7 @@
     },
     {
       "juego": "Trails / Kiseki",
-      "linea": "🟢 <b>Trails / Kiseki</b> — 📦 8 desde $59.900\n   🟢 Legend of Heroes Trails to Azure Deluxe Ed - Sniper",
+      "linea": "🟢 <b>Trails / Kiseki</b> — 📦 8 desde $59.900 · 🎮 4 desde US$24.88\n   🟢 Trails in the Sky 1st Chapter −50%",
       "nombres": [
         "legend of heroes trails beyond horizon deluxe eu",
         "legend of heroes trails of cold steel iii sniper",
@@ -1205,7 +1192,10 @@
         "the legend of heroes trails from zero trails to azure deluxe edition",
         "the legend of heroes trails to azure",
         "the legend of nayuta boundless trails deluxe ed sniper",
-        "trails in the sky 1st chapter"
+        "trails in the sky 1st chapter",
+        "trails in the sky 1st chapter nintendo switch 2 edition",
+        "trails in the sky 2nd chapter",
+        "trails in the sky 2nd chapter nintendo switch 2 edition"
       ],
       "orden": 1,
       "slug": "trails-kiseki"
@@ -1303,5 +1293,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 608
+  "total": 598
 }
