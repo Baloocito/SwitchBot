@@ -28,6 +28,32 @@
     },
     {
       "boton": {
+        "callback_data": "a:7a5fdbc5e4",
+        "text": "⚙️ Shantae · US$4.07"
+      },
+      "con_fisico": true,
+      "id": "7a5fdbc5e4",
+      "nivel": "compra",
+      "nombre": "Shantae",
+      "pct": 50.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −50%\n<b>Shantae</b>\n🕹️ Switch 1 · 🎮 Digital (eShop)\n💰 <b>US$4.07</b> ≈ $4.130 en 🇨🇱 Chile\n   Precio en la tienda: $4.129 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$8.14 → ahorras US$4.07 · ⏳ termina el 4 ene (en 14 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/shantae-switch/\">US$4.07</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/shantae-switch/\">US$4.49</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/shantae-switch/\">US$4.61</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/shantae-switch/\">US$4.99</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/shantae-switch/\">US$5.10</a>\n   El más caro: 🇨🇴 US$5.48\n📦 Físico: $133.990 en Lider → el digital te ahorra $129.860\n📈 Mínimo US$4.07 (21 dic en 🇨🇱 Chile)\n   █████████████████████████████▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/shantae-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
+        "callback_data": "a:0d9a1be2e6",
+        "text": "⚙️ Shantae: Risky's Revenge - Di… · US$4.25"
+      },
+      "con_fisico": false,
+      "id": "0d9a1be2e6",
+      "nivel": "compra",
+      "nombre": "Shantae: Risky's Revenge - Director's Cut",
+      "pct": 49.9,
+      "texto": "🟢 <b>COMPRA YA</b> · −50%\n<b>Shantae: Risky's Revenge - Director's Cut</b>\n🕹️ Switch 1 · 🎮 Digital (eShop)\n💰 <b>US$4.25</b> ≈ $4.313 en 🇨🇱 Chile\n   Precio en la tienda: $4.309 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$8.49 → ahorras US$4.24 · ⏳ termina el 4 ene (en 14 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/shantae-riskys-revenge-directors-cut-switch/\">US$4.25</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/shantae-riskys-revenge-directors-cut-switch/\">US$4.36</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/shantae-riskys-revenge-directors-cut-switch/\">US$4.50</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/shantae-riskys-revenge-directors-cut-switch/\">US$4.82</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/shantae-riskys-revenge-directors-cut-switch/\">US$4.99</a>\n   El más caro: 🇨🇴 US$5.64\n📈 Mínimo US$4.25 (21 dic en 🇨🇱 Chile)\n   █████████████████████████████▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/shantae-riskys-revenge-directors-cut-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:3231681d33",
         "text": "⚙️ Shantae: Half- Genie Hero Ult… · $44.990"
       },
@@ -52,5 +78,5 @@
     }
   ],
   "juego": "Shantae",
-  "revision": "2026-12-21T16:29:58Z"
+  "revision": "2026-12-21T18:30:18Z"
 }

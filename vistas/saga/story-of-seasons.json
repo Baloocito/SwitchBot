@@ -2,6 +2,19 @@
   "items": [
     {
       "boton": {
+        "callback_data": "a:b3895f14f1",
+        "text": "⚙️ DORAEMON STORY OF SEASONS: Fr… · US$11.82"
+      },
+      "con_fisico": false,
+      "id": "b3895f14f1",
+      "nivel": "compra",
+      "nombre": "DORAEMON STORY OF SEASONS: Friends of the Great Kingdom",
+      "pct": 70.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −70%\n<b>DORAEMON STORY OF SEASONS: Friends of the Great Kingdom</b>\n🕹️ Switch 1 · 🎮 Digital (eShop)\n💰 <b>US$11.82</b> ≈ $11.995 en 🇨🇱 Chile\n   Precio en la tienda: $11.999 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$39.41 → ahorras US$27.59 · ⏳ termina el 4 ene (en 14 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/doraemon-story-of-seasons-friends-of-the-great-kingdom-switch/\">US$11.82</a> ← el más barato\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/doraemon-story-of-seasons-friends-of-the-great-kingdom-switch/\">US$12.38</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/doraemon-story-of-seasons-friends-of-the-great-kingdom-switch/\">US$13.63</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/doraemon-story-of-seasons-friends-of-the-great-kingdom-switch/\">US$13.94</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/doraemon-story-of-seasons-friends-of-the-great-kingdom-switch/\">US$14.00</a>\n   El más caro: 🇨🇴 US$16.12\n📈 Mínimo US$11.82 (21 dic en 🇨🇱 Chile)\n   █████████████████████████████▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/doraemon-story-of-seasons-friends-of-the-great-kingdom-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:d50c33c1dc",
         "text": "⚙️ Harvest Moon: Mad Dash · $29.990"
       },
@@ -146,5 +159,5 @@
     }
   ],
   "juego": "Story of Seasons",
-  "revision": "2026-12-21T16:29:58Z"
+  "revision": "2026-12-21T18:30:18Z"
 }

@@ -15,6 +15,32 @@
     },
     {
       "boton": {
+        "callback_data": "a:52c3ee4906",
+        "text": "⚙️ MARVEL Cosmic Invasion · US$16.45"
+      },
+      "con_fisico": false,
+      "id": "52c3ee4906",
+      "nivel": "compra",
+      "nombre": "MARVEL Cosmic Invasion",
+      "pct": 40.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −40%\n<b>MARVEL Cosmic Invasion</b>\n🕹️ Switch 1 · 🎮 Digital (eShop)\n💰 <b>US$16.45</b> ≈ $16.694 en 🇲🇽 México\n   Precio en la tienda: MX$330,60 MXN\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$27.42 → ahorras US$10.97 · ⏳ termina el 4 ene (en 14 días)\n🌎 <b>Por país</b>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/marvel-cosmic-invasion-switch/\">US$16.45</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/marvel-cosmic-invasion-switch/\">US$16.64</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/marvel-cosmic-invasion-switch/\">US$16.96</a>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/marvel-cosmic-invasion-switch/\">US$16.96</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/marvel-cosmic-invasion-switch/\">US$17.97</a>\n   El más caro: 🇨🇴 US$20.19\n📈 Mínimo US$16.45 (21 dic en 🇲🇽 México)\n   ▇▇▇██████████████████████████▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-mx/store/products/marvel-cosmic-invasion-switch/\">Ver en la eShop de México</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
+        "callback_data": "a:fcbb1ecedb",
+        "text": "⚙️ MARVEL Cosmic Invasion S2 · US$16.45"
+      },
+      "con_fisico": true,
+      "id": "fcbb1ecedb",
+      "nivel": "compra",
+      "nombre": "MARVEL Cosmic Invasion",
+      "pct": 40.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −40%\n<b>MARVEL Cosmic Invasion</b>\n🕹️ Switch 2 · 🎮 Digital (eShop)\n💰 <b>US$16.45</b> ≈ $16.694 en 🇲🇽 México\n   Precio en la tienda: MX$330,60 MXN\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$27.42 → ahorras US$10.97 · ⏳ termina el 4 ene (en 14 días)\n🌎 <b>Por país</b>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/marvel-cosmic-invasion-switch-2/\">US$16.45</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/marvel-cosmic-invasion-switch-2/\">US$16.64</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/marvel-cosmic-invasion-switch-2/\">US$16.96</a>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/marvel-cosmic-invasion-switch-2/\">US$16.96</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/marvel-cosmic-invasion-switch-2/\">US$17.97</a>\n   El más caro: 🇨🇴 US$20.19\n📦 Físico: $93.990 en Lider → el digital te ahorra $77.296\n📈 Mínimo US$16.45 (21 dic en 🇲🇽 México)\n   ▇▇▇██████████████████████████▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-mx/store/products/marvel-cosmic-invasion-switch-2/\">Ver en la eShop de México</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:c8ed343ac3",
         "text": "⚙️ LEGO Marvel Super Heroes · $19.900"
       },
@@ -39,5 +65,5 @@
     }
   ],
   "juego": "Marvel",
-  "revision": "2026-12-21T16:29:58Z"
+  "revision": "2026-12-21T18:30:18Z"
 }
