@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 54,
+    "Lider": 55,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 831,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-22T14:21:16Z",
+  "revision": "2026-12-22T16:20:50Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -1369,6 +1369,15 @@
       "slug": "splatoon"
     },
     {
+      "juego": "Split Fiction / It Takes Two",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $49.900",
+      "nombres": [
+        "it takes two"
+      ],
+      "orden": 4,
+      "slug": "split-fiction-it-takes-two"
+    },
+    {
       "juego": "Star Fox",
       "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $69.690",
       "nombres": [
@@ -1610,5 +1619,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 977
+  "total": 978
 }
