@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 58,
+    "Lider": 59,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 836,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-22T21:21:02Z",
+  "revision": "2026-12-22T23:21:42Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -567,7 +567,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 15 desde $29.900 · 🎮 1 desde US$7.64\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 14 desde $29.900 · 🎮 1 desde US$7.64\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -580,7 +580,6 @@
         "mario vs donkey kong",
         "new super mario bros u deluxe",
         "super mario bros wonder",
-        "super mario galaxy 2",
         "super mario party",
         "super mario party jamboree",
         "super mario party jamboree jamboree tv"
@@ -1345,9 +1344,10 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 5 desde $29.990 · 🎮 8 desde US$6.70\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $29.990 · 🎮 8 desde US$6.70\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
+        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1471,7 +1471,7 @@
     },
     {
       "juego": "Switch Sports",
-      "linea": "🟢 <b>Switch Sports</b> — 📦 6 desde $14.990\n   🟢 EA SPORTS FC26 −66%",
+      "linea": "🟢 <b>Switch Sports</b> — 📦 7 desde $14.990\n   🟢 EA SPORTS FC26 −66%",
       "nombres": [
         "ea sports fc26",
         "instant sports tennis sniper",
@@ -1604,7 +1604,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 13 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −33%",
+      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −33%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1615,6 +1615,7 @@
         "the legend of zelda 40th anniversary edition bundle tomodachi life game card",
         "the legend of zelda breath of the wild",
         "the legend of zelda echoes of wisdom",
+        "the legend of zelda links awakening",
         "the legend of zelda ocarina of time",
         "the legend of zelda tears of the kingdom"
       ],
@@ -1622,5 +1623,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 984
+  "total": 986
 }
