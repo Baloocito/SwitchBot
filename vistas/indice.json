@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 56,
+    "Lider": 57,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 838,
+  "fisicos": 835,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-22T18:21:59Z",
+  "revision": "2026-12-22T20:19:34Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -100,7 +100,7 @@
     },
     {
       "juego": "Borderlands",
-      "linea": "🟢 <b>Borderlands</b> — 📦 2 desde $24.990 · 🎮 4 desde US$4.16\n   🟢 Borderlands: Game of the Year Edition −80%",
+      "linea": "🟢 <b>Borderlands</b> — 📦 1 desde $24.990 · 🎮 4 desde US$4.16\n   🟢 Borderlands: Game of the Year Edition −80%",
       "nombres": [
         "borderlands 3 ultimate edition",
         "borderlands game of the year edition",
@@ -516,7 +516,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
@@ -525,7 +525,6 @@
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
-        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -769,7 +768,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 402 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 403 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a memoir blue",
@@ -1130,6 +1129,7 @@
         "undertale",
         "uno",
         "unpacking",
+        "untitled goose game",
         "valkyria chronicles",
         "vampire survivors",
         "vampyr",
@@ -1310,7 +1310,7 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 3 desde US$4.25\n   🟢 Shantae: Risky's Revenge - Director's Cut −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 3 desde US$4.25\n   🟢 Shantae: Risky's Revenge - Director's Cut −50%",
       "nombres": [
         "shantae half genie hero",
         "shantae half genie hero ultimate edition",
@@ -1382,7 +1382,7 @@
     },
     {
       "juego": "Split Fiction / It Takes Two",
-      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 2 desde $44.990",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $44.990",
       "nombres": [
         "it takes two"
       ],
@@ -1400,7 +1400,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $14.900 · 🎮 14 desde US$4.05\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $14.900 · 🎮 14 desde US$4.05\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1409,7 +1409,6 @@
         "star wars dark forces remaster",
         "star wars episode i jedi power battles",
         "star wars episode i racer",
-        "star wars heritage pack",
         "star wars jedi knight jedi academy",
         "star wars knights of the old republic",
         "star wars knights of the old republic ii the sith lords",
@@ -1539,7 +1538,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990 · 🎮 1 desde US$21.08\n   🟢 TRIANGLE STRATEGY −60%",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990 · 🎮 1 desde US$21.08\n   🟢 TRIANGLE STRATEGY −60%",
       "nombres": [
         "triangle strategy"
       ],
@@ -1554,15 +1553,6 @@
       ],
       "orden": 4,
       "slug": "unicorn-overlord"
-    },
-    {
-      "juego": "Wario",
-      "linea": "⚪ <b>Wario</b> — 📦 1 desde $53.990",
-      "nombres": [
-        "wario were get it together"
-      ],
-      "orden": 4,
-      "slug": "wario"
     },
     {
       "juego": "Xenoblade",
@@ -1631,5 +1621,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 989
+  "total": 983
 }

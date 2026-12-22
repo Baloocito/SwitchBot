@@ -2636,7 +2636,7 @@
       "orden": 1,
       "pct": 70.0,
       "precio_usd": 4.3,
-      "texto": "🟢 <b>COMPRA YA</b> · −70%\n<b>Human: Fall Flat</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$4.30</b> ≈ $4.355 en 🇨🇱 Chile\n   Precio en la tienda: $4.350 CLP\n💡 Oferta de −70% en la eShop\n🏷️ Normal US$14.32 → ahorras US$10.02 · ⏳ termina el 6 ene (en 15 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/human-fall-flat-switch/\">US$4.30</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/human-fall-flat-switch/\">US$5.21</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/human-fall-flat-switch/\">US$5.26</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/human-fall-flat-switch/\">US$5.29</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/human-fall-flat-switch/\">US$5.99</a>\n   El más caro: 🇨🇴 US$6.09\n📦 Físico: $42.990 en Paris → el digital te ahorra $38.635\n📈 Mínimo US$4.27 (17 dic en 🇨🇱 Chile)\n   ▇▆▇▇▇▇▇█▇▇▆▅▅▆▇▁▂▂▂▂▂  últimos 21 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/human-fall-flat-switch/\">Ver en la eShop de Chile</a>",
+      "texto": "🟢 <b>COMPRA YA</b> · −70%\n<b>Human: Fall Flat</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$4.30</b> ≈ $4.355 en 🇨🇱 Chile\n   Precio en la tienda: $4.350 CLP\n💡 Oferta de −70% en la eShop\n🏷️ Normal US$14.32 → ahorras US$10.02 · ⏳ termina el 6 ene (en 15 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/human-fall-flat-switch/\">US$4.30</a> ← el más barato\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/human-fall-flat-switch/\">US$5.21</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/human-fall-flat-switch/\">US$5.26</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/human-fall-flat-switch/\">US$5.29</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/human-fall-flat-switch/\">US$5.99</a>\n   El más caro: 🇨🇴 US$6.09\n📦 Físico: $41.990 en Falabella → el digital te ahorra $37.635\n📈 Mínimo US$4.27 (17 dic en 🇨🇱 Chile)\n   ▇▆▇▇▇▇▇█▇▇▆▅▅▆▇▁▂▂▂▂▂  últimos 21 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/human-fall-flat-switch/\">Ver en la eShop de Chile</a>",
       "tipo": "digital"
     },
     {
@@ -4154,6 +4154,22 @@
       "pct": 60.0,
       "precio_usd": 5.53,
       "texto": "🟢 <b>COMPRA YA</b> · −60%\n<b>COCOON</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$5.53</b> ≈ $5.601 en 🇨🇱 Chile\n   Precio en la tienda: $5.600 CLP\n💡 Oferta de −60% en la eShop\n🏷️ Normal US$13.82 → ahorras US$8.29 · ⏳ termina el 10 ene (en 19 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/cocoon-switch/\">US$5.53</a> ← el más barato\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/cocoon-switch/\">US$7.01</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/cocoon-switch/\">US$7.05</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/cocoon-switch/\">US$8.06</a>\n   🇨🇴 <a href=\"https://www.nintendo.com/es-co/store/products/cocoon-switch/\">US$8.18</a>\n   El más caro: 🇺🇸 US$9.99\n📈 Mínimo US$5.52 (20 dic en 🇨🇱 Chile)\n   ██▇▅▅▅▅▄▅▁▁▁▁  últimos 13 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/cocoon-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
+        "callback_data": "a:d761477e44",
+        "text": "⚙️ Untitled Goose Game · US$5.01"
+      },
+      "con_fisico": true,
+      "id": "d761477e44",
+      "juego": "🔍 Otros juegos",
+      "nivel": "compra",
+      "nombre": "Untitled Goose Game",
+      "orden": 1,
+      "pct": 60.0,
+      "precio_usd": 5.01,
+      "texto": "🟢 <b>COMPRA YA</b> · −60%\n<b>Untitled Goose Game</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$5.01</b> ≈ $5.074 en 🇨🇱 Chile\n   Precio en la tienda: $5.069 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$12.51 → ahorras US$7.50 · ⏳ termina el 13 ene (en 22 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/untitled-goose-game-switch/\">US$5.01</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/untitled-goose-game-switch/\">US$5.21</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/untitled-goose-game-switch/\">US$7.22</a>\n   🇨🇴 <a href=\"https://www.nintendo.com/es-co/store/products/untitled-goose-game-switch/\">US$7.45</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/untitled-goose-game-switch/\">US$7.60</a>\n   El más caro: 🇺🇸 US$7.99\n📦 Físico: $39.990 en 8 Bits → el digital te ahorra $34.916\n📈 Mínimo US$5.01 (22 dic en 🇨🇱 Chile)\n   ▇▇█████▇▇▆▅▅▄▄▄▁▁▁▁  últimos 19 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/untitled-goose-game-switch/\">Ver en la eShop de Chile</a>",
       "tipo": "digital"
     },
     {
@@ -8789,7 +8805,7 @@
       "orden": 1,
       "pct": 40.0,
       "precio_usd": 28.03,
-      "texto": "🟢 <b>COMPRA YA</b> · −40%\n<b>Illusion of Itehari</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$28.03</b> ≈ $28.388 en 🇲🇽 México\n   Precio en la tienda: MX$559,62 MXN\n💡 Oferta de −40% en la eShop\n🏷️ Normal US$46.71 → ahorras US$18.68 · ⏳ termina el 4 ene (en 13 días)\n🌎 <b>Por país</b>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/illusion-of-itehari-switch/\">US$28.03</a> ← el más barato\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/illusion-of-itehari-switch/\">US$28.21</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/illusion-of-itehari-switch/\">US$28.46</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/illusion-of-itehari-switch/\">US$29.42</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/illusion-of-itehari-switch/\">US$29.99</a>\n   El más caro: 🇵🇪 US$36.00\n📦 Físico: $69.990 en Sniper → el digital te ahorra $41.602\n📈 Mínimo US$27.85 (21 dic en 🇲🇽 México)\n   ██████▇▇▇▁▂  últimos 11 días\n🛒 <a href=\"https://www.nintendo.com/es-mx/store/products/illusion-of-itehari-switch/\">Ver en la eShop de México</a>",
+      "texto": "🟢 <b>COMPRA YA</b> · −40%\n<b>Illusion of Itehari</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$28.03</b> ≈ $28.388 en 🇲🇽 México\n   Precio en la tienda: MX$559,62 MXN\n💡 Oferta de −40% en la eShop\n🏷️ Normal US$46.71 → ahorras US$18.68 · ⏳ termina el 4 ene (en 13 días)\n🌎 <b>Por país</b>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/illusion-of-itehari-switch/\">US$28.03</a> ← el más barato\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/illusion-of-itehari-switch/\">US$28.21</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/illusion-of-itehari-switch/\">US$28.46</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/illusion-of-itehari-switch/\">US$29.42</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/illusion-of-itehari-switch/\">US$29.99</a>\n   El más caro: 🇵🇪 US$36.00\n📦 Físico: $69.990 en Falabella → el digital te ahorra $41.602\n📈 Mínimo US$27.85 (21 dic en 🇲🇽 México)\n   ██████▇▇▇▁▂  últimos 11 días\n🛒 <a href=\"https://www.nintendo.com/es-mx/store/products/illusion-of-itehari-switch/\">Ver en la eShop de México</a>",
       "tipo": "digital"
     },
     {
@@ -9527,7 +9543,7 @@
       "orden": 1,
       "pct": 12.5,
       "precio": 32990.0,
-      "texto": "🟢 <b>COMPRA YA</b> · −12%\n<b>CONTRA: ROGUE CORPS</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$32.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n   Ahorras $4.730 frente a su precio típico ($37.720)\n🏬 <b>Comparación (3 tiendas)</b>\n   🥇 <a href=\"https://sniper.cl/products/contra-rogue-corps-juego-fisico-nintendo-switch-sniper-1\">$32.990 Sniper</a>\n   🥈 <a href=\"https://www.paris.cl/contra-rogue-corps-juego-fisico-nintendo-switch-sniper-MKLK5I0511.html\">$37.720 Paris</a> 🏪 SNIPERCL (+$4.730)\n   🥉 <a href=\"https://www.falabella.com/falabella-cl/product/148486358/Contra-Rogue-Corps-Juego-Fisico-Nintendo-Switch-Sniper\">$37.990 Falabella</a> 🏪 Sniper (+$5.000)\n📈 Mínimo $32.990 (20 nov, Sniper) · típico $37.720 · máximo $37.720\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$10.84 ≈ $10.978 en 🇨🇦 Canadá (−70%)\n   ➜ El digital es $22.012 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($32.990): el descuento no es real\n🔎 Confianza alta: 3 tiendas y 70 días de historial\n🛒 <a href=\"https://sniper.cl/products/contra-rogue-corps-juego-fisico-nintendo-switch-sniper-1\">Ir a comprar en Sniper</a>",
+      "texto": "🟢 <b>COMPRA YA</b> · −12%\n<b>CONTRA: ROGUE CORPS</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$32.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n   Ahorras $4.730 frente a su precio típico ($37.720)\n🏬 <b>Comparación (3 tiendas)</b>\n   🥇 <a href=\"https://sniper.cl/products/contra-rogue-corps-juego-fisico-nintendo-switch-sniper-1\">$32.990 Sniper</a>\n   🥈 <a href=\"https://www.paris.cl/contra-rogue-corps-juego-fisico-nintendo-switch-sniper-MKLK5I0511.html\">$37.720 Paris</a> 🏪 SNIPERCL (+$4.730)\n   🥉 <a href=\"https://www.falabella.com/falabella-cl/product/112713607/Contra-Rogue-Corps-Switch-Fisico-Sniper\">$37.990 Falabella</a> 🏪 Sniper (+$5.000)\n📈 Mínimo $32.990 (20 nov, Sniper) · típico $37.720 · máximo $37.720\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$10.84 ≈ $10.978 en 🇨🇦 Canadá (−70%)\n   ➜ El digital es $22.012 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($32.990): el descuento no es real\n🔎 Confianza alta: 3 tiendas y 70 días de historial\n🛒 <a href=\"https://sniper.cl/products/contra-rogue-corps-juego-fisico-nintendo-switch-sniper-1\">Ir a comprar en Sniper</a>",
       "tipo": "fisico"
     },
     {
@@ -9907,21 +9923,6 @@
     },
     {
       "boton": {
-        "callback_data": "a:29954a10f6",
-        "text": "⚙️ Borderlands 3 Ultimate Edition · $34.990"
-      },
-      "id": "29954a10f6",
-      "juego": "Borderlands",
-      "nivel": "compra",
-      "nombre": "Borderlands 3 Ultimate Edition",
-      "orden": 1,
-      "pct": 0,
-      "precio": 34990.0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>Borderlands 3 Ultimate Edition</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$34.990</b> en 8 Bits\n💡 Es el precio más bajo que he visto\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $34.990 (14 oct, 8 Bits) · típico $34.990 · máximo $34.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$14.51 ≈ $14.695 en 🇨🇱 Chile (−70%)\n   ➜ El digital es $20.295 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($34.990): el descuento no es real\n🔎 Confianza media: 1 tienda y 70 días de historial\n🛒 <a href=\"https://8-bits.cl/products/borderlands-3-ultimate-edition-nsw\">Ir a comprar en 8 Bits</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
         "callback_data": "a:92e54aaa2b",
         "text": "⚙️ Borderlands 3 Ultimate Edition · $24.990"
       },
@@ -10157,7 +10158,7 @@
       "orden": 1,
       "pct": 0,
       "precio": 34990.0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>CRISIS CORE –FINAL FANTASY VII– REUNION</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$34.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $49.990» (−30%)\n🏬 <b>Comparación (4 tiendas)</b>\n   🥇 <a href=\"https://sniper.cl/products/crisis-core-final-fantasy-vii-reunion-switch-fisico-sniper-1\">$34.990 Sniper</a>\n   🥈 <a href=\"https://www.paris.cl/crisis-core-final-fantasy-vii-reunion-nintendo-switch-MKZJQEYTB0.html\">$49.990 Paris</a> 🏪 Tienda RetroGamers (+$15.000)\n   🥉 <a href=\"https://8-bits.cl/products/crisis-core-final-fantasy-vii-reunion-nsw\">$49.990 8 Bits</a> (+$15.000)\n   ▫️ <a href=\"https://www.falabella.com/falabella-cl/product/126106627/Crisis-Core-Final-Fantasy-VII-Reunion-Euro-Nintendo-Switch\">$64.990 Falabella</a> 🏪 Mundojuegos (+$30.000)\n📈 Mínimo $34.990 (19 oct, Sniper) · típico $34.990 · máximo $39.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$25.42 ≈ $25.745 en 🇨🇱 Chile (−40%)\n   ➜ El digital es $9.245 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($34.990): el descuento no es real\n💼 <b>Margen</b>: la otra tienda lo vende a $49.990 → ~$15.000 (30%) de diferencia\n🔎 Confianza alta: 4 tiendas y 70 días de historial\n🛒 <a href=\"https://sniper.cl/products/crisis-core-final-fantasy-vii-reunion-switch-fisico-sniper-1\">Ir a comprar en Sniper</a>",
+      "texto": "🟢 <b>COMPRA YA</b>\n<b>CRISIS CORE –FINAL FANTASY VII– REUNION</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$34.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $49.990» (−30%)\n🏬 <b>Comparación (4 tiendas)</b>\n   🥇 <a href=\"https://sniper.cl/products/crisis-core-final-fantasy-vii-reunion-switch-fisico-sniper-1\">$34.990 Sniper</a>\n   🥈 <a href=\"https://www.paris.cl/crisis-core-final-fantasy-vii-reunion-nintendo-switch-MKZJQEYTB0.html\">$49.990 Paris</a> 🏪 Tienda RetroGamers (+$15.000)\n   🥉 <a href=\"https://8-bits.cl/products/crisis-core-final-fantasy-vii-reunion-nsw\">$49.990 8 Bits</a> (+$15.000)\n   ▫️ <a href=\"https://www.falabella.com/falabella-cl/product/116617052/Crisis-Core-Final-Fantasy-VII-Reunion-Switch-Fisico-Sniper\">$54.990 Falabella</a> 🏪 Sniper (+$20.000)\n📈 Mínimo $34.990 (19 oct, Sniper) · típico $34.990 · máximo $39.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$25.42 ≈ $25.745 en 🇨🇱 Chile (−40%)\n   ➜ El digital es $9.245 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($34.990): el descuento no es real\n💼 <b>Margen</b>: la otra tienda lo vende a $49.990 → ~$15.000 (30%) de diferencia\n🔎 Confianza alta: 4 tiendas y 70 días de historial\n🛒 <a href=\"https://sniper.cl/products/crisis-core-final-fantasy-vii-reunion-switch-fisico-sniper-1\">Ir a comprar en Sniper</a>",
       "tipo": "fisico"
     },
     {
@@ -10262,7 +10263,7 @@
       "orden": 1,
       "pct": 0,
       "precio": 69990.0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>DOOM</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$69.990</b> en Falabella 🏪 <i>vende Sniper</i>\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $72.990» (−4%)\n🏬 <b>Comparación (3 tiendas)</b>\n   🥇 <a href=\"https://www.falabella.com/falabella-cl/product/123779323/Doom-The-Classics-Collection-Switch-Fisico-Sniper\">$69.990 Falabella</a> 🏪 Sniper\n   🥈 <a href=\"https://www.paris.cl/doom-the-classics-collection-switch-fisico-sniper-MKISP3JNGT.html\">$69.990 Paris</a> 🏪 SNIPERCL (+$0)\n   🥉 <a href=\"https://sniper.cl/products/doom-the-classics-collection-switch-fisico-sniper\">$69.990 Sniper</a> (+$0)\n📈 Mínimo $69.990 (14 oct, Falabella) · típico $69.990 · máximo $69.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$18.48 ≈ $18.716 en 🇲🇽 México\n   ➜ El digital es $51.274 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($69.990): el descuento no es real\n🔎 Confianza alta: 3 tiendas y 70 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/123779323/Doom-The-Classics-Collection-Switch-Fisico-Sniper\">Ir a comprar en Falabella</a>",
+      "texto": "🟢 <b>COMPRA YA</b>\n<b>DOOM</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$69.990</b> en Falabella 🏪 <i>vende Snipercl</i>\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $79.990» (−13%)\n🏬 <b>Comparación (3 tiendas)</b>\n   🥇 <a href=\"https://www.falabella.com/falabella-cl/product/152347140/doom-the-classics-collection-switch-fisico-sniper\">$69.990 Falabella</a> 🏪 Snipercl\n   🥈 <a href=\"https://www.paris.cl/doom-the-classics-collection-switch-fisico-sniper-MKISP3JNGT.html\">$69.990 Paris</a> 🏪 SNIPERCL (+$0)\n   🥉 <a href=\"https://sniper.cl/products/doom-the-classics-collection-switch-fisico-sniper\">$69.990 Sniper</a> (+$0)\n📈 Mínimo $69.990 (14 oct, Falabella) · típico $69.990 · máximo $69.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$18.48 ≈ $18.716 en 🇲🇽 México\n   ➜ El digital es $51.274 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($69.990): el descuento no es real\n🔎 Confianza alta: 3 tiendas y 70 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/152347140/doom-the-classics-collection-switch-fisico-sniper\">Ir a comprar en Falabella</a>",
       "tipo": "fisico"
     },
     {
@@ -10952,7 +10953,7 @@
       "orden": 1,
       "pct": 0,
       "precio": 54990.0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>Legend of Mana</b>\n🕹️ Switch 1 · 📦 Físico · Chrono / Mana\n💰 <b>$54.990</b> en Falabella 🏪 <i>vende Sniper</i>\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $64.990» (−15%)\n🏬 <b>Comparación (3 tiendas)</b>\n   🥇 <a href=\"https://www.falabella.com/falabella-cl/product/148490742/legend-of-mana-switch-fisico-sniper\">$54.990 Falabella</a> 🏪 Sniper\n   🥈 <a href=\"https://www.paris.cl/legend-of-mana-switch-fisico-sniper-MK2O4D7NUK.html\">$54.990 Paris</a> 🏪 SNIPERCL (+$0)\n   🥉 <a href=\"https://sniper.cl/products/legend-of-mana-switch-fisico-sniper\">$54.990 Sniper</a> (+$0)\n📈 Mínimo $54.990 (14 oct, Falabella) · típico $54.990 · máximo $54.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$9.08 ≈ $9.196 en 🇨🇱 Chile (−60%)\n   ➜ El digital es $45.794 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($54.990): el descuento no es real\n🔎 Confianza alta: 3 tiendas y 70 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/148490742/legend-of-mana-switch-fisico-sniper\">Ir a comprar en Falabella</a>",
+      "texto": "🟢 <b>COMPRA YA</b>\n<b>Legend of Mana</b>\n🕹️ Switch 1 · 📦 Físico · Chrono / Mana\n💰 <b>$54.990</b> en Falabella 🏪 <i>vende Snipercl</i>\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $64.990» (−15%)\n🏬 <b>Comparación (3 tiendas)</b>\n   🥇 <a href=\"https://www.falabella.com/falabella-cl/product/152349643/legend-of-mana-switch-fisico-sniper\">$54.990 Falabella</a> 🏪 Snipercl\n   🥈 <a href=\"https://www.paris.cl/legend-of-mana-switch-fisico-sniper-MK2O4D7NUK.html\">$54.990 Paris</a> 🏪 SNIPERCL (+$0)\n   🥉 <a href=\"https://sniper.cl/products/legend-of-mana-switch-fisico-sniper\">$54.990 Sniper</a> (+$0)\n📈 Mínimo $54.990 (14 oct, Falabella) · típico $54.990 · máximo $54.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$9.08 ≈ $9.196 en 🇨🇱 Chile (−60%)\n   ➜ El digital es $45.794 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($54.990): el descuento no es real\n🔎 Confianza alta: 3 tiendas y 70 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/152349643/legend-of-mana-switch-fisico-sniper\">Ir a comprar en Falabella</a>",
       "tipo": "fisico"
     },
     {
@@ -10968,21 +10969,6 @@
       "pct": 0,
       "precio": 49990.0,
       "texto": "🟢 <b>COMPRA YA</b>\n<b>Nintendo Lego Horizon Aventuras - Sniper_cl</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$49.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $49.990 (19 oct, Sniper) · típico $49.990 · máximo $49.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($49.990): el descuento no es real\n🔎 Confianza media: 1 tienda y 65 días de historial\n🛒 <a href=\"https://sniper.cl/products/nintendo-lego-horizon-aventuras-fisico-switch-sniper_cl\">Ir a comprar en Sniper</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
-        "callback_data": "a:299f99e953",
-        "text": "⚙️ LEGO The Incredibles · $39.990"
-      },
-      "id": "299f99e953",
-      "juego": "LEGO",
-      "nivel": "compra",
-      "nombre": "LEGO The Incredibles",
-      "orden": 1,
-      "pct": 0,
-      "precio": 39990.0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>LEGO The Incredibles</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$39.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $39.990 (19 oct, Falabella) · típico $39.990 · máximo $39.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$47.39 ≈ $47.995 en 🇨🇱 Chile\n   ➜ El físico te ahorra $8.005 y además se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($39.990): el descuento no es real\n🔎 Confianza media: 1 tienda y 65 días de historial\n🛒 <a href=\"https://sniper.cl/products/lego-the-incredibles-switch-sniper\">Ir a comprar en Sniper</a>",
       "tipo": "fisico"
     },
     {
@@ -11042,7 +11028,7 @@
       "orden": 1,
       "pct": 0,
       "precio": 29990.0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>Mario Kart 8 Deluxe</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$29.990</b> en Falabella 🏪 <i>vende Sniper</i>\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $39.990» (−25%)\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://www.falabella.com/falabella-cl/product/152742553/hori-nintendo-switch-mario-kart-8-deluxe-wheel-luigi\">$29.990 Falabella</a> 🏪 Sniper\n   🥈 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Mario-Kart-8-Deluxe/?ref=buscador\">$54.900 TodoJuegos</a> (+$24.910)\n📈 Mínimo $29.990 (14 oct, Falabella) · típico $29.990 · máximo $29.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$58.14 ≈ $58.883 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $28.893 y además se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($29.990): el descuento no es real\n🔎 Confianza media: 2 tiendas y 70 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/152742553/hori-nintendo-switch-mario-kart-8-deluxe-wheel-luigi\">Ir a comprar en Falabella</a>",
+      "texto": "🟢 <b>COMPRA YA</b>\n<b>Mario Kart 8 Deluxe</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$29.990</b> en Falabella 🏪 <i>vende Sniper</i>\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $39.990» (−25%)\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://www.falabella.com/falabella-cl/product/152742553/hori-nintendo-switch-mario-kart-8-deluxe-wheel-luigi\">$29.990 Falabella</a> 🏪 Sniper\n   🥈 <a href=\"https://8-bits.cl/products/mario-kart-8-deluxe-nsw\">$59.990 8 Bits</a> (+$30.000)\n📈 Mínimo $29.990 (14 oct, Falabella) · típico $29.990 · máximo $29.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$58.14 ≈ $58.883 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $28.893 y además se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($29.990): el descuento no es real\n🔎 Confianza media: 2 tiendas y 70 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/152742553/hori-nintendo-switch-mario-kart-8-deluxe-wheel-luigi\">Ir a comprar en Falabella</a>",
       "tipo": "fisico"
     },
     {
@@ -11312,7 +11298,7 @@
       "orden": 1,
       "pct": 0,
       "precio": 44990.0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>Octopath Traveler</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$44.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $59.990» (−25%)\n🏬 <b>Comparación (3 tiendas)</b>\n   🥇 <a href=\"https://sniper.cl/products/octopath-traveler-juego-fisico-switch-sniper-game\">$44.990 Sniper</a>\n   🥈 <a href=\"https://www.falabella.com/falabella-cl/product/148489147/Octopath-Traveler-Juego-Fisico-Switch-Sniper-Game\">$49.990 Falabella</a> 🏪 Sniper (+$5.000)\n   🥉 <a href=\"https://www.paris.cl/octopath-traveler-nintendo-switch-MKKUSQ6N5R.html\">$54.990 Paris</a> 🏪 RIVERTEC (+$10.000)\n📈 Mínimo $44.990 (19 oct, Sniper) · típico $44.990 · máximo $49.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$31.62 ≈ $32.024 en 🇧🇷 Brasil (−40%)\n   ➜ El digital es $12.966 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($44.990): el descuento no es real\n🔎 Confianza alta: 3 tiendas y 70 días de historial\n🛒 <a href=\"https://sniper.cl/products/octopath-traveler-juego-fisico-switch-sniper-game\">Ir a comprar en Sniper</a>",
+      "texto": "🟢 <b>COMPRA YA</b>\n<b>Octopath Traveler</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$44.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $59.990» (−25%)\n🏬 <b>Comparación (3 tiendas)</b>\n   🥇 <a href=\"https://sniper.cl/products/octopath-traveler-juego-fisico-switch-sniper-game\">$44.990 Sniper</a>\n   🥈 <a href=\"https://www.falabella.com/falabella-cl/product/154026030/octopath-traveler-juego-fisico-switch-sniper-game\">$49.990 Falabella</a> 🏪 Snipercl (+$5.000)\n   🥉 <a href=\"https://www.paris.cl/octopath-traveler-nintendo-switch-MKKUSQ6N5R.html\">$54.990 Paris</a> 🏪 RIVERTEC (+$10.000)\n📈 Mínimo $44.990 (19 oct, Sniper) · típico $44.990 · máximo $49.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$31.62 ≈ $32.024 en 🇧🇷 Brasil (−40%)\n   ➜ El digital es $12.966 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($44.990): el descuento no es real\n🔎 Confianza alta: 3 tiendas y 70 días de historial\n🛒 <a href=\"https://sniper.cl/products/octopath-traveler-juego-fisico-switch-sniper-game\">Ir a comprar en Sniper</a>",
       "tipo": "fisico"
     },
     {
@@ -11677,21 +11663,6 @@
     },
     {
       "boton": {
-        "callback_data": "a:173217c301",
-        "text": "⚙️ Shantae: Half-Genie Hero · $44.990"
-      },
-      "id": "173217c301",
-      "juego": "Shantae",
-      "nivel": "compra",
-      "nombre": "Shantae: Half-Genie Hero",
-      "orden": 1,
-      "pct": 0,
-      "precio": 44990.0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>Shantae: Half-Genie Hero</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$44.990</b> en Falabella 🏪 <i>vende tercero</i>\n💡 Es el precio más bajo que he visto\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $44.990 (14 oct, Falabella) · típico $44.990 · máximo $44.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$6.75 ≈ $6.836 en 🇲🇽 México (−50%)\n   ➜ El digital es $38.154 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($44.990): el descuento no es real\n🔎 Confianza media: 1 tienda y 50 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/112784216/Shantae-Half-genie-Hero-Ult-Switch-Fisico-Sniper/112784217\">Ir a comprar en Falabella</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
         "callback_data": "a:f353fea347",
         "text": "⚙️ Shin Megami Tensei III Noctur… · $19.990"
       },
@@ -11927,7 +11898,7 @@
       "orden": 1,
       "pct": 0,
       "precio": 49990.0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>STORY OF SEASONS: Pioneers of Olive Town</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$49.990</b> en 8 Bits\n💡 Es el precio más bajo que he visto\n🏬 <b>Comparación (4 tiendas)</b>\n   🥇 <a href=\"https://8-bits.cl/products/story-of-seasons-pioneers-of-olive-town-nsw\">$49.990 8 Bits</a>\n   🥈 <a href=\"https://sniper.cl/products/story-of-seasons-pioneers-of-olive-town-switch-sniper-1\">$49.990 Sniper</a> (+$0)\n   🥉 <a href=\"https://www.falabella.com/falabella-cl/product/113884994/Story-of-Seasons-Pioneers-of-Olive-Town-Switch-Sniper\">$54.990 Falabella</a> 🏪 Sniper (+$5.000)\n   ▫️ <a href=\"https://www.paris.cl/story-of-seasons-pioneers-of-olive-town-switch-MK779FMKNX.html\">$54.990 Paris</a> 🏪 Tienda RetroGamers (+$5.000)\n📈 Mínimo $49.990 (14 oct, 8 Bits) · típico $49.990 · máximo $49.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$25.67 ≈ $25.998 en 🇨🇱 Chile\n   ➜ El digital es $23.992 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($49.990): el descuento no es real\n🔎 Confianza alta: 4 tiendas y 70 días de historial\n🛒 <a href=\"https://8-bits.cl/products/story-of-seasons-pioneers-of-olive-town-nsw\">Ir a comprar en 8 Bits</a>",
+      "texto": "🟢 <b>COMPRA YA</b>\n<b>STORY OF SEASONS: Pioneers of Olive Town</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$49.990</b> en 8 Bits\n💡 Es el precio más bajo que he visto\n🏬 <b>Comparación (4 tiendas)</b>\n   🥇 <a href=\"https://8-bits.cl/products/story-of-seasons-pioneers-of-olive-town-nsw\">$49.990 8 Bits</a>\n   🥈 <a href=\"https://sniper.cl/products/story-of-seasons-pioneers-of-olive-town-switch-sniper-1\">$49.990 Sniper</a> (+$0)\n   🥉 <a href=\"https://www.falabella.com/falabella-cl/product/148490919/Story-Of-Seasons-Pioneers-Of-Olive-Town-Switch-Sniper\">$54.990 Falabella</a> 🏪 Sniper (+$5.000)\n   ▫️ <a href=\"https://www.paris.cl/story-of-seasons-pioneers-of-olive-town-switch-MK779FMKNX.html\">$54.990 Paris</a> 🏪 Tienda RetroGamers (+$5.000)\n📈 Mínimo $49.990 (14 oct, 8 Bits) · típico $49.990 · máximo $49.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$25.67 ≈ $25.998 en 🇨🇱 Chile\n   ➜ El digital es $23.992 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($49.990): el descuento no es real\n🔎 Confianza alta: 4 tiendas y 70 días de historial\n🛒 <a href=\"https://8-bits.cl/products/story-of-seasons-pioneers-of-olive-town-nsw\">Ir a comprar en 8 Bits</a>",
       "tipo": "fisico"
     },
     {
@@ -12018,21 +11989,6 @@
       "pct": 0,
       "precio": 39990.0,
       "texto": "🟢 <b>COMPRA YA</b>\n<b>Trials of Mana</b>\n🕹️ Switch 1 · 📦 Físico · Chrono / Mana\n💰 <b>$39.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://sniper.cl/products/trials-of-mana-nintendo-switch\">$39.990 Sniper</a>\n   🥈 <a href=\"https://www.falabella.com/falabella-cl/product/159960257/trials-of-mana-nintendo-switch\">$49.990 Falabella</a> 🏪 Sniper (+$10.000)\n📈 Mínimo $39.990 (12 nov, Sniper) · típico $39.990 · máximo $78.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$13.19 ≈ $13.358 en 🇧🇷 Brasil (−70%)\n   ➜ El digital es $26.632 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($39.990): el descuento no es real\n🔎 Confianza media: 2 tiendas y 70 días de historial\n🛒 <a href=\"https://sniper.cl/products/trials-of-mana-nintendo-switch\">Ir a comprar en Sniper</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
-        "callback_data": "a:a3ac7a7632",
-        "text": "⚙️ TRIANGLE STRATEGY · $39.990"
-      },
-      "id": "a3ac7a7632",
-      "juego": "Triangle Strategy",
-      "nivel": "compra",
-      "nombre": "TRIANGLE STRATEGY",
-      "orden": 1,
-      "pct": 0,
-      "precio": 39990.0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>TRIANGLE STRATEGY</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$39.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $54.990» (−27%)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $39.990 (19 oct, Sniper) · típico $39.990 · máximo $44.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$21.08 ≈ $21.349 en 🇧🇷 Brasil (−60%)\n   ➜ El digital es $18.641 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($39.990): el descuento no es real\n🔎 Confianza media: 1 tienda y 70 días de historial\n🛒 <a href=\"https://sniper.cl/products/triangle-strategy-switch-fisico-sniper\">Ir a comprar en Sniper</a>",
       "tipo": "fisico"
     },
     {
@@ -13197,5 +13153,5 @@
       "tipo": "fisico"
     }
   ],
-  "revision": "2026-12-22T18:21:59Z"
+  "revision": "2026-12-22T20:19:34Z"
 }
