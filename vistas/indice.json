@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 45,
+    "Lider": 46,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 874,
+  "fisicos": 864,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-22T01:46:07Z",
+  "revision": "2026-12-22T03:22:07Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -191,11 +191,11 @@
     },
     {
       "juego": "Cuphead",
-      "linea": "🟢 <b>Cuphead</b> — 📦 1 desde $32.900 · 🎮 1 desde US$6.16\n   🟢 Cuphead −30%",
+      "linea": "🟡 <b>Cuphead</b> — 📦 1 desde $32.900 · 🎮 1 desde US$6.16\n   🟡 Cuphead −30%",
       "nombres": [
         "cuphead"
       ],
-      "orden": 1,
+      "orden": 2,
       "slug": "cuphead"
     },
     {
@@ -358,12 +358,11 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990 · 🎮 21 desde US$4.63\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990 · 🎮 19 desde US$4.63\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
       "nombres": [
         "collection of saga final fantasy legend",
         "crisis core final fantasy vii reunion",
         "final fantasy",
-        "final fantasy ii",
         "final fantasy iii",
         "final fantasy iv",
         "final fantasy ix",
@@ -452,11 +451,11 @@
     },
     {
       "juego": "Indiana Jones",
-      "linea": "🟢 <b>Indiana Jones</b> — 🎮 1 desde US$47.71\n   🟢 Indiana Jones and the Great Circle −20%",
+      "linea": "🟡 <b>Indiana Jones</b> — 🎮 1 desde US$47.71\n   🟡 Indiana Jones and the Great Circle −20%",
       "nombres": [
         "indiana jones and the great circle"
       ],
-      "orden": 1,
+      "orden": 2,
       "slug": "indiana-jones"
     },
     {
@@ -512,11 +511,11 @@
       "nombres": [
         "lego bricktales",
         "lego city undercover",
-        "lego dc super villains",
         "lego harry potter collection",
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
+        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -601,7 +600,7 @@
     },
     {
       "juego": "Marvel",
-      "linea": "🟢 <b>Marvel</b> — 📦 2 desde $19.900 · 🎮 3 desde US$4.44\n   🟢 LEGO Marvel Super Heroes −85%",
+      "linea": "🟢 <b>Marvel</b> — 📦 1 desde $39.990 · 🎮 3 desde US$4.44\n   🟢 LEGO Marvel Super Heroes −85%",
       "nombres": [
         "lego marvel super heroes",
         "marvel cosmic invasion",
@@ -711,7 +710,7 @@
     },
     {
       "juego": "NieR",
-      "linea": "🟢 <b>NieR</b> — 📦 1 desde $57.990 · 🎮 1 desde US$10.57\n   🟢 NieR:Automata The End of YoRHa Edition −60%",
+      "linea": "🟢 <b>NieR</b> — 🎮 1 desde US$10.57\n   🟢 NieR:Automata The End of YoRHa Edition −60%",
       "nombres": [
         "nier automata the end of yorha edition"
       ],
@@ -1238,10 +1237,9 @@
     },
     {
       "juego": "Pokémon Mystery Dungeon / Snap",
-      "linea": "🟢 <b>Pokémon Mystery Dungeon / Snap</b> — 📦 2 desde $49.990 · 🎮 2 desde US$18.03\n   🟢 Dragon Quest Heroes: Torneko‘s Mystery Dungeon -Classic HD- −20%",
+      "linea": "🟢 <b>Pokémon Mystery Dungeon / Snap</b> — 📦 2 desde $49.990\n   🟢 Chocobo's Mystery Dungeon EVERY BUDDY!",
       "nombres": [
         "chocobos mystery dungeon every buddy",
-        "dragon quest heroes torneko s mystery dungeon classic hd",
         "new pokemon snap"
       ],
       "orden": 1,
@@ -1333,9 +1331,8 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 4 desde US$4.08\n   🟢 Shantae: Risky's Revenge - Director's Cut −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 3 desde US$4.25\n   🟢 Shantae: Risky's Revenge - Director's Cut −50%",
       "nombres": [
-        "shantae",
         "shantae half genie hero",
         "shantae half genie hero ultimate edition",
         "shantae riskys revenge directors cut"
@@ -1357,14 +1354,11 @@
     },
     {
       "juego": "Shovel Knight",
-      "linea": "🟢 <b>Shovel Knight</b> — 📦 1 desde $39.720 · 🎮 7 desde US$4.38\n   🟢 Shovel Knight: Treasure Trove −30%",
+      "linea": "🟢 <b>Shovel Knight</b> — 📦 1 desde $39.720 · 🎮 4 desde US$6.84\n   🟢 Shovel Knight: Shovel of Hope −30%",
       "nombres": [
         "shovel knight dig",
-        "shovel knight king of cards",
         "shovel knight pocket dungeon dlc",
         "shovel knight shovel of hope",
-        "shovel knight showdown",
-        "shovel knight specter of torment",
         "shovel knight treasure trove"
       ],
       "orden": 1,
@@ -1419,11 +1413,11 @@
     },
     {
       "juego": "Star Fox",
-      "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $50.990\n   🟢 Star Fox",
+      "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $69.690",
       "nombres": [
         "star fox"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "star-fox"
     },
     {
@@ -1489,7 +1483,7 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $54.990",
+      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $62.990",
       "nombres": [
         "super smash bros ultimate"
       ],
@@ -1498,7 +1492,7 @@
     },
     {
       "juego": "Switch Sports",
-      "linea": "🟢 <b>Switch Sports</b> — 📦 6 desde $14.990\n   🟢 EA SPORTS FC26 −67%",
+      "linea": "🟢 <b>Switch Sports</b> — 📦 6 desde $14.990\n   🟢 EA SPORTS FC26 −66%",
       "nombres": [
         "ea sports fc26",
         "instant sports tennis sniper",
@@ -1528,12 +1522,12 @@
     },
     {
       "juego": "The Witcher",
-      "linea": "🟢 <b>The Witcher</b> — 🎮 2 desde US$24.55\n   🟢 The Witcher 3: Wild Hunt — Complete Edition −30%",
+      "linea": "🟡 <b>The Witcher</b> — 🎮 2 desde US$24.55\n   🟡 The Witcher 3: Wild Hunt — Complete Edition −30%",
       "nombres": [
         "the witcher 3 wild hunt complete edition",
         "the witcher 3 wild hunt remastered"
       ],
-      "orden": 1,
+      "orden": 2,
       "slug": "the-witcher"
     },
     {
@@ -1584,9 +1578,8 @@
     },
     {
       "juego": "Wario",
-      "linea": "🟠 <b>Wario</b> — 📦 2 desde $53.990",
+      "linea": "🟠 <b>Wario</b> — 📦 1 desde $53.990",
       "nombres": [
-        "wario ware move it sniper cl",
         "wario were get it together"
       ],
       "orden": 3,
@@ -1627,7 +1620,7 @@
     },
     {
       "juego": "Ys",
-      "linea": "🟢 <b>Ys</b> — 📦 5 desde $54.990 · 🎮 2 desde US$12.59\n   🟢 Ys X: Proud Nordics −20%",
+      "linea": "🟢 <b>Ys</b> — 📦 5 desde $54.990 · 🎮 2 desde US$12.59\n   🟢 Ys Ix: Monstrom Nox - Pact Edition - Sniper",
       "nombres": [
         "ys ix monstrom nox pact edition sniper",
         "ys ix monstrum nox",
@@ -1659,5 +1652,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1022
+  "total": 1011
 }
