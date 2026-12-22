@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 44,
+    "Lider": 45,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 874,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-22T00:23:02Z",
+  "revision": "2026-12-22T01:46:07Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -169,10 +169,11 @@
     },
     {
       "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.53\n   🟢 Contra Anniversary Collection −60%",
+      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990 · 🎮 2 desde US$5.53\n   🟢 Contra Anniversary Collection −60%",
       "nombres": [
         "contra anniversary collection",
-        "contra operation galuga"
+        "contra operation galuga",
+        "contra rogue corps"
       ],
       "orden": 1,
       "slug": "contra"
@@ -539,7 +540,7 @@
     },
     {
       "juego": "Live A Live",
-      "linea": "🟢 <b>Live A Live</b> — 📦 1 desde $39.990\n   🟢 LIVE A LIVE",
+      "linea": "🟢 <b>Live A Live</b> — 📦 1 desde $39.980\n   🟢 LIVE A LIVE",
       "nombres": [
         "live a live"
       ],
@@ -582,11 +583,11 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "🟠 <b>Mario Kart World</b> — 📦 1 desde $72.990",
+      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.900",
       "nombres": [
         "mario kart world"
       ],
-      "orden": 3,
+      "orden": 4,
       "slug": "mario-kart-world"
     },
     {
@@ -1216,7 +1217,7 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $54.900\n   🟢 Pikmin 4",
+      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4",
       "nombres": [
         "pikmin 4",
         "pikmin 4 dandori academy"
