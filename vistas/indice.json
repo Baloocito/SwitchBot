@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 46,
+    "Lider": 47,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 864,
+  "fisicos": 862,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-22T03:22:07Z",
+  "revision": "2026-12-22T05:20:07Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -169,11 +169,10 @@
     },
     {
       "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990 · 🎮 2 desde US$5.53\n   🟢 Contra Anniversary Collection −60%",
+      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.53\n   🟢 Contra Anniversary Collection −60%",
       "nombres": [
         "contra anniversary collection",
-        "contra operation galuga",
-        "contra rogue corps"
+        "contra operation galuga"
       ],
       "orden": 1,
       "slug": "contra"
@@ -511,11 +510,11 @@
       "nombres": [
         "lego bricktales",
         "lego city undercover",
+        "lego dc super villains",
         "lego harry potter collection",
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
-        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -1193,10 +1192,9 @@
     },
     {
       "juego": "Overcooked",
-      "linea": "🟢 <b>Overcooked</b> — 📦 1 desde $49.990 · 🎮 2 desde US$1.94\n   🟢 Overcooked Special Edition −90%",
+      "linea": "🟢 <b>Overcooked</b> — 🎮 2 desde US$1.94\n   🟢 Overcooked Special Edition −90%",
       "nombres": [
         "overcooked 2",
-        "overcooked all you can eat",
         "overcooked special edition"
       ],
       "orden": 1,
@@ -1331,7 +1329,7 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 3 desde US$4.25\n   🟢 Shantae: Risky's Revenge - Director's Cut −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 3 desde US$4.25\n   🟢 Shantae: Risky's Revenge - Director's Cut −50%",
       "nombres": [
         "shantae half genie hero",
         "shantae half genie hero ultimate edition",
@@ -1506,7 +1504,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900 · 🎮 9 desde US$7.16\n   🟢 Tales of Symphonia Remastered −75%",
+      "linea": "🟢 <b>Tales of</b> — 📦 7 desde $29.900 · 🎮 9 desde US$7.16\n   🟢 Tales of Symphonia Remastered −75%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of berseria remastered",
@@ -1515,6 +1513,7 @@
         "tales of symphonia remastered",
         "tales of the shire a the lord of the rings game",
         "tales of the shire a the lord of the rings game nintendo switch 2 edition",
+        "tales of vesperia definitive edition",
         "tales of xillia remastered"
       ],
       "orden": 1,
@@ -1575,15 +1574,6 @@
       ],
       "orden": 4,
       "slug": "unicorn-overlord"
-    },
-    {
-      "juego": "Wario",
-      "linea": "🟠 <b>Wario</b> — 📦 1 desde $53.990",
-      "nombres": [
-        "wario were get it together"
-      ],
-      "orden": 3,
-      "slug": "wario"
     },
     {
       "juego": "Xenoblade",
@@ -1652,5 +1642,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1011
+  "total": 1009
 }
