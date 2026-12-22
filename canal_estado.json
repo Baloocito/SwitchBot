@@ -156,24 +156,17 @@
     },
     "2026-12-21": {
       "bombazos": 2,
-      "posts": 6,
+      "posts": 7,
       "slots": [
         "top",
         "pack",
         "tarde",
-        "fisicos"
+        "fisicos",
+        "ultima"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-22T18:35-03:00",
-      "ids": [
-        "10d2a9a810"
-      ],
-      "message_id": 236,
-      "slot": "fisicos"
-    },
     {
       "fecha": "2026-11-22T21:05-03:00",
       "ids": [
@@ -1894,6 +1887,18 @@
       ],
       "message_id": 440,
       "slot": "fisicos"
+    },
+    {
+      "fecha": "2026-12-21T21:05-03:00",
+      "ids": [
+        "2d07dc99f6",
+        "27a05c0fd7",
+        "3e8bac90f8",
+        "3b60b8ce8f",
+        "7fc76a3cf0"
+      ],
+      "message_id": 441,
+      "slot": "ultima"
     }
   ],
   "publicados": {
@@ -3189,9 +3194,19 @@
       "precio": 5100,
       "slot": "ultima"
     },
+    "27a05c0fd7": {
+      "fecha": "2026-12-21",
+      "precio": 4780,
+      "slot": "ultima"
+    },
     "2b5ee4abc2": {
       "fecha": "2026-12-10",
       "precio": 7500,
+      "slot": "ultima"
+    },
+    "2d07dc99f6": {
+      "fecha": "2026-12-21",
+      "precio": 7140,
       "slot": "ultima"
     },
     "2ffd568068": {
@@ -3202,6 +3217,16 @@
     "3648373bb9": {
       "fecha": "2026-11-29",
       "precio": 6500,
+      "slot": "ultima"
+    },
+    "3b60b8ce8f": {
+      "fecha": "2026-12-21",
+      "precio": 5000,
+      "slot": "ultima"
+    },
+    "3e8bac90f8": {
+      "fecha": "2026-12-21",
+      "precio": 2980,
       "slot": "ultima"
     },
     "4052f2bd16": {
@@ -3322,6 +3347,11 @@
     "7f3a9f7214": {
       "fecha": "2026-12-19",
       "precio": 1990,
+      "slot": "ultima"
+    },
+    "7fc76a3cf0": {
+      "fecha": "2026-12-21",
+      "precio": 41990,
       "slot": "ultima"
     },
     "85f28c565d": {
@@ -3480,5 +3510,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-21T18:35:37.889801-03:00"
+  "ultimo_post": "2026-12-21T21:05:39.677826-03:00"
 }
