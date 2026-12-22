@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 48,
+    "Lider": 49,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 864,
+  "fisicos": 831,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-22T06:31:08Z",
+  "revision": "2026-12-22T08:18:33Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -222,7 +222,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 2 desde $34.990 · 🎮 2 desde US$9.69\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $59.900 · 🎮 2 desde US$9.69\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -292,7 +292,7 @@
     },
     {
       "juego": "Dragon Ball",
-      "linea": "🟢 <b>Dragon Ball</b> — 📦 6 desde $29.990 · 🎮 6 desde US$2.15\n   🟢 DRAGON BALL: THE BREAKERS −85%",
+      "linea": "🟢 <b>Dragon Ball</b> — 📦 7 desde $27.990 · 🎮 6 desde US$2.15\n   🟢 DRAGON BALL: THE BREAKERS −85%",
       "nombres": [
         "dragon ball fighterz",
         "dragon ball sparking zero",
@@ -358,7 +358,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990 · 🎮 19 desde US$4.63\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990 · 🎮 19 desde US$4.63\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
       "nombres": [
         "collection of saga final fantasy legend",
         "crisis core final fantasy vii reunion",
@@ -407,15 +407,6 @@
       "slug": "fire-emblem"
     },
     {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
-    },
-    {
       "juego": "Hades",
       "linea": "⚪ <b>Hades</b> — 📦 2 desde $49.900",
       "nombres": [
@@ -457,15 +448,6 @@
       ],
       "orden": 1,
       "slug": "hollow-knight"
-    },
-    {
-      "juego": "Hyrule Warriors",
-      "linea": "🟢 <b>Hyrule Warriors</b> — 📦 1 desde $74.990\n   🟢 Hyrule Warriors: Age of Calamity",
-      "nombres": [
-        "hyrule warriors age of calamity"
-      ],
-      "orden": 1,
-      "slug": "hyrule-warriors"
     },
     {
       "juego": "Indiana Jones",
@@ -576,13 +558,12 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 17 desde $29.900 · 🎮 1 desde US$7.64\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 16 desde $29.900 · 🎮 1 desde US$7.64\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
         "mario kart 8 deluxe",
         "mario luigi brothership",
-        "mario party superstars",
         "mario rabbids kingdom battle",
         "mario rabbids sparks of hope",
         "mario tennis aces",
@@ -630,7 +611,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 2 desde $34.900 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -638,6 +619,7 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
+        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -778,7 +760,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 432 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 402 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a memoir blue",
@@ -801,20 +783,16 @@
         "balan wonderworld",
         "balatro",
         "baten kaitos i ii hd remaster",
-        "batora lost haven",
-        "before we leave",
         "bioshock 2 legacy edition",
         "bioshock infinite legacy edition",
         "bioshock legacy collection",
         "bioshock legacy edition",
         "blasphemous",
-        "blasphemous blasphemous 2 bundle",
         "blazing strike",
         "bleak sword dx",
         "bloodstained ritual of the night",
         "blue prince",
         "borderlands collection pandoras box",
-        "bravery and greed",
         "broforce",
         "cafe enchante",
         "capcom beat em up bundle",
@@ -830,7 +808,6 @@
         "code realize future blessings",
         "code realize guardian of rebirth",
         "code realize wintertide miracles",
-        "coffee talk",
         "collar x malice",
         "collar x malice unlimited",
         "cook serve delicious 3",
@@ -838,7 +815,6 @@
         "crash bandicoot crashiversary bundle",
         "crash team racing nitro fueled",
         "crisis core final fantasy vii reunion digital deluxe edition",
-        "crown trick",
         "crymachina",
         "cuddly forest friends",
         "dairoku agents of sakuratani",
@@ -869,7 +845,6 @@
         "dynasty warriors 9 empires",
         "dynasty warriors origins",
         "enter the gungeon",
-        "epic chef",
         "etrange overlord",
         "etrian odyssey hd",
         "etrian odyssey ii hd",
@@ -882,9 +857,6 @@
         "fantasian neo dimension",
         "farmagia",
         "farmagia digital deluxe edition",
-        "fatal frame ii crimson butterfly remake",
-        "fatal frame maiden of black water",
-        "fatal frame mask of the lunar eclipse",
         "final fantasy i vi bundle",
         "fishing fighters",
         "freedom wars remastered",
@@ -894,7 +866,6 @@
         "ghost trick phantom detective",
         "ghosts n goblins resurrection",
         "god eater 3",
-        "going under",
         "golf story",
         "gone home",
         "gorogoa",
@@ -906,7 +877,6 @@
         "gundam breaker 4",
         "hack g u last recode",
         "harvestella",
-        "heavenly bodies",
         "hindsight",
         "horgihugh and friends",
         "hotline miami collection",
@@ -928,8 +898,6 @@
         "jujutsu kaisen cursed clash",
         "katana zero",
         "kentucky route zero tv edition",
-        "killer frequency",
-        "king of seas",
         "kingdom hearts collection i iii",
         "kingdom two crowns",
         "knight vs giant the broken excalibur",
@@ -963,18 +931,15 @@
         "monark",
         "monster hunter stories deluxe collection",
         "monster menu the scavengers cookbook",
-        "monster sanctuary",
         "moonlighter",
         "mortal shell complete edition",
         "mosaic",
         "moving out 2",
-        "moving out moving out 2 bundle",
         "mundaun",
         "mutazione",
         "my friend pedro",
         "my hero ones justice 2",
         "namco museum archives vol 2",
-        "narita boy",
         "nba 2k27",
         "neo the world ends with you",
         "neon white",
@@ -1013,7 +978,6 @@
         "piofiore episodio 1926",
         "piofiore fated memories",
         "pizza tower",
-        "planet alpha",
         "plateup",
         "portal companion collection",
         "possessor s",
@@ -1033,7 +997,6 @@
         "quake ii",
         "radiant tale",
         "radiant tale fanfare",
-        "raging justice",
         "raidou remastered the mystery of the soulless army",
         "red dead redemption",
         "red dead redemption nintendo switch 2 edition",
@@ -1045,9 +1008,7 @@
         "ritual of raven",
         "river city rival showdown",
         "river city saga three kingdoms",
-        "rogue heroes ruins of tasos",
         "rogue legacy 2",
-        "romance of the three kingdoms 8 remake",
         "romancing saga 2",
         "romancing saga 2 revenge of the seven",
         "romancing saga 2 revenge of the seven nintendo switch 2 edition",
@@ -1067,7 +1028,6 @@
         "sd gundam battle alliance",
         "shadow labyrinth",
         "shadow labyrinth nintendo switch 2 edition",
-        "sheltered",
         "shinsekai into the depths",
         "shotgun king the final checkmate",
         "since memories off the starry sky",
@@ -1082,7 +1042,6 @@
         "spirit hunter death mark",
         "spirit hunter death mark ii",
         "spirit hunter ng",
-        "spiritfall",
         "spooky spirit shooting gallery",
         "spy anya operation memories",
         "star ocean first departure r",
@@ -1101,7 +1060,6 @@
         "super bomberman r 2",
         "super bullet break",
         "super crazy rhythm castle",
-        "super magbot",
         "super meat boy",
         "super monkey ball banana mania",
         "super robot wars y",
@@ -1126,9 +1084,7 @@
         "the elder scrolls iv oblivion remastered",
         "the elder scrolls v skyrim anniversary edition",
         "the good life",
-        "the king of fighters xiii global match",
         "the king of fighters xiii global match deluxe edition",
-        "the knight witch",
         "the last remnant remastered",
         "the legend of heroes trails into reverie",
         "the legend of heroes trails through daybreak",
@@ -1136,7 +1092,6 @@
         "the pathless",
         "the plucky squire",
         "the rogue prince of persia",
-        "the serpent rogue",
         "the swords of ditto mormos curse",
         "the talos principle deluxe edition",
         "the walking dead the complete first season",
@@ -1182,7 +1137,6 @@
         "voice of cards trilogy",
         "voice of cards trilogy dlc set",
         "void trrlm2 void terrarium 2",
-        "wall world 2",
         "warhammer 40 000 boltgun",
         "warhammer age of sigmar storm ground",
         "warriors abyss",
@@ -1195,10 +1149,8 @@
         "wolfenstein ii the new colossus",
         "wonder boy the dragons trap",
         "worms armageddon anniversary edition",
-        "worms w m d",
         "xcom 2 collection",
         "yohane the parhelion blaze in the deepblue",
-        "yokus island express",
         "you suck at parking",
         "ys origin",
         "yu gi oh early days collection",
@@ -1211,10 +1163,9 @@
     },
     {
       "juego": "Overcooked",
-      "linea": "🟢 <b>Overcooked</b> — 📦 1 desde $44.990 · 🎮 2 desde US$1.94\n   🟢 Overcooked Special Edition −90%",
+      "linea": "🟢 <b>Overcooked</b> — 🎮 1 desde US$4.86\n   🟢 Overcooked! 2 −75%",
       "nombres": [
-        "overcooked 2",
-        "overcooked special edition"
+        "overcooked 2"
       ],
       "orden": 1,
       "slug": "overcooked"
@@ -1233,9 +1184,8 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $52.990\n   🟢 Pikmin 4",
+      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4",
       "nombres": [
-        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1578,7 +1528,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990 · 🎮 1 desde US$21.08\n   🟢 TRIANGLE STRATEGY −60%",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990 · 🎮 1 desde US$21.08\n   🟢 TRIANGLE STRATEGY −60%",
       "nombres": [
         "triangle strategy"
       ],
@@ -1670,5 +1620,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1014
+  "total": 979
 }
