@@ -41,6 +41,19 @@
     },
     {
       "boton": {
+        "callback_data": "a:f8d895e123",
+        "text": "⚙️ Keylocker | Turn Based Cyberp… · US$6.32"
+      },
+      "con_fisico": false,
+      "id": "f8d895e123",
+      "nivel": "compra",
+      "nombre": "Keylocker | Turn Based Cyberpunk Action",
+      "pct": 45.0,
+      "texto": "🟢 <b>COMPRA YA</b> · −45%\n<b>Keylocker | Turn Based Cyberpunk Action</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · Cyberpunk 2077\n💰 <b>US$6.32</b> ≈ $6.401 en 🇨🇱 Chile\n   Precio en la tienda: $6.398 CLP\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$11.49 → ahorras US$5.17 · ⏳ termina el 13 ene (en 22 días)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/keylocker-turn-based-cyberpunk-action-switch/\">US$6.32</a> ← el más barato\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/keylocker-turn-based-cyberpunk-action-switch/\">US$6.44</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/keylocker-turn-based-cyberpunk-action-switch/\">US$6.78</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/keylocker-turn-based-cyberpunk-action-switch/\">US$6.92</a>\n   🇨🇴 <a href=\"https://www.nintendo.com/es-co/store/products/keylocker-turn-based-cyberpunk-action-switch/\">US$7.82</a>\n   El más caro: 🇺🇸 US$10.99\n📈 Mínimo US$6.32 (22 dic en 🇨🇱 Chile)\n   █████████████████████████████▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/keylocker-turn-based-cyberpunk-action-switch/\">Ver en la eShop de Chile</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:2c152fec19",
         "text": "⚙️ VA-11 Hall-A: Cyberpunk Barte… · $39.990"
       },
@@ -65,5 +78,5 @@
     }
   ],
   "juego": "Cyberpunk 2077",
-  "revision": "2026-12-22T16:20:50Z"
+  "revision": "2026-12-22T18:21:59Z"
 }

@@ -77,6 +77,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:0d0ba5f429",
+        "text": "⚙️ Mortal Kombat 11 · $19.990"
+      },
+      "id": "0d0ba5f429",
+      "nivel": "normal",
+      "nombre": "Mortal Kombat 11",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Mortal Kombat 11 (usado)</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$19.990</b> en 8 Bits\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $19.990 (22 dic, 8 Bits) · máximo $19.990\n   Historial recién empezando: en 7 días sabré su precio típico\n🎮 Digital: US$35.24 ≈ $35.690 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $15.700 y además se puede revender\n🔎 Confianza baja: una sola tienda y 1 día de historial\n🛒 <a href=\"https://8-bits.cl/products/usado-mortal-kombat-11-nsw\">Ir a comprar en 8 Bits</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:ab7fc3e0b6",
         "text": "⚙️ Mortal Kombat 11 · $44.990"
       },
@@ -89,5 +101,5 @@
     }
   ],
   "juego": "Mortal Kombat",
-  "revision": "2026-12-22T16:20:50Z"
+  "revision": "2026-12-22T18:21:59Z"
 }
