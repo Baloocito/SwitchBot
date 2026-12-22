@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 49,
+    "Lider": 50,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 831,
+  "fisicos": 832,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-22T08:18:33Z",
+  "revision": "2026-12-22T09:20:24Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -100,7 +100,7 @@
     },
     {
       "juego": "Borderlands",
-      "linea": "🟢 <b>Borderlands</b> — 📦 1 desde $24.990 · 🎮 4 desde US$4.16\n   🟢 Borderlands: Game of the Year Edition −80%",
+      "linea": "🟢 <b>Borderlands</b> — 📦 2 desde $24.990 · 🎮 4 desde US$4.16\n   🟢 Borderlands: Game of the Year Edition −80%",
       "nombres": [
         "borderlands 3 ultimate edition",
         "borderlands game of the year edition",
@@ -649,7 +649,7 @@
     },
     {
       "juego": "Metroid",
-      "linea": "⚪ <b>Metroid</b> — 📦 4 desde $44.990",
+      "linea": "⚪ <b>Metroid</b> — 📦 4 desde $46.990",
       "nombres": [
         "metroid dread",
         "metroid prime 4 beyond",
@@ -1620,5 +1620,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 979
+  "total": 980
 }
