@@ -27,6 +27,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:01b1ebf045",
+        "text": "⚙️ NARUTO: Ultimate Ninja STORM · $34.990"
+      },
+      "id": "01b1ebf045",
+      "nivel": "compra",
+      "nombre": "NARUTO: Ultimate Ninja STORM",
+      "pct": 0,
+      "texto": "🟢 <b>COMPRA YA</b>\n<b>NARUTO: Ultimate Ninja STORM</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$34.990</b> en Sniper\n💡 Es el precio más bajo que he visto\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $34.990 (4 dic, Sniper) · típico $34.990 · máximo $34.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 20 días\n🎮 Digital: US$17.42 ≈ $17.495 en 🇨🇦 Canadá\n   ➜ El digital es $17.495 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($34.990): el descuento no es real\n🔎 Confianza media: 1 tienda y 20 días de historial\n🛒 <a href=\"https://sniper.cl/products/naruto-shippuden-ultimate-ninja-storm-4-nsw-sniper\">Ir a comprar en Sniper</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:d7e022fb36",
         "text": "⚙️ NARUTO SHIPPUDEN: Ultimate Ni… · $39.900"
       },
@@ -39,5 +51,5 @@
     }
   ],
   "juego": "Naruto",
-  "revision": "2026-12-23T22:20:20Z"
+  "revision": "2026-12-23T23:21:45Z"
 }
