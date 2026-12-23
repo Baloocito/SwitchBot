@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 70,
+    "Lider": 71,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 838,
+  "fisicos": 834,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-23T17:42:28Z",
+  "revision": "2026-12-23T19:20:34Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -81,7 +81,7 @@
     },
     {
       "juego": "Batman",
-      "linea": "🟢 <b>Batman</b> — 📦 1 desde $69.900 · 🎮 1 desde US$31.80\n   🟢 LEGO Batman: Legacy of the Dark Knight −40%",
+      "linea": "🟢 <b>Batman</b> — 🎮 1 desde US$31.80\n   🟢 LEGO Batman: Legacy of the Dark Knight −40%",
       "nombres": [
         "lego batman legacy of the dark knight"
       ],
@@ -100,7 +100,7 @@
     },
     {
       "juego": "Borderlands",
-      "linea": "🟢 <b>Borderlands</b> — 📦 2 desde $24.990 · 🎮 4 desde US$4.17\n   🟢 Borderlands: Game of the Year Edition −80%",
+      "linea": "🟢 <b>Borderlands</b> — 📦 1 desde $24.990 · 🎮 4 desde US$4.17\n   🟢 Borderlands: Game of the Year Edition −80%",
       "nombres": [
         "borderlands 3 ultimate edition",
         "borderlands game of the year edition",
@@ -137,7 +137,7 @@
     },
     {
       "juego": "Celeste",
-      "linea": "🟢 <b>Celeste</b> — 📦 2 desde $49.990\n   🟢 Celeste",
+      "linea": "🟢 <b>Celeste</b> — 📦 1 desde $79.990\n   🟢 Celeste",
       "nombres": [
         "celeste"
       ],
@@ -441,7 +441,7 @@
     },
     {
       "juego": "Hollow Knight",
-      "linea": "🟢 <b>Hollow Knight</b> — 📦 4 desde $36.990 · 🎮 4 desde US$2.47\n   🟢 Hollow Knight −50%",
+      "linea": "🟢 <b>Hollow Knight</b> — 📦 5 desde $36.990 · 🎮 4 desde US$2.47\n   🟢 Hollow Knight −50%",
       "nombres": [
         "hollow knight",
         "hollow knight nintendo switch 2 edition",
@@ -518,7 +518,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $12.900 · 🎮 9 desde US$1.98\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $12.900 · 🎮 9 desde US$1.98\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
@@ -527,7 +527,6 @@
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
-        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -576,7 +575,6 @@
         "mario golf super rush",
         "mario kart 8 deluxe",
         "mario luigi brothership",
-        "mario party superstars",
         "mario rabbids kingdom battle",
         "mario rabbids sparks of hope",
         "mario tennis aces",
@@ -584,20 +582,21 @@
         "mario vs donkey kong",
         "new super mario bros u deluxe",
         "super mario bros wonder",
-        "super mario odyssey",
+        "super mario galaxy 2",
         "super mario party jamboree",
-        "super mario party jamboree jamboree tv"
+        "super mario party jamboree jamboree tv",
+        "super mario rpg"
       ],
       "orden": 1,
       "slug": "mario"
     },
     {
       "juego": "Mario Kart World",
-      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.900",
+      "linea": "🟠 <b>Mario Kart World</b> — 📦 1 desde $72.990",
       "nombres": [
         "mario kart world"
       ],
-      "orden": 4,
+      "orden": 3,
       "slug": "mario-kart-world"
     },
     {
@@ -742,7 +741,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 2 desde $34.990\n   🟢 OKAMI HD",
+      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990\n   🟢 OKAMI HD",
       "nombres": [
         "okami hd"
       ],
@@ -1207,8 +1206,9 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 6 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
+        "pokemon legends z a",
         "pokemon legends za 2",
         "pokemon scarlet",
         "pokemon shield",
@@ -1347,10 +1347,9 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $29.990 · 🎮 8 desde US$6.72\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 5 desde $29.990 · 🎮 8 desde US$6.72\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
-        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1385,7 +1384,7 @@
     },
     {
       "juego": "Split Fiction / It Takes Two",
-      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 2 desde $44.990",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $44.990",
       "nombres": [
         "it takes two"
       ],
@@ -1394,16 +1393,16 @@
     },
     {
       "juego": "Star Fox",
-      "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $69.690",
+      "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $50.990\n   🟢 Star Fox",
       "nombres": [
         "star fox"
       ],
-      "orden": 4,
+      "orden": 1,
       "slug": "star-fox"
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $14.900 · 🎮 14 desde US$4.06\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $14.900 · 🎮 14 desde US$4.06\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1412,7 +1411,6 @@
         "star wars dark forces remaster",
         "star wars episode i jedi power battles",
         "star wars episode i racer",
-        "star wars heritage pack",
         "star wars jedi knight jedi academy",
         "star wars knights of the old republic",
         "star wars knights of the old republic ii the sith lords",
@@ -1465,7 +1463,7 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $66.990",
+      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $54.990",
       "nombres": [
         "super smash bros ultimate"
       ],
@@ -1487,7 +1485,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 6 desde $29.900 · 🎮 9 desde US$7.22\n   🟢 Tales of Symphonia Remastered −75%",
+      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900 · 🎮 9 desde US$7.22\n   🟢 Tales of Symphonia Remastered −75%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of berseria remastered",
@@ -1541,7 +1539,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990 · 🎮 1 desde US$21.14\n   🟢 TRIANGLE STRATEGY −60%",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990 · 🎮 1 desde US$21.14\n   🟢 TRIANGLE STRATEGY −60%",
       "nombres": [
         "triangle strategy"
       ],
@@ -1634,5 +1632,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 995
+  "total": 987
 }
