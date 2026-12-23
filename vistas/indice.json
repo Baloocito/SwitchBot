@@ -11,10 +11,10 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 832,
+  "fisicos": 833,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-23T10:20:04Z",
+  "revision": "2026-12-23T10:34:11Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -1341,9 +1341,10 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 5 desde $29.990 · 🎮 8 desde US$6.72\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $29.990 · 🎮 8 desde US$6.72\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
+        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1396,7 +1397,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $14.900 · 🎮 14 desde US$4.06\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 7 desde $14.900 · 🎮 14 desde US$4.06\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1405,6 +1406,8 @@
         "star wars dark forces remaster",
         "star wars episode i jedi power battles",
         "star wars episode i racer",
+        "star wars heritage pack",
+        "star wars jedi knight collection europeo",
         "star wars jedi knight jedi academy",
         "star wars knights of the old republic",
         "star wars knights of the old republic ii the sith lords",
@@ -1627,5 +1630,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 981
+  "total": 984
 }
