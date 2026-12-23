@@ -92,6 +92,30 @@
     },
     {
       "boton": {
+        "callback_data": "a:488c2b01cf",
+        "text": "⚙️ Minecraft S2 · $30.990"
+      },
+      "id": "488c2b01cf",
+      "nivel": "normal",
+      "nombre": "Minecraft",
+      "pct": 3.1,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Minecraft</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$30.990</b> en Bestmart\n💡 Está a su precio de siempre\n   Ahorras $1.000 frente a su precio típico ($31.990)\n🏷️ La tienda marca «antes $39.990» (−23%)\n🏬 <b>Comparación (4 tiendas)</b>\n   🥇 <a href=\"https://bestmart.cl/products/juego-minecraft-nintendo-switch-2\">$30.990 Bestmart</a>\n   🥈 <a href=\"https://www.todojuegos.cl/Productos/NS2/Minecraft-Nintendo-Switch-2/?ref=buscador\">$34.900 TodoJuegos</a> (+$3.910)\n   🥉 <a href=\"https://www.paris.cl/minecraft-nintendo-switch-2-juego-fisico-con-super-mario-mash-up-pack-MKTKFUHIIG.html\">$34.990 Paris</a> 🏪 PHONE STORE GLOBAL (+$4.000)\n   ▫️ <a href=\"https://8-bits.cl/products/minecraft-nintendo-switch-2\">$39.990 8 Bits</a> (+$9.000)\n📈 Mínimo $26.990 (24 nov, Falabella) · típico $30.990 · máximo $34.990\n   ▁▁▁▁▁▁▁███████████████████████  últimos 30 días\n🎮 Digital: US$13.12 ≈ $13.177 en 🇧🇷 Brasil (−25%)\n   ➜ El digital es $17.813 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($30.990): el descuento no es real\n💼 <b>Margen</b>: las otras tiendas lo venden a $37.445 → ~$6.455 (17%) de diferencia\n🔎 Confianza alta: 4 tiendas y 69 días de historial\n🛒 <a href=\"https://bestmart.cl/products/juego-minecraft-nintendo-switch-2\">Ir a comprar en Bestmart</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
+        "callback_data": "a:b467fe05da",
+        "text": "⚙️ Minecraft Dungeons II S2 · $42.990"
+      },
+      "id": "b467fe05da",
+      "nivel": "normal",
+      "nombre": "Minecraft Dungeons II",
+      "pct": 2.3,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Minecraft Dungeons II</b>\n🕹️ Switch 2 · 📦 Físico\n💰 <b>$42.990</b> en Paris\n💡 Está a su precio de siempre\n   Ahorras $1.010 frente a su precio típico ($44.000)\n🏷️ La tienda marca «antes $59.990» (−28%)\n🏬 <b>Comparación (6 tiendas)</b>\n   🥇 <a href=\"https://www.paris.cl/juego-nintendo-switch-2-minecraft-dungeons-ii-deluxe-edition-600423999.html\">$42.990 Paris</a>\n   🥈 <a href=\"https://www.todojuegos.cl/Productos/NS2/Minecraft-Dungeons-II-Deluxe-Edition/?ref=buscador\">$44.900 TodoJuegos</a> (+$1.910)\n   🥉 <a href=\"https://bestmart.cl/products/juego-minecraft-dungeons-ii-deluxe-nintendo-switch-2\">$54.990 Bestmart</a> (+$12.000)\n   ▫️ <a href=\"https://8-bits.cl/products/minecraft-dungeons-ii-deluxe-edition-nintendo-switch-2\">$54.990 8 Bits</a> (+$12.000)\n   ▫️ <a href=\"https://sniper.cl/products/minecraft-dungeons-ii-deluxe-edition-nintendo-switch-2\">$54.990 Sniper</a> (+$12.000)\n   ▫️ <a href=\"https://megagames.cl/producto/switch/juegos-nsw/minecraft-dungeons-ii-nsw2/\">$54.990 MegaGames</a> (+$12.000)\n📈 Mínimo $41.990 (26 nov, Paris) · típico $44.000 · máximo $54.990\n   ▅▅▁▁▁▁▁▁▁▁███▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂  últimos 30 días\n🎮 Digital: US$16.46 ≈ $16.531 en 🇧🇷 Brasil (−33%)\n   ➜ El digital es $26.459 más barato, pero no se puede revender\n📅 Antes de Ofertas de fin de año eShop estaba a $41.990: ¡hoy está MÁS CARO!\n💼 <b>Margen</b>: las otras tiendas lo venden a $54.990 → ~$12.000 (22%) de diferencia\n🔎 Confianza alta: 6 tiendas y 71 días de historial\n🛒 <a href=\"https://www.paris.cl/juego-nintendo-switch-2-minecraft-dungeons-ii-deluxe-edition-600423999.html\">Ir a comprar en Paris</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:6084ec0b89",
         "text": "⚙️ Minecraft Dungeons II · $54.900"
       },
@@ -104,5 +128,5 @@
     }
   ],
   "juego": "Minecraft",
-  "revision": "2026-12-23T14:21:33Z"
+  "revision": "2026-12-23T16:22:21Z"
 }
