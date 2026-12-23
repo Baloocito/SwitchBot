@@ -1988,6 +1988,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/inside-switch/"
   },
+  "0520dce9ce": {
+    "clave": "spyro a realm beyond|Switch 2",
+    "juego": "Crash / Spyro",
+    "min": null,
+    "moneda": "CLP",
+    "nombre": "Spyro: A Realm Beyond",
+    "plataforma": "Switch 2",
+    "precio": 69900.0,
+    "saga": "crash-spyro",
+    "tienda": "TodoJuegos",
+    "tipo": "fisico",
+    "url": "https://www.todojuegos.cl/Productos/NS2/Spyro--A-Realm-Beyond/?ref=buscador"
+  },
   "0525e48dfd": {
     "clave": "70010000111577",
     "juego": "🔍 Otros juegos",
@@ -11207,13 +11220,13 @@
   },
   "1eabaf9b27": {
     "clave": "it takes two|Switch 2",
-    "juego": "Split Fiction / It Takes Two",
+    "juego": "🔍 Otros juegos",
     "min": 39000.0,
     "moneda": "CLP",
     "nombre": "It Takes Two",
     "plataforma": "Switch 2",
     "precio": 49900.0,
-    "saga": "split-fiction-it-takes-two",
+    "saga": "otros-juegos",
     "tienda": "TodoJuegos",
     "tipo": "fisico",
     "url": "https://www.todojuegos.cl/Productos/NS2/It-Takes-Two--Europeo-/?ref=buscador"
@@ -19553,13 +19566,13 @@
   },
   "3469f303ec": {
     "clave": "celeste|Switch",
-    "juego": "🔍 Otros juegos",
+    "juego": "Celeste",
     "min": 44990.0,
     "moneda": "CLP",
     "nombre": "Celeste",
     "plataforma": "Switch",
     "precio": 49990.0,
-    "saga": "otros-juegos",
+    "saga": "celeste",
     "tienda": "8 Bits",
     "tipo": "fisico",
     "url": "https://8-bits.cl/products/celeste-nsw-re-run"
@@ -19675,11 +19688,11 @@
     "moneda": "CLP",
     "nombre": "Persona 5 Royal",
     "plataforma": "Switch",
-    "precio": 49990.0,
+    "precio": 149990.0,
     "saga": "persona",
-    "tienda": "MegaGames",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://megagames.cl/producto/switch/juegos-nsw/persona-5-royal-nintendo-switch/"
+    "url": "https://www.falabella.com/falabella-cl/product/148486009/Persona-5-Royal-One-More-Ed.-Switch-Fisico-Sniper"
   },
   "34c7b345bd": {
     "clave": "70010000086085",
@@ -21315,9 +21328,9 @@
     "plataforma": "Switch",
     "precio": 54990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/chocobos-dungeon-import-switch-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/156716409/chocobos-dungeon-import-switch-sniper"
   },
   "39505905c0": {
     "clave": "70010000027532",
@@ -25659,7 +25672,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/161470441/nerf-legends-nintendo-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/161470443/nerf-legends-nintendo-switch"
   },
   "44f0c8e280": {
     "clave": "70010000097391",
@@ -29750,11 +29763,11 @@
     "moneda": "CLP",
     "nombre": "EA SPORTS FC 26",
     "plataforma": "Switch 2",
-    "precio": 7990.0,
+    "precio": 14900.0,
     "saga": "ea-sports-fc",
-    "tienda": "Falabella",
+    "tienda": "TodoJuegos",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/17548868/Juego-Ea-Sports-Fc-26-Latam-Ns2-Electronic-Arts"
+    "url": "https://www.todojuegos.cl/Productos/NS2/EA-Sports-FC-26/?ref=buscador"
   },
   "50eeb83e62": {
     "clave": "70010000092657",
@@ -38891,9 +38904,9 @@
     "plataforma": "Switch",
     "precio": 59990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148196827/Crypt-Custodian-Switch-SniperCL"
+    "url": "https://sniper.cl/products/crypt-custodian-switch-snipercl"
   },
   "68557eca9d": {
     "clave": "snipperclip|Switch",
@@ -39378,13 +39391,13 @@
   },
   "6987f1347e": {
     "clave": "super mario 3d world bowsers fury|Switch",
-    "juego": "Mario",
+    "juego": "🔍 Otros juegos",
     "min": 49000.0,
     "moneda": "CLP",
     "nombre": "Super Mario 3D World + Bowser’s Fury",
     "plataforma": "Switch",
     "precio": 54990.0,
-    "saga": "mario",
+    "saga": "otros-juegos",
     "tienda": "Paris",
     "tipo": "fisico",
     "url": "https://www.paris.cl/juego-nintendo-switch-super-mario-3d-world-bowsers-fury-678427999.html"
@@ -42520,7 +42533,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148486454/Deathsmile-1-2-Nintendo-Switch-Sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/152347498/deathsmile-1-2-nintendo-switch-sniper"
   },
   "71ee836761": {
     "clave": "70010000033131",
@@ -47692,9 +47705,9 @@
     "plataforma": "Switch",
     "precio": 99990.0,
     "saga": "otros-juegos",
-    "tienda": "Paris",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/super-robot-wars-y-import-switch-snipercl-MKA6SLTTHQ.html"
+    "url": "https://www.falabella.com/falabella-cl/product/148191748/Super-Robot-Wars-Y-Import-Switch-SniperCL"
   },
   "7f8e1816da": {
     "clave": "70010000024308",
@@ -65467,6 +65480,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/girls-force-2-rising-academy-switch/"
   },
+  "af6bf88a0f": {
+    "clave": "i am setsuna|Switch",
+    "juego": "🔍 Otros juegos",
+    "min": 55000.0,
+    "moneda": "CLP",
+    "nombre": "I Am Setsuna",
+    "plataforma": "Switch",
+    "precio": 55000.0,
+    "saga": "otros-juegos",
+    "tienda": "Paris",
+    "tipo": "fisico",
+    "url": "https://www.paris.cl/i-am-setsuna-nintendo-switch-MK1OHSCF0W.html"
+  },
   "af8172cd80": {
     "clave": "70010000047640",
     "juego": "🔍 Otros juegos",
@@ -67801,11 +67827,11 @@
     "moneda": "CLP",
     "nombre": "Space Adventure Cobra - The Awakening",
     "plataforma": "Switch",
-    "precio": 50000.0,
+    "precio": 59990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/158614362/space-adventure-cobra-the-awakening-nintendo-switch"
+    "url": "https://sniper.cl/products/space-adventure-cobra-the-awakening-switch-snipercl"
   },
   "b58632304e": {
     "clave": "70010000087498",
@@ -68895,9 +68921,9 @@
     "plataforma": "Switch",
     "precio": 59990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/mary-skelter-finale-switch-fisico-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/124783751/Mary-Skelter-Finale-Switch-Fisico-Sniper"
   },
   "b850467682": {
     "clave": "70010000040076",
@@ -70806,9 +70832,9 @@
     "plataforma": "Switch",
     "precio": 29990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/112694577/Atv-Drift-Tricks-Switch-Fisico-Sniper"
+    "url": "https://www.paris.cl/atv-drift-and-tricks-switch-sniper-MKF4TXOGW1.html"
   },
   "bd497f5af8": {
     "clave": "virche evermore error salvation|Switch",
@@ -70819,9 +70845,9 @@
     "plataforma": "Switch",
     "precio": 64990.0,
     "saga": "otros-juegos",
-    "tienda": "Sniper",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://sniper.cl/products/virche-evermore-error-salvation-switch-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/126902717/Virche-Evermore-ErroR-Salvation-Switch-Sniper"
   },
   "bd51f53a1b": {
     "clave": "70010000004110",
@@ -73851,6 +73877,19 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/kemono-teatime-switch/"
+  },
+  "c593c4acc0": {
+    "clave": "mega man dual override|Switch 2",
+    "juego": "Mega Man",
+    "min": null,
+    "moneda": "CLP",
+    "nombre": "Mega Man: Dual Override",
+    "plataforma": "Switch 2",
+    "precio": 49900.0,
+    "saga": "mega-man",
+    "tienda": "TodoJuegos",
+    "tipo": "fisico",
+    "url": "https://www.todojuegos.cl/Productos/NS2/Mega-Man-Dual-Override/?ref=buscador"
   },
   "c594257b46": {
     "clave": "70010000064012",
@@ -80205,9 +80244,9 @@
     "plataforma": "Switch",
     "precio": 49990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/148479125/Turnip-Boy-Robs-a-Bank-Switch"
+    "url": "https://www.paris.cl/turnip-boy-robs-a-bank-switch-MK3AFFBALW.html"
   },
   "d61d78c13c": {
     "clave": "70010000068807",
@@ -82946,11 +82985,11 @@
     "moneda": "CLP",
     "nombre": "Fae Farm",
     "plataforma": "Switch",
-    "precio": 48990.0,
+    "precio": 24990.0,
     "saga": "otros-juegos",
-    "tienda": "Bestmart",
+    "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://bestmart.cl/products/fae-farm"
+    "url": "https://www.falabella.com/falabella-cl/product/151771312/fae-farm-switch-fisico-sniper"
   },
   "dd551300a7": {
     "clave": "70010000083710",
@@ -86794,11 +86833,11 @@
     "moneda": "CLP",
     "nombre": "Super Mario Party Jamboree",
     "plataforma": "Switch",
-    "precio": 54990.0,
+    "precio": 66990.0,
     "saga": "mario",
     "tienda": "Paris",
     "tipo": "fisico",
-    "url": "https://www.paris.cl/juego-nintendo-switch-super-mario-party-jamboree-991213999.html"
+    "url": "https://www.paris.cl/super-mario-party-jamboree-nintendo-switch-MK3FPYMZMO.html"
   },
   "e77d17e167": {
     "clave": "70010000105604",
