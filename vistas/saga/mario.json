@@ -87,6 +87,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:c06883b113",
+        "text": "⚙️ Mario Party Superstars · $54.990"
+      },
+      "id": "c06883b113",
+      "nivel": "normal",
+      "nombre": "Mario Party Superstars",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Mario Party Superstars</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$54.990</b> en 8 Bits\n💡 Está a su precio de siempre\n🏬 <b>Comparación (4 tiendas)</b>\n   🥇 <a href=\"https://8-bits.cl/products/mario-party-superstars-nsw\">$54.990 8 Bits</a>\n   🥈 <a href=\"https://sniper.cl/products/mario-party-superstars-nintendo-switch-sniper\">$59.990 Sniper</a> (+$5.000)\n   🥉 <a href=\"https://www.paris.cl/mario-party-superstars-nintendo-switch-MKZIHIH1SQ.html\">$69.990 Paris</a> 🏪 Tienda RetroGamers (+$15.000)\n   ▫️ <a href=\"https://www.falabella.com/falabella-cl/product/157596577/mario-party-superstars-nintendo-switch/157596578\">$70.000 Falabella</a> (+$15.010)\n📈 Mínimo $44.990 (2 dic, Paris) · típico $54.990 · máximo $54.990\n   ██▅▅▅▅▅▅▁▅▅▅██████████████████  últimos 30 días\n🎮 Digital: US$58.30 ≈ $58.552 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $3.562 y además se puede revender\n📅 Antes de Ofertas de fin de año eShop estaba a $49.990: ¡hoy está MÁS CARO!\n💼 <b>Margen</b>: las otras tiendas lo venden a $64.995 → ~$10.005 (15%) de diferencia\n🔎 Confianza alta: 4 tiendas y 71 días de historial\n🛒 <a href=\"https://8-bits.cl/products/mario-party-superstars-nsw\">Ir a comprar en 8 Bits</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:7328910a87",
         "text": "⚙️ Mario + Rabbids Kingdom Battle · $29.900"
       },
@@ -171,5 +183,5 @@
     }
   ],
   "juego": "Mario",
-  "revision": "2026-12-23T08:20:02Z"
+  "revision": "2026-12-23T09:19:55Z"
 }
