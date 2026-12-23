@@ -67,6 +67,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:1928511d93",
+        "text": "⚙️ DRAGON BALL XENOVERSE 2 for N… · $19.900"
+      },
+      "id": "1928511d93",
+      "nivel": "compra",
+      "nombre": "DRAGON BALL XENOVERSE 2 for Nintendo Switch",
+      "pct": 33.4,
+      "texto": "🟢 <b>COMPRA YA</b> · −33%\n<b>DRAGON BALL XENOVERSE 2 for Nintendo Switch</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$19.900</b> en TodoJuegos\n💡 33% bajo su precio típico\n   Ahorras $10.000 frente a su precio típico ($29.900)\n🏬 <b>Comparación (2 tiendas)</b>\n   🥇 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Dragon-Ball-Xenoverse-2/?ref=buscador\">$19.900 TodoJuegos</a>\n   🥈 <a href=\"https://sniper.cl/products/dragon-ball-xenoverse-2-juego-fisico-switch-sniper-game\">$39.990 Sniper</a> (+$20.090)\n📈 Mínimo $19.000 (27 oct, TodoJuegos) · típico $29.900 · máximo $29.900\n   ███▁▁▁▁▁▁▁▁█████▂▂▂▂▂▂▂▂▂▂▂▂▂▂  últimos 30 días\n🎮 Digital: US$3.24 ≈ $3.254 en 🇨🇱 Chile (−75%)\n   ➜ El digital es $16.646 más barato, pero no se puede revender\n📅 Antes de Ofertas de fin de año eShop estaba a $19.000: ¡hoy está MÁS CARO!\n🔎 Confianza media: 2 tiendas y 65 días de historial\n🛒 <a href=\"https://www.todojuegos.cl/Productos/NSWI/Dragon-Ball-Xenoverse-2/?ref=buscador\">Ir a comprar en TodoJuegos</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:26c383f9a9",
         "text": "⚙️ DRAGON BALL FighterZ · $29.990"
       },
@@ -75,18 +87,6 @@
       "nombre": "DRAGON BALL FighterZ",
       "pct": 0,
       "texto": "🟢 <b>COMPRA YA</b>\n<b>DRAGON BALL FighterZ (usado)</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$29.990</b> en 8 Bits\n💡 Es el precio más bajo que he visto\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $29.990 (14 oct, 8 Bits) · típico $29.990 · máximo $29.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$3.19 ≈ $3.204 en 🇨🇱 Chile (−84%)\n   ➜ El digital es $26.786 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($29.990): el descuento no es real\n🔎 Confianza media: 1 tienda y 70 días de historial\n🛒 <a href=\"https://8-bits.cl/products/usado-dragon-ball-fighterz-nsw-1\">Ir a comprar en 8 Bits</a>",
-      "tipo": "fisico"
-    },
-    {
-      "boton": {
-        "callback_data": "a:53438455ce",
-        "text": "⚙️ DRAGON BALL: THE BREAKERS · $27.990"
-      },
-      "id": "53438455ce",
-      "nivel": "compra",
-      "nombre": "DRAGON BALL: THE BREAKERS",
-      "pct": 0,
-      "texto": "🟢 <b>COMPRA YA</b>\n<b>DRAGON BALL: THE BREAKERS</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$27.990</b> en MegaGames\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $40.990» (−32%)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $27.990 (19 oct, MegaGames) · típico $27.990 · máximo $27.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$2.16 ≈ $2.169 en 🇨🇱 Chile (−85%)\n   ➜ El digital es $25.821 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($27.990): el descuento no es real\n📦 <b>Se está agotando</b>: estaba en 4 tiendas, hoy en 1\n🔎 Confianza media: 1 tienda y 65 días de historial\n🛒 <a href=\"https://megagames.cl/producto/switch/juegos-nsw/dragon-ball-the-breakers-nsw/\">Ir a comprar en MegaGames</a>",
       "tipo": "fisico"
     },
     {
@@ -164,5 +164,5 @@
     }
   ],
   "juego": "Dragon Ball",
-  "revision": "2026-12-23T01:22:14Z"
+  "revision": "2026-12-23T02:52:56Z"
 }
