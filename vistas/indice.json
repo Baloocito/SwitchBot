@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 85,
+    "Lider": 86,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 845,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-24T18:20:48Z",
+  "revision": "2026-12-24T20:20:35Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -518,11 +518,10 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 3 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
-        "lego dc super villains",
         "lego harry potter collection",
         "lego jurassic world",
         "lego party",
@@ -1630,5 +1629,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 990
+  "total": 989
 }
