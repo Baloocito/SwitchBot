@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 75,
+    "Lider": 76,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 847,
+  "fisicos": 849,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-24T01:22:32Z",
+  "revision": "2026-12-24T03:23:07Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -294,7 +294,7 @@
     },
     {
       "juego": "Dragon Ball",
-      "linea": "🟢 <b>Dragon Ball</b> — 📦 7 desde $27.990 · 🎮 6 desde US$2.14\n   🟢 DRAGON BALL: THE BREAKERS −85%",
+      "linea": "🟢 <b>Dragon Ball</b> — 📦 6 desde $27.990 · 🎮 6 desde US$2.14\n   🟢 DRAGON BALL: THE BREAKERS −85%",
       "nombres": [
         "dragon ball fighterz",
         "dragon ball sparking zero",
@@ -331,7 +331,7 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $7.990\n   🟢 EA SPORTS FC 26 −60%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $14.900\n   🟢 EA SPORTS FC 26 −56%",
       "nombres": [
         "ea sports fc 26",
         "ea sports fc 27"
@@ -473,12 +473,11 @@
     },
     {
       "juego": "Just Dance",
-      "linea": "🟢 <b>Just Dance</b> — 📦 6 desde $14.900\n   🟢 Just Dance 2017",
+      "linea": "🟢 <b>Just Dance</b> — 📦 5 desde $14.900\n   🟢 Just Dance 2017",
       "nombres": [
         "just dance 2017",
         "just dance 2021",
         "just dance 2024 edition",
-        "just dance decades of hits edicion limitada",
         "just dance decades of hits limited edition"
       ],
       "orden": 1,
@@ -773,7 +772,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 406 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 407 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a memoir blue",
@@ -979,6 +978,7 @@
         "onimusha warlords",
         "oninaki",
         "open roads",
+        "operation tango",
         "outer wilds",
         "owlboy",
         "pac man world 2 re pac",
@@ -1623,7 +1623,7 @@
     },
     {
       "juego": "Zelda",
-      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −27%",
+      "linea": "🟢 <b>Zelda</b> — 📦 14 desde $44.990\n   🟢 The Legend of Zelda: Ocarina of Time −20%",
       "nombres": [
         "adventure pack legend of zelda totk sniper",
         "cargo pouch compact zelda totk for n",
@@ -1642,5 +1642,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 998
+  "total": 997
 }
