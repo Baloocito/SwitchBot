@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 77,
+    "Lider": 78,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 848,
+  "fisicos": 842,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-24T05:21:01Z",
+  "revision": "2026-12-24T07:20:11Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -169,11 +169,10 @@
     },
     {
       "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990 · 🎮 2 desde US$5.50\n   🟢 Contra Anniversary Collection −60%",
+      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.50\n   🟢 Contra Anniversary Collection −60%",
       "nombres": [
         "contra anniversary collection",
-        "contra operation galuga",
-        "contra rogue corps"
+        "contra operation galuga"
       ],
       "orden": 1,
       "slug": "contra"
@@ -310,11 +309,9 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 18 desde $24.990 · 🎮 12 desde US$3.54\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 12 desde US$3.54\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
-        "dragon quest",
         "dragon quest builders",
-        "dragon quest builders 2",
         "dragon quest i ii hd 2d remake",
         "dragon quest ii luminaries of the legendary line",
         "dragon quest iii hd 2d remake",
@@ -473,11 +470,12 @@
     },
     {
       "juego": "Just Dance",
-      "linea": "🟢 <b>Just Dance</b> — 📦 5 desde $14.900\n   🟢 Just Dance 2017",
+      "linea": "🟢 <b>Just Dance</b> — 📦 6 desde $14.900\n   🟢 Just Dance 2017",
       "nombres": [
         "just dance 2017",
         "just dance 2021",
         "just dance 2024 edition",
+        "just dance decades of hits edicion limitada",
         "just dance decades of hits limited edition"
       ],
       "orden": 1,
@@ -570,7 +568,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 13 desde $29.990 · 🎮 1 desde US$7.61\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 12 desde $29.990 · 🎮 1 desde US$7.61\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -582,7 +580,6 @@
         "mario vs donkey kong",
         "new super mario bros u deluxe",
         "super mario bros wonder",
-        "super mario galaxy 2",
         "super mario party jamboree",
         "super mario party jamboree jamboree tv",
         "super mario rpg"
@@ -1471,15 +1468,6 @@
       "slug": "street-fighter"
     },
     {
-      "juego": "Super Smash Bros",
-      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $54.990",
-      "nombres": [
-        "super smash bros ultimate"
-      ],
-      "orden": 4,
-      "slug": "super-smash-bros"
-    },
-    {
       "juego": "Switch Sports",
       "linea": "🟢 <b>Switch Sports</b> — 📦 5 desde $7.990\n   🟢 EA SPORTS FC26 −81%",
       "nombres": [
@@ -1641,5 +1629,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 994
+  "total": 986
 }
