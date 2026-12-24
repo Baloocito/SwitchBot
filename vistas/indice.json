@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 76,
+    "Lider": 77,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 849,
+  "fisicos": 848,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-24T03:40:30Z",
+  "revision": "2026-12-24T05:21:01Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -124,7 +124,7 @@
     },
     {
       "juego": "Castlevania",
-      "linea": "🟢 <b>Castlevania</b> — 📦 10 desde $44.900\n   🟢 Castlevania Dominus Collection −19%",
+      "linea": "🟢 <b>Castlevania</b> — 📦 9 desde $44.900\n   🟢 Castlevania Dominus Collection −19%",
       "nombres": [
         "castlevania advance collection",
         "castlevania anniversary collection",
@@ -570,19 +570,17 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 15 desde $29.990 · 🎮 1 desde US$7.61\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 13 desde $29.990 · 🎮 1 desde US$7.61\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
         "mario kart 8 deluxe",
         "mario luigi brothership",
         "mario rabbids kingdom battle",
-        "mario rabbids sparks of hope",
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
         "new super mario bros u deluxe",
-        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario galaxy 2",
         "super mario party jamboree",
@@ -685,7 +683,7 @@
     },
     {
       "juego": "Monster Hunter",
-      "linea": "🟢 <b>Monster Hunter</b> — 📦 11 desde $17.990 · 🎮 1 desde US$32.99\n   🟢 Monster Hunter Stories 3: Twisted Reflection −45%",
+      "linea": "🟢 <b>Monster Hunter</b> — 📦 10 desde $17.990 · 🎮 1 desde US$32.99\n   🟢 Monster Hunter Stories 3: Twisted Reflection −45%",
       "nombres": [
         "monster hunter generations ultimate",
         "monster hunter rise",
@@ -1643,5 +1641,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 997
+  "total": 994
 }
