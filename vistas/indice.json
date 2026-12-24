@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 87,
+    "Lider": 88,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 845,
+  "fisicos": 844,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-24T21:19:28Z",
+  "revision": "2026-12-24T22:20:16Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -90,8 +90,9 @@
     },
     {
       "juego": "Bayonetta",
-      "linea": "🟢 <b>Bayonetta</b> — 📦 4 desde $44.990\n   🟢 Bayonetta 3",
+      "linea": "🟢 <b>Bayonetta</b> — 📦 5 desde $44.990\n   🟢 Bayonetta 3",
       "nombres": [
+        "bayonetta 2",
         "bayonetta 3",
         "bayonetta origins cereza and the lost demon"
       ],
@@ -1314,7 +1315,7 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 4 desde US$4.06\n   🟢 Shantae: Risky's Revenge - Director's Cut −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 4 desde US$4.06\n   🟢 Shantae: Risky's Revenge - Director's Cut −50%",
       "nombres": [
         "shantae",
         "shantae half genie hero",
@@ -1353,9 +1354,10 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 8 desde US$6.72\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000 · 🎮 8 desde US$6.72\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
+        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1630,5 +1632,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 990
+  "total": 991
 }

@@ -26,6 +26,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:e95850c67b",
+        "text": "⚙️ Bayonetta 2 · $152.969"
+      },
+      "id": "e95850c67b",
+      "nivel": "normal",
+      "nombre": "Bayonetta 2",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Bayonetta 2</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$152.969</b> en Falabella 🏪 <i>vende Nocnoc</i>\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $59.990 (2 dic, Paris) · máximo $152.969\n   ▁█  últimos 2 días\n🎮 Digital: US$48.71 ≈ $49.572 en 🇨🇦 Canadá\n   ➜ El digital es $103.397 más barato, pero no se puede revender\n📅 Antes de Ofertas de fin de año eShop estaba a $59.990: ¡hoy está MÁS CARO!\n🔎 Confianza baja: una sola tienda y 2 días de historial\n🛒 <a href=\"https://www.falabella.com/falabella-cl/product/161917343/videojuego-nintendo-bayonetta-2-para-switch\">Ir a comprar en Falabella</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:a3b2ef76a6",
         "text": "⚙️ Bayonetta 3 · $51.990"
       },
@@ -50,5 +62,5 @@
     }
   ],
   "juego": "Bayonetta",
-  "revision": "2026-12-24T21:19:28Z"
+  "revision": "2026-12-24T22:20:16Z"
 }
