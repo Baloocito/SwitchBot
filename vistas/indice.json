@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 88,
+    "Lider": 89,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 844,
+  "fisicos": 846,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-24T22:20:16Z",
+  "revision": "2026-12-24T23:30:26Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -224,7 +224,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $59.900 · 🎮 2 desde US$9.73\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 2 desde $34.990 · 🎮 2 desde US$9.73\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -358,7 +358,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990 · 🎮 21 desde US$4.64\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990 · 🎮 21 desde US$4.64\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
       "nombres": [
         "collection of saga final fantasy legend",
         "crisis core final fantasy vii reunion",
@@ -406,6 +406,15 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
+    },
+    {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -592,11 +601,11 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.900",
+      "linea": "🟠 <b>Mario Kart World</b> — 📦 1 desde $72.990",
       "nombres": [
         "mario kart world"
       ],
-      "orden": 4,
+      "orden": 3,
       "slug": "mario-kart-world"
     },
     {
@@ -621,7 +630,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 4 desde $34.900 · 🎮 6 desde US$3.40\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $34.900 · 🎮 6 desde US$3.40\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -630,7 +639,6 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
-        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -1199,8 +1207,9 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $52.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
+        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1315,7 +1324,7 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 4 desde US$4.06\n   🟢 Shantae: Risky's Revenge - Director's Cut −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 4 desde US$4.06\n   🟢 Shantae: Risky's Revenge - Director's Cut −50%",
       "nombres": [
         "shantae",
         "shantae half genie hero",
@@ -1354,10 +1363,9 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000 · 🎮 8 desde US$6.72\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 8 desde US$6.72\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
-        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1632,5 +1640,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 991
+  "total": 992
 }
