@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 83,
+    "Lider": 84,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 845,
+  "fisicos": 846,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-24T14:21:54Z",
+  "revision": "2026-12-24T16:21:13Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -100,7 +100,7 @@
     },
     {
       "juego": "Borderlands",
-      "linea": "🟢 <b>Borderlands</b> — 📦 1 desde $24.990 · 🎮 4 desde US$4.17\n   🟢 Borderlands: Game of the Year Edition −80%",
+      "linea": "🟢 <b>Borderlands</b> — 📦 2 desde $24.990 · 🎮 4 desde US$4.17\n   🟢 Borderlands: Game of the Year Edition −80%",
       "nombres": [
         "borderlands 3 ultimate edition",
         "borderlands game of the year edition",
@@ -137,7 +137,7 @@
     },
     {
       "juego": "Celeste",
-      "linea": "🟢 <b>Celeste</b> — 📦 1 desde $79.990\n   🟢 Celeste",
+      "linea": "🟢 <b>Celeste</b> — 📦 2 desde $49.990\n   🟢 Celeste",
       "nombres": [
         "celeste"
       ],
@@ -309,9 +309,10 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 12 desde US$3.54\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 14 desde $34.990 · 🎮 12 desde US$3.54\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest builders",
+        "dragon quest builders 2",
         "dragon quest i ii hd 2d remake",
         "dragon quest ii luminaries of the legendary line",
         "dragon quest iii hd 2d remake",
@@ -405,15 +406,6 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
-    },
-    {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -527,7 +519,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
@@ -536,6 +528,7 @@
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
+        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -578,7 +571,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 15 desde $29.990 · 🎮 1 desde US$7.61\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 13 desde $29.990 · 🎮 1 desde US$7.61\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -591,8 +584,6 @@
         "mario vs donkey kong",
         "new super mario bros u deluxe",
         "super mario bros wonder",
-        "super mario bros wonder meetup in bellabel park",
-        "super mario galaxy 2",
         "super mario party jamboree",
         "super mario party jamboree jamboree tv",
         "super mario rpg"
@@ -602,11 +593,11 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "🟠 <b>Mario Kart World</b> — 📦 1 desde $72.990",
+      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.900",
       "nombres": [
         "mario kart world"
       ],
-      "orden": 3,
+      "orden": 4,
       "slug": "mario-kart-world"
     },
     {
@@ -648,10 +639,9 @@
     },
     {
       "juego": "Metal Gear",
-      "linea": "🟢 <b>Metal Gear</b> — 📦 6 desde $49.990\n   🟢 METAL GEAR SOLID: MASTER COLLECTION VOL.2 DAY 1 ED",
+      "linea": "🟢 <b>Metal Gear</b> — 📦 4 desde $49.990\n   🟢 METAL GEAR SOLID: MASTER COLLECTION VOL.2 DAY 1 ED",
       "nombres": [
         "metal gear solid master collection vol 1",
-        "metal gear solid master collection vol 2",
         "metal gear solid master collection vol 2 day 1 ed",
         "metal gear solid master collection vol 2 day one ed",
         "metal gear solid master collection vol 2 day one edition"
@@ -751,7 +741,7 @@
     },
     {
       "juego": "Okami",
-      "linea": "🟢 <b>Okami</b> — 📦 1 desde $39.990\n   🟢 OKAMI HD",
+      "linea": "🟢 <b>Okami</b> — 📦 2 desde $34.990\n   🟢 OKAMI HD",
       "nombres": [
         "okami hd"
       ],
@@ -1413,16 +1403,16 @@
     },
     {
       "juego": "Star Fox",
-      "linea": "🟢 <b>Star Fox</b> — 📦 1 desde $50.990\n   🟢 Star Fox",
+      "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $69.690",
       "nombres": [
         "star fox"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "star-fox"
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $14.900 · 🎮 14 desde US$4.07\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $14.900 · 🎮 14 desde US$4.07\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1431,6 +1421,7 @@
         "star wars dark forces remaster",
         "star wars episode i jedi power battles",
         "star wars episode i racer",
+        "star wars heritage pack",
         "star wars jedi knight jedi academy",
         "star wars knights of the old republic",
         "star wars knights of the old republic ii the sith lords",
@@ -1496,7 +1487,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 6 desde $29.900 · 🎮 9 desde US$7.12\n   🟢 Tales of Symphonia Remastered −75%",
+      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $29.900 · 🎮 9 desde US$7.12\n   🟢 Tales of Symphonia Remastered −75%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of berseria remastered",
@@ -1643,5 +1634,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 995
+  "total": 996
 }
