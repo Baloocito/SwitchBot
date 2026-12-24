@@ -92,6 +92,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:53438455ce",
+        "text": "⚙️ DRAGON BALL: THE BREAKERS · $27.990"
+      },
+      "id": "53438455ce",
+      "nivel": "compra",
+      "nombre": "DRAGON BALL: THE BREAKERS",
+      "pct": 0,
+      "texto": "🟢 <b>COMPRA YA</b>\n<b>DRAGON BALL: THE BREAKERS</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$27.990</b> en MegaGames\n💡 Es el precio más bajo que he visto\n🏷️ La tienda marca «antes $40.990» (−32%)\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $27.990 (19 oct, MegaGames) · típico $27.990 · máximo $27.990\n   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄  últimos 30 días\n🎮 Digital: US$2.14 ≈ $2.178 en 🇨🇱 Chile (−85%)\n   ➜ El digital es $25.812 más barato, pero no se puede revender\n📅 Mismo precio que antes de Ofertas de fin de año eShop ($27.990): el descuento no es real\n📦 <b>Se está agotando</b>: estaba en 4 tiendas, hoy en 1\n🔎 Confianza media: 1 tienda y 67 días de historial\n🛒 <a href=\"https://megagames.cl/producto/switch/juegos-nsw/dragon-ball-the-breakers-nsw/\">Ir a comprar en MegaGames</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:d065f453e3",
         "text": "⚙️ DRAGON BALL Z: KAKAROT + A NE… · $34.990"
       },
@@ -140,5 +152,5 @@
     }
   ],
   "juego": "Dragon Ball",
-  "revision": "2026-12-24T09:30:30Z"
+  "revision": "2026-12-24T11:20:10Z"
 }
