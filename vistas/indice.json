@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 97,
+    "Lider": 98,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 833,
+  "fisicos": 832,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-25T11:20:46Z",
+  "revision": "2026-12-25T13:19:46Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -310,7 +310,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -1299,7 +1299,7 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$6.78\n   🟢 Shantae: Half-Genie Hero −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 2 desde US$6.78\n   🟢 Shantae: Half-Genie Hero −50%",
       "nombres": [
         "shantae half genie hero",
         "shantae half genie hero ultimate edition"
@@ -1610,5 +1610,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 977
+  "total": 975
 }
