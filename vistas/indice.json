@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 94,
+    "Lider": 95,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 832,
+  "fisicos": 831,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-25T08:20:07Z",
+  "revision": "2026-12-25T09:19:53Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -506,7 +506,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
@@ -515,7 +515,6 @@
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
-        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -558,18 +557,20 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 11 desde $29.990 · 🎮 1 desde US$7.64\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 13 desde $29.990 · 🎮 1 desde US$7.64\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
         "mario kart 8 deluxe",
         "mario luigi brothership",
+        "mario party superstars",
         "mario rabbids kingdom battle",
         "mario tennis aces",
         "mario tennis fever",
         "mario vs donkey kong",
         "new super mario bros u deluxe",
         "super mario bros wonder",
+        "super mario party jamboree",
         "super mario party jamboree jamboree tv",
         "super mario rpg"
       ],
@@ -1608,5 +1609,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 974
+  "total": 975
 }
