@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 93,
+    "Lider": 94,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 835,
+  "fisicos": 832,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-25T06:34:31Z",
+  "revision": "2026-12-25T08:20:07Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -39,7 +39,7 @@
     },
     {
       "juego": "Animal Crossing",
-      "linea": "⚪ <b>Animal Crossing</b> — 📦 2 desde $57.990",
+      "linea": "⚪ <b>Animal Crossing</b> — 📦 2 desde $59.990",
       "nombres": [
         "animal crossing new horizons"
       ],
@@ -328,7 +328,7 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $12.000\n   🟢 EA SPORTS FC 26 −78%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $7.990\n   🟢 EA SPORTS FC 26 −78%",
       "nombres": [
         "ea sports fc 26",
         "ea sports fc 27"
@@ -506,7 +506,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
@@ -515,6 +515,7 @@
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
+        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -557,7 +558,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 12 desde $29.990 · 🎮 1 desde US$7.64\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 11 desde $29.990 · 🎮 1 desde US$7.64\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -569,7 +570,6 @@
         "mario vs donkey kong",
         "new super mario bros u deluxe",
         "super mario bros wonder",
-        "super mario party jamboree",
         "super mario party jamboree jamboree tv",
         "super mario rpg"
       ],
@@ -755,7 +755,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 407 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 404 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a memoir blue",
@@ -868,7 +868,6 @@
         "grimgrimoire oncemore",
         "gris",
         "grounded",
-        "guilty gear strive nintendo switch edition",
         "gundam breaker 4",
         "hack g u last recode",
         "harvestella",
@@ -1025,7 +1024,6 @@
         "sd gundam battle alliance",
         "shadow labyrinth",
         "shadow labyrinth nintendo switch 2 edition",
-        "shadow tactics blades of the shogun ultimate bundle",
         "shinsekai into the depths",
         "shotgun king the final checkmate",
         "since memories off the starry sky",
@@ -1114,7 +1112,6 @@
         "two point museum",
         "ultra kaiju monster rancher",
         "under night in birth exe late cl r",
-        "under night in birth ii sys celes",
         "undernauts labyrinth of yomi",
         "undertale",
         "uno",
@@ -1334,10 +1331,9 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000 · 🎮 8 desde US$6.73\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 8 desde US$6.73\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
-        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1451,7 +1447,7 @@
     },
     {
       "juego": "Switch Sports",
-      "linea": "🟢 <b>Switch Sports</b> — 📦 6 desde $7.990\n   🟢 EA SPORTS FC26 −81%",
+      "linea": "🟢 <b>Switch Sports</b> — 📦 6 desde $14.990\n   🟢 EA SPORTS FC26 −65%",
       "nombres": [
         "ea sports fc26",
         "instant sports tennis sniper",
@@ -1612,5 +1608,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 979
+  "total": 974
 }
