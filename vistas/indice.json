@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 100,
+    "Lider": 101,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 833,
+  "fisicos": 832,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-25T15:19:51Z",
+  "revision": "2026-12-25T16:20:30Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -310,7 +310,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -558,7 +558,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 14 desde $29.990 · 🎮 1 desde US$7.64\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 13 desde $29.990 · 🎮 1 desde US$7.64\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -570,7 +570,6 @@
         "mario tennis fever",
         "mario vs donkey kong",
         "new super mario bros u deluxe",
-        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario party jamboree",
         "super mario party jamboree jamboree tv",
@@ -1245,7 +1244,7 @@
     },
     {
       "juego": "Resident Evil",
-      "linea": "🟢 <b>Resident Evil</b> — 📦 5 desde $39.900 · 🎮 4 desde US$5.88\n   🟢 Resident Evil Revelations −60%",
+      "linea": "🟢 <b>Resident Evil</b> — 📦 4 desde $39.900 · 🎮 4 desde US$5.88\n   🟢 Resident Evil Revelations −60%",
       "nombres": [
         "resident evil",
         "resident evil 7 biohazard gold edition",
@@ -1611,5 +1610,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 976
+  "total": 975
 }
