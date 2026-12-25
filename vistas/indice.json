@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 99,
+    "Lider": 100,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 832,
+  "fisicos": 833,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-25T14:19:58Z",
+  "revision": "2026-12-25T15:19:51Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -310,7 +310,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -1611,5 +1611,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 977
+  "total": 976
 }
