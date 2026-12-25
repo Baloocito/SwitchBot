@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 95,
+    "Lider": 96,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 831,
+  "fisicos": 832,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-25T09:19:53Z",
+  "revision": "2026-12-25T10:19:39Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -506,7 +506,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $12.900 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
@@ -515,6 +515,7 @@
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
+        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -892,7 +893,6 @@
         "jojos bizarre adventure all star battle r",
         "jujutsu kaisen cursed clash",
         "katana zero",
-        "kena bridge of spirits",
         "kentucky route zero tv edition",
         "kingdom hearts collection i iii",
         "kingdom two crowns",
@@ -951,6 +951,7 @@
         "ninja five o",
         "ninja gaiden master collection",
         "ninja gaiden master collection deluxe edition",
+        "no mans sky",
         "no mans sky nintendo switch 2 edition",
         "norn9 last era",
         "norn9 var commons",
@@ -1332,9 +1333,10 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 8 desde US$6.73\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000 · 🎮 8 desde US$6.73\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
+        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1609,5 +1611,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 975
+  "total": 977
 }
