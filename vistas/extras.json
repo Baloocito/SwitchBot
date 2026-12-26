@@ -3,42 +3,6 @@
     {
       "avisos": [
         {
-          "precio": 13990.0,
-          "tarjeta": null,
-          "tienda": "Bestmart",
-          "url": "https://bestmart.cl/products/audifonos-gamer-redragon-hylas-h260w-rgb-blanco"
-        }
-      ],
-      "marca": "Redragon",
-      "min_hist": 13990.0,
-      "nombre": "Audífonos Gamer Redragon HYLAS H260W RGB - Blanco",
-      "pct": 17.7,
-      "precio": 13990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Bestmart",
-      "url": "https://bestmart.cl/products/audifonos-gamer-redragon-hylas-h260w-rgb-blanco"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 29990.0,
-          "tarjeta": null,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
-        }
-      ],
-      "marca": "HyperX",
-      "min_hist": 29990.0,
-      "nombre": "Audífonos Gamers HyperX Cloud Stinger 3",
-      "pct": 25.0,
-      "precio": 29990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
-    },
-    {
-      "avisos": [
-        {
           "precio": 29990.0,
           "tarjeta": 28990.0,
           "tienda": "Falabella",
@@ -143,6 +107,24 @@
       "ref_tipo": "tipico",
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/audifonos-gamer-inalambricos-redragon-vibecore-h610-con-anc-gris"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 39990.0,
+          "tarjeta": null,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
+        }
+      ],
+      "marca": "HyperX",
+      "min_hist": 29990.0,
+      "nombre": "Audífonos Gamers HyperX Cloud Stinger 3",
+      "pct": 0.0,
+      "precio": 39990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
     },
     {
       "avisos": [
@@ -507,6 +489,24 @@
     {
       "avisos": [
         {
+          "precio": 189990.0,
+          "tarjeta": 184990.0,
+          "tienda": "Falabella",
+          "url": "https://www.falabella.com/falabella-cl/product/17403218/RAZER-KRAKEN-V4-NASA"
+        }
+      ],
+      "marca": "razer",
+      "min_hist": 174990.0,
+      "nombre": "Audífonos Gamer Kraken V4",
+      "pct": 5.0,
+      "precio": 189990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Falabella",
+      "url": "https://www.falabella.com/falabella-cl/product/17403218/RAZER-KRAKEN-V4-NASA"
+    },
+    {
+      "avisos": [
+        {
           "precio": 249990.0,
           "tarjeta": null,
           "tienda": "Bestmart",
@@ -554,7 +554,7 @@
       "min_hist": 159990.0,
       "modelo": "Switch",
       "nombre": "Nintendo Switch Joy-Con Set Skyward Sword Edition",
-      "pct": 0,
+      "pct": 0.0,
       "precio": 159990.0,
       "tienda": "8 Bits",
       "url": "https://8-bits.cl/products/joy-con-set-skyward-sword-edition"
@@ -603,23 +603,6 @@
         {
           "precio": 629990.0,
           "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 589990.0,
-      "modelo": "Switch 2",
-      "nombre": "Consola Nintendo Switch 2 + Mario Kart World + 3 Meses Nintendo Switch Online",
-      "pct": 7.4,
-      "precio": 629990.0,
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 629990.0,
-          "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
         }
       ],
@@ -648,6 +631,23 @@
       "precio": 639990.0,
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/consola-nintendo-switch-2-nintendo-switch-sports-resort"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 679990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 589990.0,
+      "modelo": "Switch 2",
+      "nombre": "Consola Nintendo Switch 2 + Mario Kart World + 3 Meses Nintendo Switch Online",
+      "pct": 0.0,
+      "precio": 679990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-mario-kart-world-3-meses-nintendo-switch-online-600447999.html"
     },
     {
       "avisos": [
@@ -901,7 +901,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-26T02:19:39Z",
+  "revision": "2026-12-26T03:23:12Z",
   "seguimientos": [
     {
       "avisos": [

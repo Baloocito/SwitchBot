@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 108,
+    "Lider": 109,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 832,
+  "fisicos": 835,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-26T02:19:39Z",
+  "revision": "2026-12-26T03:23:12Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -756,7 +756,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 405 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 408 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a memoir blue",
@@ -866,6 +866,7 @@
         "gone home",
         "gorogoa",
         "gradius origins",
+        "greyhill incident re probed edition",
         "grimgrimoire oncemore",
         "gris",
         "grounded",
@@ -914,6 +915,7 @@
         "lorelei and the laser eyes nintendo switch 2 edition",
         "lost sphear",
         "lover pretend",
+        "madison",
         "maglam lord",
         "maquette",
         "mega man cyber wave pack",
@@ -1052,6 +1054,7 @@
         "strange horticulture",
         "stray",
         "streets of rage 4",
+        "stuck together",
         "subnautica",
         "subnautica nintendo switch 2 edition",
         "sun haven",
@@ -1333,9 +1336,10 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 8 desde US$6.73\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000 · 🎮 8 desde US$6.73\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
+        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1610,5 +1614,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 975
+  "total": 979
 }
