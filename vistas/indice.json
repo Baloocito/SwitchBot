@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 111,
+    "Lider": 112,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 835,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-26T06:20:47Z",
+  "revision": "2026-12-26T08:20:09Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -310,7 +310,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 11 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -579,7 +579,7 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.900",
+      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $77.990",
       "nombres": [
         "mario kart world"
       ],
@@ -1613,5 +1613,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 978
+  "total": 977
 }
