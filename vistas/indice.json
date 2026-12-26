@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 121,
+    "Lider": 122,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 836,
+  "fisicos": 834,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-26T20:19:42Z",
+  "revision": "2026-12-26T21:19:54Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -59,7 +59,7 @@
     },
     {
       "juego": "Atelier",
-      "linea": "🟢 <b>Atelier</b> — 📦 13 desde $39.990 · 🎮 11 desde US$13.79\n   🟢 Atelier Marie Remake: The Alchemist of Salburg −70%",
+      "linea": "🟢 <b>Atelier</b> — 📦 12 desde $39.990 · 🎮 11 desde US$13.79\n   🟢 Atelier Marie Remake: The Alchemist of Salburg −70%",
       "nombres": [
         "atelier dusk trilogy deluxe pack",
         "atelier karia the night kingdom the guide of memories",
@@ -1302,7 +1302,7 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$6.78\n   🟢 Shantae: Half-Genie Hero −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 2 desde US$6.78\n   🟢 Shantae: Half-Genie Hero −50%",
       "nombres": [
         "shantae half genie hero",
         "shantae half genie hero ultimate edition"
@@ -1382,7 +1382,7 @@
     },
     {
       "juego": "Star Fox",
-      "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $69.690",
+      "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $57.990",
       "nombres": [
         "star fox"
       ],
@@ -1614,5 +1614,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 979
+  "total": 977
 }
