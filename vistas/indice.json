@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 114,
+    "Lider": 115,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 834,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-26T10:20:24Z",
+  "revision": "2026-12-26T11:19:42Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -1336,9 +1336,10 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 8 desde US$6.73\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000 · 🎮 8 desde US$6.73\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
+        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1613,5 +1614,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 977
+  "total": 978
 }
