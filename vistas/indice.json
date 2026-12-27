@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 2,
+    "Lider": 3,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 888,
+  "fisicos": 887,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-27T14:20:29Z",
+  "revision": "2026-12-27T15:21:20Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -90,9 +90,8 @@
     },
     {
       "juego": "Bayonetta",
-      "linea": "🟢 <b>Bayonetta</b> — 📦 5 desde $44.990\n   🟢 Bayonetta 3",
+      "linea": "🟢 <b>Bayonetta</b> — 📦 4 desde $44.990\n   🟢 Bayonetta 3",
       "nombres": [
-        "bayonetta 2",
         "bayonetta 3",
         "bayonetta origins cereza and the lost demon"
       ],
@@ -1621,5 +1620,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 982
+  "total": 981
 }
