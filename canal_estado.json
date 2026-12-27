@@ -156,22 +156,17 @@
     },
     "2026-12-26": {
       "bombazos": 1,
-      "posts": 5,
+      "posts": 6,
       "slots": [
         "top",
         "pack",
         "tarde",
-        "fisicos"
+        "fisicos",
+        "ultima"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-27T21:05-03:00",
-      "ids": [],
-      "message_id": 272,
-      "slot": "ultima"
-    },
     {
       "fecha": "2026-11-28T08:35-03:00",
       "ids": [
@@ -1896,6 +1891,15 @@
       ],
       "message_id": 476,
       "slot": "fisicos"
+    },
+    {
+      "fecha": "2026-12-26T21:05-03:00",
+      "ids": [
+        "98db628b64",
+        "c9dcfbec70"
+      ],
+      "message_id": 477,
+      "slot": "ultima"
     }
   ],
   "publicados": {
@@ -3487,6 +3491,11 @@
       "precio": 5620,
       "slot": "ultima"
     },
+    "98db628b64": {
+      "fecha": "2026-12-26",
+      "precio": 7500,
+      "slot": "ultima"
+    },
     "99205c6261": {
       "fecha": "2026-12-25",
       "precio": 22420,
@@ -3582,6 +3591,11 @@
       "precio": 1990,
       "slot": "ultima"
     },
+    "c9dcfbec70": {
+      "fecha": "2026-12-26",
+      "precio": 29440,
+      "slot": "ultima"
+    },
     "ca853fa25d": {
       "fecha": "2026-12-14",
       "precio": 268560,
@@ -3633,5 +3647,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-26T18:35:37.306589-03:00"
+  "ultimo_post": "2026-12-26T21:05:42.961500-03:00"
 }
