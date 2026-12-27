@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 127,
+    "Lider": 128,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 834,
+  "fisicos": 838,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-27T02:19:46Z",
+  "revision": "2026-12-27T03:21:37Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -756,7 +756,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 408 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 413 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a memoir blue",
@@ -806,6 +806,7 @@
         "code realize wintertide miracles",
         "collar x malice",
         "collar x malice unlimited",
+        "colt canyon",
         "cook serve delicious 3",
         "cook serve delicious trilogy",
         "crash bandicoot crashiversary bundle",
@@ -873,6 +874,7 @@
         "gundam breaker 4",
         "hack g u last recode",
         "harvestella",
+        "hell pie",
         "hindsight",
         "horgihugh and friends",
         "hotline miami collection",
@@ -1024,11 +1026,13 @@
         "sayonara wild hearts",
         "sayonara wild hearts lorelei and the laser eyes bundle",
         "sayonara wild hearts nintendo switch 2 edition",
+        "scarlet hood and the wicked wood",
         "sd gundam battle alliance",
         "shadow labyrinth",
         "shadow labyrinth nintendo switch 2 edition",
         "shinsekai into the depths",
         "shotgun king the final checkmate",
+        "silver chains",
         "since memories off the starry sky",
         "sine mora ex",
         "slime rancher plortable edition",
@@ -1128,6 +1132,7 @@
         "variable barricade",
         "various daylife",
         "venba",
+        "vessels of decay",
         "viewfinder",
         "virche evermore epic lycoris",
         "virche evermore error salvation",
@@ -1520,7 +1525,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990 · 🎮 1 desde US$21.17\n   🟢 TRIANGLE STRATEGY −60%",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990 · 🎮 1 desde US$21.17\n   🟢 TRIANGLE STRATEGY −60%",
       "nombres": [
         "triangle strategy"
       ],
@@ -1538,12 +1543,12 @@
     },
     {
       "juego": "Wario",
-      "linea": "🟠 <b>Wario</b> — 📦 2 desde $39.990",
+      "linea": "🟢 <b>Wario</b> — 📦 2 desde $39.990\n   🟢 Wario Were Get It Together",
       "nombres": [
         "wario ware move it sniper cl",
         "wario were get it together"
       ],
-      "orden": 3,
+      "orden": 1,
       "slug": "wario"
     },
     {
@@ -1614,5 +1619,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 977
+  "total": 981
 }

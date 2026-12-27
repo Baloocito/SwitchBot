@@ -93,6 +93,24 @@
     {
       "avisos": [
         {
+          "precio": 36990.0,
+          "tarjeta": null,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
+        }
+      ],
+      "marca": "HyperX",
+      "min_hist": 29990.0,
+      "nombre": "Audífonos Gamers HyperX Cloud Stinger 3",
+      "pct": 7.5,
+      "precio": 36990.0,
+      "ref_tipo": "tipico",
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
+    },
+    {
+      "avisos": [
+        {
           "precio": 37990.0,
           "tarjeta": null,
           "tienda": "Bestmart",
@@ -114,29 +132,11 @@
           "precio": 39990.0,
           "tarjeta": null,
           "tienda": "Paris",
-          "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
-        }
-      ],
-      "marca": "HyperX",
-      "min_hist": 29990.0,
-      "nombre": "Audífonos Gamers HyperX Cloud Stinger 3",
-      "pct": 0.0,
-      "precio": 39990.0,
-      "ref_tipo": "tipico",
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/audifonos-gamers-hyperx-cloud-stinger-3-632582999.html"
-    },
-    {
-      "avisos": [
-        {
-          "precio": 39990.0,
-          "tarjeta": null,
-          "tienda": "Paris",
           "url": "https://www.paris.cl/audifonos-gamer-logitech-g335-negro-672772999.html"
         }
       ],
       "marca": "Logitech G",
-      "min_hist": 49990.0,
+      "min_hist": 39990.0,
       "nombre": "Audífonos Gamer Logitech G335 Negro",
       "pct": 20.0,
       "precio": 39990.0,
@@ -562,7 +562,7 @@
     {
       "avisos": [
         {
-          "precio": 339990.0,
+          "precio": 329990.0,
           "tienda": "Paris",
           "url": "https://www.paris.cl/consola-nintendo-switch-neon-super-mario-bros-wonder-3-meses-nso-207497999.html"
         }
@@ -571,8 +571,8 @@
       "min_hist": 289990.0,
       "modelo": "Switch",
       "nombre": "Consola Nintendo Switch Neon + Super Mario Bros Wonder + 3 meses NSO",
-      "pct": 0.0,
-      "precio": 339990.0,
+      "pct": 2.9,
+      "precio": 329990.0,
       "tienda": "Paris",
       "url": "https://www.paris.cl/consola-nintendo-switch-neon-super-mario-bros-wonder-3-meses-nso-207497999.html"
     },
@@ -603,17 +603,17 @@
         {
           "precio": 629990.0,
           "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
+          "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
         }
       ],
       "bundle": true,
-      "min_hist": 579990.0,
+      "min_hist": 589990.0,
       "modelo": "Switch 2",
-      "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
-      "pct": 1.6,
+      "nombre": "Consola Nintendo Switch 2 + EA Sports FC 27",
+      "pct": -3.3,
       "precio": 629990.0,
       "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-ea-sports-fc-27-626979999.html"
     },
     {
       "avisos": [
@@ -631,6 +631,23 @@
       "precio": 639990.0,
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/consola-nintendo-switch-2-nintendo-switch-sports-resort"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 649990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 579990.0,
+      "modelo": "Switch 2",
+      "nombre": "Consola Nintendo Switch 2 + Sports Resort + 3 Meses NSO",
+      "pct": -1.6,
+      "precio": 649990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-2-sports-resort-3-meses-nso-626977999.html"
     },
     {
       "avisos": [
@@ -703,23 +720,6 @@
     {
       "avisos": [
         {
-          "precio": 349990.0,
-          "tienda": "Paris",
-          "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
-        }
-      ],
-      "bundle": true,
-      "min_hist": 329990.0,
-      "modelo": "Switch OLED",
-      "nombre": "Consola Nintendo Switch Oled + Super Mario Bros Wonder + 3 meses NSO",
-      "pct": 10.3,
-      "precio": 349990.0,
-      "tienda": "Paris",
-      "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
-    },
-    {
-      "avisos": [
-        {
           "precio": 359990.0,
           "tienda": "Bestmart",
           "url": "https://bestmart.cl/products/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nintendo-switch-online"
@@ -733,6 +733,23 @@
       "precio": 359990.0,
       "tienda": "Bestmart",
       "url": "https://bestmart.cl/products/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nintendo-switch-online"
+    },
+    {
+      "avisos": [
+        {
+          "precio": 399990.0,
+          "tienda": "Paris",
+          "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
+        }
+      ],
+      "bundle": true,
+      "min_hist": 329990.0,
+      "modelo": "Switch OLED",
+      "nombre": "Consola Nintendo Switch Oled + Super Mario Bros Wonder + 3 meses NSO",
+      "pct": -2.6,
+      "precio": 399990.0,
+      "tienda": "Paris",
+      "url": "https://www.paris.cl/consola-nintendo-switch-oled-super-mario-bros-wonder-3-meses-nso-207500999.html"
     },
     {
       "avisos": [
@@ -907,7 +924,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-27T02:19:46Z",
+  "revision": "2026-12-27T03:21:37Z",
   "seguimientos": [
     {
       "avisos": [
