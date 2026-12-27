@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 4,
+    "Lider": 5,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 892,
+  "fisicos": 888,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-27T16:34:06Z",
+  "revision": "2026-12-27T18:20:39Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -223,7 +223,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $29.000 · 🎮 2 desde US$9.74\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.74\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -309,10 +309,9 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest builders",
-        "dragon quest builders 2",
         "dragon quest i ii hd 2d remake",
         "dragon quest iii hd 2d remake",
         "dragon quest iii the seeds of salvation",
@@ -404,15 +403,6 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
-    },
-    {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -1202,9 +1192,8 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $50.000\n   🟢 Pikmin 1 −6%",
+      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
-        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1631,5 +1620,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 986
+  "total": 982
 }
