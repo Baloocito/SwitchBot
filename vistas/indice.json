@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 6,
+    "Lider": 7,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 888,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-27T19:19:48Z",
+  "revision": "2026-12-27T20:20:46Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -556,7 +556,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 13 desde $29.990 · 🎮 1 desde US$7.63\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 14 desde $29.990 · 🎮 1 desde US$7.63\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -568,6 +568,7 @@
         "mario tennis fever",
         "mario vs donkey kong",
         "new super mario bros u deluxe",
+        "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario party jamboree",
         "super mario party jamboree jamboree tv",
@@ -1620,5 +1621,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 982
+  "total": 983
 }
