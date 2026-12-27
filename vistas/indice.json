@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 130,
+    "Lider": 131,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 839,
+  "fisicos": 836,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-27T07:19:54Z",
+  "revision": "2026-12-27T08:19:53Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -547,10 +547,9 @@
     },
     {
       "juego": "lollipop",
-      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990 · 🎮 2 desde US$22.11\n   🟢 LOLLIPOP CHAINSAW RePOP −45%",
+      "linea": "🟢 <b>lollipop</b> — 📦 2 desde $58.990\n   🟢 LOLLIPOP CHAINSAW RePOP",
       "nombres": [
-        "lollipop chainsaw repop",
-        "lollipop chainsaw repop nintendo switch 2 edition"
+        "lollipop chainsaw repop"
       ],
       "orden": 1,
       "slug": "lollipop"
@@ -756,7 +755,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 413 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $19.900 · 🎮 412 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a memoir blue",
@@ -1061,7 +1060,6 @@
         "stuck together",
         "subnautica",
         "subnautica nintendo switch 2 edition",
-        "sun haven",
         "super bomberman r 2",
         "super bullet break",
         "super crazy rhythm castle",
@@ -1619,5 +1617,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 981
+  "total": 978
 }
