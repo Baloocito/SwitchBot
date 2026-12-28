@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 10,
+    "Lider": 11,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 871,
+  "fisicos": 886,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-28T01:31:07Z",
+  "revision": "2026-12-28T03:22:33Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -223,7 +223,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $34.990 · 🎮 2 desde US$9.74\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.74\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -327,7 +327,7 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $7.990\n   🟢 EA SPORTS FC 26 −60%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $12.000\n   🟢 EA SPORTS FC 26 −78%",
       "nombres": [
         "ea sports fc 26",
         "ea sports fc 27"
@@ -356,7 +356,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990 · 🎮 19 desde US$4.65\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990 · 🎮 19 desde US$4.65\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
       "nombres": [
         "collection of saga final fantasy legend",
         "crisis core final fantasy vii reunion",
@@ -403,15 +403,6 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
-    },
-    {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -468,7 +459,7 @@
     },
     {
       "juego": "Just Dance",
-      "linea": "🟢 <b>Just Dance</b> — 📦 6 desde $12.000\n   🟢 Just Dance 2024 Edition −40%",
+      "linea": "🟢 <b>Just Dance</b> — 📦 6 desde $12.000\n   🟢 Just Dance 2024 Edition −31%",
       "nombres": [
         "just dance 2017",
         "just dance 2021",
@@ -514,7 +505,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $18.000 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $8.000 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
@@ -523,7 +514,6 @@
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
-        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -617,7 +607,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $39.720 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 4 desde $30.000 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -626,6 +616,7 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
+        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -691,7 +682,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 4 desde $44.990 · 🎮 3 desde US$5.28\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 4 desde $19.000 · 🎮 3 desde US$5.28\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat 11",
@@ -764,7 +755,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $17.000 · 🎮 412 desde US$1.95\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $17.000 · 🎮 412 desde US$1.95\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a memoir blue",
@@ -783,6 +774,7 @@
         "arcade spirits the new challengers",
         "ashen",
         "assassins creed anniversary edition mega bundle",
+        "assassins creed shadows",
         "b project ryusei fantasia",
         "balan wonderworld",
         "balatro",
@@ -1046,6 +1038,7 @@
         "slime rancher plortable edition",
         "snowrunner",
         "solar ash",
+        "sonic x shadow generations",
         "south park the fractured but whole standard edition",
         "spelunker party",
         "spelunky 2",
@@ -1058,6 +1051,7 @@
         "star ocean first departure r",
         "star ocean the second story r",
         "star renegades",
+        "star wars outlaws gold edition",
         "stardust galaxy warriors stellar climax",
         "starseeker astroneer expeditions",
         "steamworld build",
@@ -1079,6 +1073,7 @@
         "tactics ogre reborn",
         "taiko no tatsujin rhythm festival",
         "tales from toyotoki arrival of the witch",
+        "team sonic racing",
         "teenage mutant ninja turtles shredders revenge",
         "teenage mutant ninja turtles the cowabunga collection",
         "telling lies",
@@ -1247,7 +1242,7 @@
     },
     {
       "juego": "Rayman",
-      "linea": "🟢 <b>Rayman</b> — 📦 3 desde $34.990 · 🎮 1 desde US$10.62\n   🟢 Rayman: 30th Anniversary Edition −40%",
+      "linea": "🟢 <b>Rayman</b> — 📦 3 desde $24.000 · 🎮 1 desde US$10.62\n   🟢 Rayman: 30th Anniversary Edition −40%",
       "nombres": [
         "rayman 30th anniversary edition",
         "rayman legends definitive edition",
@@ -1258,7 +1253,7 @@
     },
     {
       "juego": "Resident Evil",
-      "linea": "🟢 <b>Resident Evil</b> — 📦 4 desde $38.000 · 🎮 4 desde US$5.88\n   🟢 Resident Evil Revelations −60%",
+      "linea": "🟢 <b>Resident Evil</b> — 📦 4 desde $33.000 · 🎮 4 desde US$5.88\n   🟢 Resident Evil Revelations −60%",
       "nombres": [
         "resident evil",
         "resident evil 7 biohazard gold edition",
@@ -1271,7 +1266,7 @@
     },
     {
       "juego": "Resident Evil Requiem",
-      "linea": "🟢 <b>Resident Evil Requiem</b> — 📦 2 desde $98.990 · 🎮 1 desde US$34.21\n   🟢 Resident Evil Requiem −43%",
+      "linea": "🟢 <b>Resident Evil Requiem</b> — 📦 2 desde $54.000 · 🎮 1 desde US$34.21\n   🟢 Resident Evil Requiem −43%",
       "nombres": [
         "resident evil requiem"
       ],
@@ -1384,11 +1379,11 @@
     },
     {
       "juego": "Split Fiction / It Takes Two",
-      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 2 desde $44.990",
+      "linea": "🟢 <b>Split Fiction / It Takes Two</b> — 📦 2 desde $39.000\n   🟢 It Takes Two −22%",
       "nombres": [
         "it takes two"
       ],
-      "orden": 4,
+      "orden": 1,
       "slug": "split-fiction-it-takes-two"
     },
     {
@@ -1402,7 +1397,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $12.000 · 🎮 14 desde US$4.07\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $12.000 · 🎮 14 desde US$4.07\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1411,6 +1406,7 @@
         "star wars dark forces remaster",
         "star wars episode i jedi power battles",
         "star wars episode i racer",
+        "star wars jedi knight collection europeo",
         "star wars jedi knight jedi academy",
         "star wars knights of the old republic",
         "star wars knights of the old republic ii the sith lords",
@@ -1450,7 +1446,7 @@
     },
     {
       "juego": "Street Fighter",
-      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $36.990 · 🎮 3 desde US$7.59\n   🟢 Street Fighter 30th Anniversary Collection −67%",
+      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $26.000 · 🎮 3 desde US$7.59\n   🟢 Street Fighter 30th Anniversary Collection −67%",
       "nombres": [
         "street fighter 30 anniversary collection",
         "street fighter 30th anniversary collection",
@@ -1624,5 +1620,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 978
+  "total": 982
 }
