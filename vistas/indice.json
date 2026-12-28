@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 23,
+    "Lider": 24,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 880,
+  "fisicos": 884,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-28T19:21:24Z",
+  "revision": "2026-12-28T21:07:13Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -309,9 +309,11 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 18 desde $24.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
+        "dragon quest",
         "dragon quest builders",
+        "dragon quest builders 2",
         "dragon quest i ii hd 2d remake",
         "dragon quest iii hd 2d remake",
         "dragon quest iii the seeds of salvation",
@@ -1181,7 +1183,7 @@
     },
     {
       "juego": "Persona",
-      "linea": "🟢 <b>Persona</b> — 📦 5 desde $28.990 · 🎮 2 desde US$15.39\n   🟢 Persona 5 Royal −70%",
+      "linea": "🟢 <b>Persona</b> — 📦 5 desde $34.990 · 🎮 2 desde US$15.39\n   🟢 Persona 5 Royal −70%",
       "nombres": [
         "persona 3 reload",
         "persona 5 royal",
@@ -1203,7 +1205,7 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $38.000\n   🟢 Pokémon Shield −5%",
+      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
         "pokemon legends za 2",
         "pokemon scarlet",
@@ -1621,5 +1623,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 978
+  "total": 984
 }
