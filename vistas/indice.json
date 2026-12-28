@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 9,
+    "Lider": 10,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 888,
+  "fisicos": 871,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-27T23:26:17Z",
+  "revision": "2026-12-28T01:31:07Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -59,7 +59,7 @@
     },
     {
       "juego": "Atelier",
-      "linea": "🟢 <b>Atelier</b> — 📦 12 desde $39.990 · 🎮 11 desde US$13.79\n   🟢 Atelier Marie Remake: The Alchemist of Salburg −70%",
+      "linea": "🟢 <b>Atelier</b> — 📦 12 desde $39.990 · 🎮 11 desde US$13.80\n   🟢 Atelier Marie Remake: The Alchemist of Salburg −70%",
       "nombres": [
         "atelier dusk trilogy deluxe pack",
         "atelier karia the night kingdom the guide of memories",
@@ -100,7 +100,7 @@
     },
     {
       "juego": "Borderlands",
-      "linea": "🟢 <b>Borderlands</b> — 📦 1 desde $24.990 · 🎮 4 desde US$4.17\n   🟢 Borderlands: Game of the Year Edition −80%",
+      "linea": "🟢 <b>Borderlands</b> — 📦 1 desde $24.990 · 🎮 4 desde US$4.18\n   🟢 Borderlands: Game of the Year Edition −80%",
       "nombres": [
         "borderlands 3 ultimate edition",
         "borderlands game of the year edition",
@@ -179,7 +179,7 @@
     },
     {
       "juego": "Crash / Spyro",
-      "linea": "🟢 <b>Crash / Spyro</b> — 📦 2 desde $25.000 · 🎮 3 desde US$8.70\n   🟢 Spyro Reignited Trilogy −75%",
+      "linea": "🟢 <b>Crash / Spyro</b> — 📦 2 desde $25.000 · 🎮 3 desde US$8.71\n   🟢 Spyro Reignited Trilogy −75%",
       "nombres": [
         "crash bandicoot 4 its about time",
         "crash bandicoot n sane trilogy",
@@ -223,7 +223,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.74\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $34.990 · 🎮 2 desde US$9.74\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -252,7 +252,7 @@
     },
     {
       "juego": "Digimon Story Time Stranger",
-      "linea": "🟢 <b>Digimon Story Time Stranger</b> — 🎮 2 desde US$26.92\n   🟢 Digimon Story Time Stranger −40%",
+      "linea": "🟢 <b>Digimon Story Time Stranger</b> — 🎮 2 desde US$26.93\n   🟢 Digimon Story Time Stranger −40%",
       "nombres": [
         "digimon story time stranger"
       ],
@@ -309,7 +309,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 11 desde US$5.30\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -327,7 +327,7 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $7.990\n   🟢 EA SPORTS FC 26 −78%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $7.990\n   🟢 EA SPORTS FC 26 −60%",
       "nombres": [
         "ea sports fc 26",
         "ea sports fc 27"
@@ -356,7 +356,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990 · 🎮 19 desde US$4.65\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990 · 🎮 19 desde US$4.65\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
       "nombres": [
         "collection of saga final fantasy legend",
         "crisis core final fantasy vii reunion",
@@ -405,6 +405,15 @@
       "slug": "fire-emblem"
     },
     {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
+    },
+    {
       "juego": "Hades",
       "linea": "🟢 <b>Hades</b> — 📦 2 desde $42.000 · 🎮 3 desde US$3.91\n   🟢 Hades −75%",
       "nombres": [
@@ -417,7 +426,7 @@
     },
     {
       "juego": "Hitman",
-      "linea": "🟢 <b>Hitman</b> — 📦 1 desde $89.990 · 🎮 3 desde US$10.35\n   🟢 Hitman: Blood Money — Reprisal −50%",
+      "linea": "🟢 <b>Hitman</b> — 📦 1 desde $89.990 · 🎮 3 desde US$10.36\n   🟢 Hitman: Blood Money — Reprisal −50%",
       "nombres": [
         "hitman absolution",
         "hitman absolution nintendo switch 2 edition",
@@ -450,7 +459,7 @@
     },
     {
       "juego": "Indiana Jones",
-      "linea": "🟡 <b>Indiana Jones</b> — 🎮 1 desde US$47.65\n   🟡 Indiana Jones and the Great Circle −20%",
+      "linea": "🟡 <b>Indiana Jones</b> — 🎮 1 desde US$47.67\n   🟡 Indiana Jones and the Great Circle −20%",
       "nombres": [
         "indiana jones and the great circle"
       ],
@@ -472,7 +481,7 @@
     },
     {
       "juego": "Katamari",
-      "linea": "🟢 <b>Katamari</b> — 📦 2 desde $34.990 · 🎮 1 desde US$4.68\n   🟢 We Love Katamari REROLL+ Royal Reverie −75%",
+      "linea": "🟢 <b>Katamari</b> — 📦 2 desde $34.990 · 🎮 1 desde US$4.69\n   🟢 We Love Katamari REROLL+ Royal Reverie −75%",
       "nombres": [
         "once upon a katamari",
         "we love katamari reroll royal reverie"
@@ -505,7 +514,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $8.000 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $18.000 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
@@ -556,7 +565,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 14 desde $29.990 · 🎮 1 desde US$7.63\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 14 desde $29.990 · 🎮 1 desde US$7.64\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -588,7 +597,7 @@
     },
     {
       "juego": "Mario + Rabbids",
-      "linea": "🟢 <b>Mario + Rabbids</b> — 📦 1 desde $44.990 · 🎮 1 desde US$7.63\n   🟢 Rabbids: Party of Legends −75%",
+      "linea": "🟢 <b>Mario + Rabbids</b> — 📦 1 desde $44.990 · 🎮 1 desde US$7.64\n   🟢 Rabbids: Party of Legends −75%",
       "nombres": [
         "rabbids party of legends"
       ],
@@ -608,7 +617,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 4 desde $30.000 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $39.720 · 🎮 6 desde US$3.41\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -617,7 +626,6 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
-        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -683,7 +691,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 4 desde $19.000 · 🎮 3 desde US$5.28\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 4 desde $44.990 · 🎮 3 desde US$5.28\n   🟢 Mortal Kombat 1 −85%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat 11",
@@ -694,7 +702,7 @@
     },
     {
       "juego": "Naruto",
-      "linea": "🟢 <b>Naruto</b> — 📦 3 desde $24.000 · 🎮 1 desde US$9.49\n   🟢 NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS −75%",
+      "linea": "🟢 <b>Naruto</b> — 📦 3 desde $24.000 · 🎮 1 desde US$9.50\n   🟢 NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS −75%",
       "nombres": [
         "naruto shippuden ultimate ninja storm 4 road to boruto",
         "naruto shippuden ultimate ninja storm trilogy",
@@ -706,7 +714,7 @@
     },
     {
       "juego": "NieR",
-      "linea": "🟢 <b>NieR</b> — 🎮 1 desde US$10.62\n   🟢 NieR:Automata The End of YoRHa Edition −60%",
+      "linea": "🟢 <b>NieR</b> — 🎮 1 desde US$10.61\n   🟢 NieR:Automata The End of YoRHa Edition −60%",
       "nombres": [
         "nier automata the end of yorha edition"
       ],
@@ -715,7 +723,7 @@
     },
     {
       "juego": "Octopath Traveler",
-      "linea": "🟢 <b>Octopath Traveler</b> — 📦 7 desde $29.000 · 🎮 6 desde US$23.13\n   🟢 OCTOPATH TRAVELER 0 −52%",
+      "linea": "🟢 <b>Octopath Traveler</b> — 📦 7 desde $29.000 · 🎮 6 desde US$23.14\n   🟢 OCTOPATH TRAVELER 0 −52%",
       "nombres": [
         "octopath traveler",
         "octopath traveler 0",
@@ -746,7 +754,7 @@
     },
     {
       "juego": "Ori",
-      "linea": "🟢 <b>Ori</b> — 🎮 2 desde US$3.58\n   🟢 Ori and the Blind Forest: Definitive Edition −75%",
+      "linea": "🟢 <b>Ori</b> — 🎮 2 desde US$3.57\n   🟢 Ori and the Blind Forest: Definitive Edition −75%",
       "nombres": [
         "ori and the blind forest definitive edition",
         "ori and the will of the wisps"
@@ -756,7 +764,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $17.000 · 🎮 412 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $17.000 · 🎮 412 desde US$1.95\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a memoir blue",
@@ -775,7 +783,6 @@
         "arcade spirits the new challengers",
         "ashen",
         "assassins creed anniversary edition mega bundle",
-        "assassins creed shadows",
         "b project ryusei fantasia",
         "balan wonderworld",
         "balatro",
@@ -1039,7 +1046,6 @@
         "slime rancher plortable edition",
         "snowrunner",
         "solar ash",
-        "sonic x shadow generations",
         "south park the fractured but whole standard edition",
         "spelunker party",
         "spelunky 2",
@@ -1052,7 +1058,6 @@
         "star ocean first departure r",
         "star ocean the second story r",
         "star renegades",
-        "star wars outlaws gold edition",
         "stardust galaxy warriors stellar climax",
         "starseeker astroneer expeditions",
         "steamworld build",
@@ -1074,7 +1079,6 @@
         "tactics ogre reborn",
         "taiko no tatsujin rhythm festival",
         "tales from toyotoki arrival of the witch",
-        "team sonic racing",
         "teenage mutant ninja turtles shredders revenge",
         "teenage mutant ninja turtles the cowabunga collection",
         "telling lies",
@@ -1243,7 +1247,7 @@
     },
     {
       "juego": "Rayman",
-      "linea": "🟢 <b>Rayman</b> — 📦 3 desde $24.000 · 🎮 1 desde US$10.62\n   🟢 Rayman: 30th Anniversary Edition −40%",
+      "linea": "🟢 <b>Rayman</b> — 📦 3 desde $34.990 · 🎮 1 desde US$10.62\n   🟢 Rayman: 30th Anniversary Edition −40%",
       "nombres": [
         "rayman 30th anniversary edition",
         "rayman legends definitive edition",
@@ -1254,7 +1258,7 @@
     },
     {
       "juego": "Resident Evil",
-      "linea": "🟢 <b>Resident Evil</b> — 📦 4 desde $33.000 · 🎮 4 desde US$5.88\n   🟢 Resident Evil Revelations −60%",
+      "linea": "🟢 <b>Resident Evil</b> — 📦 4 desde $38.000 · 🎮 4 desde US$5.88\n   🟢 Resident Evil Revelations −60%",
       "nombres": [
         "resident evil",
         "resident evil 7 biohazard gold edition",
@@ -1267,7 +1271,7 @@
     },
     {
       "juego": "Resident Evil Requiem",
-      "linea": "🟢 <b>Resident Evil Requiem</b> — 📦 2 desde $54.000 · 🎮 1 desde US$34.21\n   🟢 Resident Evil Requiem −43%",
+      "linea": "🟢 <b>Resident Evil Requiem</b> — 📦 2 desde $98.990 · 🎮 1 desde US$34.21\n   🟢 Resident Evil Requiem −43%",
       "nombres": [
         "resident evil requiem"
       ],
@@ -1380,11 +1384,11 @@
     },
     {
       "juego": "Split Fiction / It Takes Two",
-      "linea": "🟢 <b>Split Fiction / It Takes Two</b> — 📦 2 desde $39.000\n   🟢 It Takes Two −22%",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 2 desde $44.990",
       "nombres": [
         "it takes two"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "split-fiction-it-takes-two"
     },
     {
@@ -1398,7 +1402,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $12.000 · 🎮 14 desde US$4.07\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $12.000 · 🎮 14 desde US$4.07\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1407,7 +1411,6 @@
         "star wars dark forces remaster",
         "star wars episode i jedi power battles",
         "star wars episode i racer",
-        "star wars jedi knight collection europeo",
         "star wars jedi knight jedi academy",
         "star wars knights of the old republic",
         "star wars knights of the old republic ii the sith lords",
@@ -1430,7 +1433,7 @@
     },
     {
       "juego": "Story of Seasons",
-      "linea": "🟢 <b>Story of Seasons</b> — 📦 12 desde $29.990 · 🎮 1 desde US$11.83\n   🟢 DORAEMON STORY OF SEASONS: Friends of the Great Kingdom −70%",
+      "linea": "🟢 <b>Story of Seasons</b> — 📦 12 desde $29.990 · 🎮 1 desde US$11.84\n   🟢 DORAEMON STORY OF SEASONS: Friends of the Great Kingdom −70%",
       "nombres": [
         "doraemon story of seasons friends of the great kingdom",
         "harvest moon light of hope europeo",
@@ -1447,7 +1450,7 @@
     },
     {
       "juego": "Street Fighter",
-      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $26.000 · 🎮 3 desde US$7.58\n   🟢 Street Fighter 30th Anniversary Collection −67%",
+      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $36.990 · 🎮 3 desde US$7.59\n   🟢 Street Fighter 30th Anniversary Collection −67%",
       "nombres": [
         "street fighter 30 anniversary collection",
         "street fighter 30th anniversary collection",
@@ -1621,5 +1624,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 984
+  "total": 978
 }
