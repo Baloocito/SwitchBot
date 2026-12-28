@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 17,
+    "Lider": 18,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 885,
+  "fisicos": 884,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-28T10:18:00Z",
+  "revision": "2026-12-28T11:18:59Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -403,15 +403,6 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
-    },
-    {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -1630,5 +1621,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 981
+  "total": 980
 }
