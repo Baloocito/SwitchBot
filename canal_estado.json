@@ -156,19 +156,13 @@
     },
     "2026-12-28": {
       "bombazos": 1,
-      "posts": 1,
-      "slots": []
+      "posts": 2,
+      "slots": [
+        "top"
+      ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-11-29T11:05-03:00",
-      "ids": [
-        "e81c4aaafb"
-      ],
-      "message_id": 282,
-      "slot": "bombazo"
-    },
     {
       "fecha": "2026-11-29T12:05-03:00",
       "ids": [],
@@ -1881,6 +1875,18 @@
       ],
       "message_id": 487,
       "slot": "bombazo"
+    },
+    {
+      "fecha": "2026-12-28T09:05-03:00",
+      "ids": [
+        "c28571c024",
+        "18db13d31a",
+        "8b14f430cc",
+        "d591c274e2",
+        "d7e022fb36"
+      ],
+      "message_id": 488,
+      "slot": "top"
     }
   ],
   "publicados": {
@@ -2010,8 +2016,8 @@
       "slot": "top"
     },
     "18db13d31a": {
-      "fecha": "2026-12-21",
-      "precio": 9980,
+      "fecha": "2026-12-28",
+      "precio": 9970,
       "slot": "top"
     },
     "18fb24a8ee": {
@@ -2560,9 +2566,9 @@
       "slot": "top"
     },
     "8b14f430cc": {
-      "fecha": "2026-12-01",
+      "fecha": "2026-12-28",
       "precio": 44000.0,
-      "slot": "fisicos"
+      "slot": "top"
     },
     "8d57c4a39b": {
       "fecha": "2026-12-27",
@@ -2815,8 +2821,8 @@
       "slot": "top"
     },
     "c28571c024": {
-      "fecha": "2026-12-20",
-      "precio": 29900.0,
+      "fecha": "2026-12-28",
+      "precio": 24000.0,
       "slot": "top"
     },
     "c2c29803ed": {
@@ -2899,6 +2905,11 @@
       "precio": 38940,
       "slot": "bombazo"
     },
+    "d591c274e2": {
+      "fecha": "2026-12-28",
+      "precio": 68000.0,
+      "slot": "top"
+    },
     "d5d3cc617f": {
       "fecha": "2026-12-03",
       "precio": 49900.0,
@@ -2925,9 +2936,9 @@
       "slot": "bombazo"
     },
     "d7e022fb36": {
-      "fecha": "2026-11-28",
-      "precio": 26000.0,
-      "slot": "fisicos"
+      "fecha": "2026-12-28",
+      "precio": 24000.0,
+      "slot": "top"
     },
     "d7f752a67c": {
       "fecha": "2026-12-13",
@@ -3551,5 +3562,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-28T08:35:36.246722-03:00"
+  "ultimo_post": "2026-12-28T09:05:36.237965-03:00"
 }
