@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 16,
+    "Lider": 17,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 882,
+  "fisicos": 885,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-28T09:18:29Z",
+  "revision": "2026-12-28T10:18:00Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -223,7 +223,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.74\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $29.000 · 🎮 2 desde US$9.74\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -403,6 +403,15 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
+    },
+    {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -755,7 +764,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $17.000 · 🎮 412 desde US$1.95\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $17.000 · 🎮 413 desde US$1.95\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a memoir blue",
@@ -840,6 +849,7 @@
         "dungeon encounters",
         "dynasty warriors 8 xtreme legends definitive edition",
         "dynasty warriors 9 empires",
+        "dynasty warriors origins",
         "enter the gungeon",
         "etrange overlord",
         "etrian odyssey hd",
@@ -1620,5 +1630,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 978
+  "total": 981
 }

@@ -5377,6 +5377,19 @@
     },
     {
       "boton": {
+        "callback_data": "a:5457e4d93d",
+        "text": "⚙️ DYNASTY WARRIORS: ORIGINS S2 · US$41.82"
+      },
+      "con_fisico": false,
+      "id": "5457e4d93d",
+      "nivel": "bueno",
+      "nombre": "DYNASTY WARRIORS: ORIGINS",
+      "pct": 25.0,
+      "texto": "🟡 <b>BUEN PRECIO</b> · −25%\n<b>DYNASTY WARRIORS: ORIGINS</b>\n🕹️ Switch 2 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$41.82</b> ≈ $42.387 en 🇨🇦 Canadá\n   Precio en la tienda: CA$59,99 CAD\n💡 Oferta de −25% en la eShop\n🏷️ Normal US$55.76 → ahorras US$13.94 · ⏳ termina el 5 ene (en 8 días)\n🌎 <b>Por país</b>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/dynasty-warriors-origins-switch-2/\">US$41.82</a> ← el más barato\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/dynasty-warriors-origins-switch-2/\">US$44.99</a>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/dynasty-warriors-origins-switch-2/\">US$45.13</a>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/dynasty-warriors-origins-switch-2/\">US$51.79</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/dynasty-warriors-origins-switch-2/\">US$52.83</a>\n   El más caro: 🇨🇴 US$64.34\n📈 Mínimo US$41.55 (18 dic en 🇨🇦 Canadá)\n   ████▆▆▆▆▅▄▄▄▄▄▄▃▃▁▁▁▁▂▂▂▂▂▂▂  últimos 28 días\n🛒 <a href=\"https://www.nintendo.com/en-ca/store/products/dynasty-warriors-origins-switch-2/\">Ver en la eShop de Canadá</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:20b928408c",
         "text": "⚙️ Balatro · US$6.37"
       },
@@ -5442,5 +5455,5 @@
     }
   ],
   "juego": "🔍 Otros juegos",
-  "revision": "2026-12-28T09:18:29Z"
+  "revision": "2026-12-28T10:18:00Z"
 }
