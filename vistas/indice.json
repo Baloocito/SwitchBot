@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 14,
+    "Lider": 15,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 887,
+  "fisicos": 884,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-28T07:18:54Z",
+  "revision": "2026-12-28T08:18:53Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -403,6 +403,15 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
+    },
+    {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -1472,7 +1481,7 @@
     },
     {
       "juego": "Tales of",
-      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $22.000 · 🎮 9 desde US$7.15\n   🟢 Tales of Symphonia Remastered −75%",
+      "linea": "🟢 <b>Tales of</b> — 📦 5 desde $22.000 · 🎮 5 desde US$11.25\n   🟢 Tales of the Shire: A The Lord of The Rings Game −50%",
       "nombres": [
         "tales of arise beyond the dawn edition",
         "tales of berseria remastered",
@@ -1620,5 +1629,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 982
+  "total": 979
 }
