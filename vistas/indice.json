@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 37,
+    "Lider": 38,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 888,
+  "fisicos": 887,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-29T16:20:55Z",
+  "revision": "2026-12-29T18:20:31Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -1294,12 +1294,12 @@
     },
     {
       "juego": "Ring Fit",
-      "linea": "🟢 <b>Ring Fit</b> — 📦 2 desde $8.430\n   🟢 Ring Fit Adventure con Ring-Con y Correa para Pierna −5%",
+      "linea": "⚪ <b>Ring Fit</b> — 📦 2 desde $8.430",
       "nombres": [
         "ring fit adventure con ring con y correa para pierna",
         "set proteccion ring fit"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "ring-fit"
     },
     {
@@ -1465,7 +1465,7 @@
     },
     {
       "juego": "Street Fighter",
-      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $26.000 · 🎮 3 desde US$7.57\n   🟢 Street Fighter 30th Anniversary Collection −67%",
+      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $36.990 · 🎮 3 desde US$7.57\n   🟢 Street Fighter 30th Anniversary Collection −67%",
       "nombres": [
         "street fighter 30 anniversary collection",
         "street fighter 30th anniversary collection",
@@ -1475,6 +1475,15 @@
       ],
       "orden": 1,
       "slug": "street-fighter"
+    },
+    {
+      "juego": "Super Smash Bros",
+      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $59.990",
+      "nombres": [
+        "super smash bros ultimate"
+      ],
+      "orden": 4,
+      "slug": "super-smash-bros"
     },
     {
       "juego": "Switch Sports",
@@ -1518,7 +1527,7 @@
     },
     {
       "juego": "Tomodachi Life",
-      "linea": "⚪ <b>Tomodachi Life</b> — 📦 2 desde $78.990",
+      "linea": "⚪ <b>Tomodachi Life</b> — 📦 2 desde $70.990",
       "nombres": [
         "tomodachi life",
         "tomodachi life living the dream"
@@ -1597,12 +1606,12 @@
     },
     {
       "juego": "Yoshi",
-      "linea": "⚪ <b>Yoshi</b> — 📦 2 desde $70.990",
+      "linea": "🟠 <b>Yoshi</b> — 📦 2 desde $70.990",
       "nombres": [
         "sw yoshi",
         "yoshi and the mysterious book"
       ],
-      "orden": 4,
+      "orden": 3,
       "slug": "yoshi"
     },
     {
@@ -1639,5 +1648,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 987
+  "total": 988
 }
