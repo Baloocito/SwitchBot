@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 28,
+    "Lider": 29,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 889,
+  "fisicos": 887,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-29T03:59:28Z",
+  "revision": "2026-12-29T05:20:34Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -429,7 +429,7 @@
     },
     {
       "juego": "Hogwarts Legacy",
-      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 3 desde $59.000 · 🎮 2 desde US$4.73\n   🟢 Hogwarts Legacy −90%",
+      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.000 · 🎮 2 desde US$4.73\n   🟢 Hogwarts Legacy −90%",
       "nombres": [
         "hogwarts legacy"
       ],
@@ -1538,7 +1538,7 @@
     },
     {
       "juego": "Triangle Strategy",
-      "linea": "🟢 <b>Triangle Strategy</b> — 📦 2 desde $39.990 · 🎮 1 desde US$21.11\n   🟢 TRIANGLE STRATEGY −60%",
+      "linea": "🟢 <b>Triangle Strategy</b> — 📦 1 desde $49.990 · 🎮 1 desde US$21.11\n   🟢 TRIANGLE STRATEGY −60%",
       "nombres": [
         "triangle strategy"
       ],
@@ -1631,5 +1631,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 987
+  "total": 985
 }
