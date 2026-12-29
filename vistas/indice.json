@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 40,
+    "Lider": 41,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 886,
+  "fisicos": 888,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-29T20:21:12Z",
+  "revision": "2026-12-29T22:20:16Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -293,7 +293,7 @@
     },
     {
       "juego": "Dragon Ball",
-      "linea": "🟢 <b>Dragon Ball</b> — 📦 5 desde $29.990 · 🎮 6 desde US$2.14\n   🟢 DRAGON BALL: THE BREAKERS −85%",
+      "linea": "🟢 <b>Dragon Ball</b> — 📦 6 desde $29.990 · 🎮 6 desde US$2.14\n   🟢 DRAGON BALL: THE BREAKERS −85%",
       "nombres": [
         "dragon ball fighterz",
         "dragon ball sparking zero",
@@ -1466,12 +1466,13 @@
     },
     {
       "juego": "Street Fighter",
-      "linea": "🟢 <b>Street Fighter</b> — 📦 4 desde $36.990 · 🎮 3 desde US$7.57\n   🟢 Street Fighter 30th Anniversary Collection −67%",
+      "linea": "🟢 <b>Street Fighter</b> — 📦 5 desde $24.990 · 🎮 3 desde US$7.57\n   🟢 Street Fighter 30th Anniversary Collection −67%",
       "nombres": [
         "street fighter 30 anniversary collection",
         "street fighter 30th anniversary collection",
         "street fighter 6",
         "ultra street fighter 2 euro",
+        "ultra street fighter ii sniper game",
         "ultra street fighter ii the final challengers"
       ],
       "orden": 1,
@@ -1649,5 +1650,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 987
+  "total": 989
 }
