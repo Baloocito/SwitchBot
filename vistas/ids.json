@@ -519,6 +519,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/montabi-switch/"
   },
+  "0128eb54d4": {
+    "clave": "70010000141310",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Snowman Girlfriend: She Melts When You Kiss Her",
+    "plataforma": "Switch",
+    "precio": 8.82,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/snowman-girlfriend-she-melts-when-you-kiss-her-switch/"
+  },
   "0128ecc247": {
     "clave": "70010000023391",
     "juego": "🔍 Otros juegos",
@@ -8618,19 +8631,6 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-co/store/products/holovillage-our-cozy-days-switch-2/"
   },
-  "173217c301": {
-    "clave": "shantae half genie hero|Switch",
-    "juego": "Shantae",
-    "min": 44990.0,
-    "moneda": "CLP",
-    "nombre": "Shantae: Half-Genie Hero",
-    "plataforma": "Switch",
-    "precio": 44990.0,
-    "saga": "shantae",
-    "tienda": "Falabella",
-    "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/112784216/Shantae-Half-genie-Hero-Ult-Switch-Fisico-Sniper/112784217"
-  },
   "1733a75727": {
     "clave": "70010000089333",
     "juego": "🔍 Otros juegos",
@@ -11493,13 +11493,13 @@
   },
   "1eabaf9b27": {
     "clave": "it takes two|Switch 2",
-    "juego": "Split Fiction / It Takes Two",
+    "juego": "🔍 Otros juegos",
     "min": 39000.0,
     "moneda": "CLP",
     "nombre": "It Takes Two",
     "plataforma": "Switch 2",
     "precio": 39000.0,
-    "saga": "split-fiction-it-takes-two",
+    "saga": "otros-juegos",
     "tienda": "TodoJuegos",
     "tipo": "fisico",
     "url": "https://www.todojuegos.cl/Productos/NS2/It-Takes-Two--Europeo-/?ref=buscador"
@@ -24127,6 +24127,19 @@
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/vermitron-switch/"
   },
+  "3efd4efd26": {
+    "clave": "70010000112444",
+    "juego": "🔍 Otros juegos",
+    "min": 8.76,
+    "moneda": "USD",
+    "nombre": "Dragon Loop",
+    "plataforma": "Switch",
+    "precio": 8.49,
+    "saga": "otros-juegos",
+    "tienda": "eShop MX",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/es-mx/store/products/dragon-loop-switch/"
+  },
   "3f028cf7e3": {
     "clave": "raiden iii x mikado maniax|Switch",
     "juego": "🔍 Otros juegos",
@@ -31848,6 +31861,19 @@
     "tienda": "eShop CA",
     "tipo": "digital",
     "url": "https://www.nintendo.com/en-ca/store/products/the-journey-down-chapter-three-switch/"
+  },
+  "53f3a19ed0": {
+    "clave": "pokemon legend|Switch",
+    "juego": "🔍 Otros juegos",
+    "min": 49990.0,
+    "moneda": "CLP",
+    "nombre": "Pokemon Legends",
+    "plataforma": "Switch",
+    "precio": 69990.0,
+    "saga": "otros-juegos",
+    "tienda": "Falabella",
+    "tipo": "fisico",
+    "url": "https://www.falabella.com/falabella-cl/product/80626666/Juego%20Switch%20Pokemon%20Legends%20Nintendo"
   },
   "53f6e19087": {
     "clave": "70010000095070",
@@ -46148,6 +46174,19 @@
     "tienda": "eShop CL",
     "tipo": "digital",
     "url": "https://www.nintendo.com/es-cl/store/products/human-fall-flat-nintendo-switch-2-edition-switch-2/"
+  },
+  "7843d68406": {
+    "clave": "rocket league eu|Switch",
+    "juego": "🔍 Otros juegos",
+    "min": 49990.0,
+    "moneda": "CLP",
+    "nombre": "Rocket League - EU",
+    "plataforma": "Switch",
+    "precio": 49990.0,
+    "saga": "otros-juegos",
+    "tienda": "Falabella",
+    "tipo": "fisico",
+    "url": "https://www.falabella.com/falabella-cl/product/158552342/rocket-league-juego-fisico-switch-eu"
   },
   "7845d6c049": {
     "clave": "70010000091481",
@@ -61784,9 +61823,9 @@
     "plataforma": "Switch",
     "precio": 44990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/155509719/mato-anomalies-switch-fisico-sniper"
+    "url": "https://sniper.cl/products/mato-anomalies-switch-fisico-sniper"
   },
   "9f80d7b766": {
     "clave": "70010000115325",
@@ -62722,7 +62761,7 @@
     "saga": "doom",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/152347140/doom-the-classics-collection-switch-fisico-sniper"
+    "url": "https://www.falabella.com/falabella-cl/product/123779323/Doom-The-Classics-Collection-Switch-Fisico-Sniper"
   },
   "a204c1fe05": {
     "clave": "70010000120309",
@@ -69027,7 +69066,7 @@
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/155493250/absolum-nintendo-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/155493252/absolum-nintendo-switch"
   },
   "b2e70c1d6c": {
     "clave": "70010000004101",
@@ -71688,11 +71727,11 @@
     "moneda": "CLP",
     "nombre": "Scott Pilgrim EX",
     "plataforma": "Switch",
-    "precio": 59990.0,
+    "precio": 58990.0,
     "saga": "otros-juegos",
     "tienda": "Falabella",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/157589659/scott-pilgrim-ex-switch"
+    "url": "https://www.falabella.com/falabella-cl/product/160315876/scott-pilgrim-ex-switch"
   },
   "b9b46ec260": {
     "clave": "70010000027879",
@@ -71751,7 +71790,7 @@
     "juego": "🔍 Otros juegos",
     "min": 34990.0,
     "moneda": "CLP",
-    "nombre": "Namcot Collection - Sniper",
+    "nombre": "Namcot Collection",
     "plataforma": "Switch",
     "precio": 34990.0,
     "saga": "otros-juegos",
@@ -86571,13 +86610,13 @@
     "juego": "🔍 Otros juegos",
     "min": 79990.0,
     "moneda": "CLP",
-    "nombre": "Ultra Kaiiju Monster Rancher",
+    "nombre": "Ultra Kaiiju Monster Rancher - SniperCL",
     "plataforma": "Switch",
     "precio": 79990.0,
     "saga": "otros-juegos",
-    "tienda": "Falabella",
+    "tienda": "Sniper",
     "tipo": "fisico",
-    "url": "https://www.falabella.com/falabella-cl/product/143194965/Ultra-Kaiiju-Monster-Rancher-Nintendo-Switch"
+    "url": "https://sniper.cl/products/ultra-kaiiju-monster-rancher-nintendo-switch"
   },
   "e040a27d86": {
     "clave": "70010000049267",
@@ -92324,6 +92363,19 @@
     "tienda": "eShop BR",
     "tipo": "digital",
     "url": "https://www.nintendo.com/pt-br/store/products/choice-of-life-wild-islands-switch/"
+  },
+  "f0262d0833": {
+    "clave": "70010000141316",
+    "juego": "🔍 Otros juegos",
+    "min": null,
+    "moneda": "USD",
+    "nombre": "Snowman Boyfriend: He Melts When You Kiss Him",
+    "plataforma": "Switch",
+    "precio": 8.82,
+    "saga": "otros-juegos",
+    "tienda": "eShop BR",
+    "tipo": "digital",
+    "url": "https://www.nintendo.com/pt-br/store/products/snowman-boyfriend-he-melts-when-you-kiss-him-switch/"
   },
   "f030733f96": {
     "clave": "70010000027914",
