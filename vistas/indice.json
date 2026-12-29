@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 35,
+    "Lider": 36,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 888,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-29T14:20:23Z",
+  "revision": "2026-12-29T15:20:37Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -112,7 +112,7 @@
     },
     {
       "juego": "Bravely Default",
-      "linea": "🟢 <b>Bravely Default</b> — 📦 4 desde $26.000 · 🎮 1 desde US$24.64\n   🟢 BRAVELY DEFAULT FLYING FAIRY HD Remaster −27%",
+      "linea": "🟢 <b>Bravely Default</b> — 📦 3 desde $26.000 · 🎮 1 desde US$24.64\n   🟢 BRAVELY DEFAULT II",
       "nombres": [
         "bravely default 2",
         "bravely default flying fairy",
@@ -754,7 +754,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 6 desde $24.000 · 🎮 424 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $24.000 · 🎮 424 desde US$1.94\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a jugglers tale",
@@ -790,6 +790,7 @@
         "bloodstained ritual of the night",
         "blue prince",
         "borderlands collection pandoras box",
+        "bravely default flying fairy hd remaster",
         "broforce",
         "cafe enchante",
         "capcom beat em up bundle",
@@ -1212,9 +1213,8 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 6 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $39.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
-        "pokemon legends z a",
         "pokemon legends za 2",
         "pokemon scarlet",
         "pokemon shield",
@@ -1630,5 +1630,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 986
+  "total": 985
 }
