@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 58,
+    "Lider": 59,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 931,
+  "fisicos": 930,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-30T21:19:36Z",
+  "revision": "2026-12-30T22:20:07Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -328,7 +328,7 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $12.000\n   🟢 EA SPORTS FC 26 −78%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $7.990\n   🟢 EA SPORTS FC 26 −78%",
       "nombres": [
         "ea sports fc 26",
         "ea sports fc 27"
@@ -508,13 +508,12 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 5 desde $8.000 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $8.000 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
         "lego dc super villains",
         "lego harry potter collection",
-        "lego horizon adventures",
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
@@ -1696,5 +1695,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1037
+  "total": 1036
 }
