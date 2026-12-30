@@ -6,15 +6,16 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 43,
+    "Lider": 44,
     "PC Factory": 12,
+    "Paris": 1,
     "SP Digital": 12,
     "Weplay": 11
   },
   "fisicos": 930,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-30T00:20:34Z",
+  "revision": "2026-12-30T01:20:05Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -90,7 +91,7 @@
     },
     {
       "juego": "Bayonetta",
-      "linea": "🟢 <b>Bayonetta</b> — 📦 4 desde $44.990\n   🟢 Bayonetta 3",
+      "linea": "🟢 <b>Bayonetta</b> — 📦 4 desde $49.990\n   🟢 Bayonetta 3",
       "nombres": [
         "bayonetta 3",
         "bayonetta origins cereza and the lost demon"
@@ -293,7 +294,7 @@
     },
     {
       "juego": "Dragon Ball",
-      "linea": "🟢 <b>Dragon Ball</b> — 📦 6 desde $29.990 · 🎮 6 desde US$2.14\n   🟢 DRAGON BALL: THE BREAKERS −85%",
+      "linea": "🟢 <b>Dragon Ball</b> — 📦 7 desde $27.990 · 🎮 6 desde US$2.14\n   🟢 DRAGON BALL: THE BREAKERS −85%",
       "nombres": [
         "dragon ball fighterz",
         "dragon ball sparking zero",
@@ -419,7 +420,7 @@
     },
     {
       "juego": "Hitman",
-      "linea": "🟢 <b>Hitman</b> — 📦 1 desde $89.990 · 🎮 3 desde US$10.32\n   🟢 Hitman: Blood Money — Reprisal −50%",
+      "linea": "🟢 <b>Hitman</b> — 📦 1 desde $94.990 · 🎮 3 desde US$10.32\n   🟢 Hitman: Blood Money — Reprisal −50%",
       "nombres": [
         "hitman absolution",
         "hitman absolution nintendo switch 2 edition",
@@ -507,15 +508,17 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $8.000 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 6 desde $8.000 · 🎮 9 desde US$1.96\n   🟢 The LEGO Movie 2 Videogame −90%",
       "nombres": [
         "lego bricktales",
         "lego city undercover",
         "lego dc super villains",
         "lego harry potter collection",
+        "lego horizon adventures",
         "lego jurassic world",
         "lego party",
         "lego party nintendo switch 2 edition",
+        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -588,7 +591,7 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $77.990",
+      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $84.990",
       "nombres": [
         "mario kart world"
       ],
@@ -1449,7 +1452,7 @@
     },
     {
       "juego": "Star Fox",
-      "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $57.990",
+      "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $59.000",
       "nombres": [
         "star fox"
       ],
@@ -1521,7 +1524,7 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $59.990",
+      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $62.990",
       "nombres": [
         "super smash bros ultimate"
       ],
@@ -1691,5 +1694,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1031
+  "total": 1034
 }
