@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 52,
+    "Lider": 53,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 936,
+  "fisicos": 935,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-30T12:20:57Z",
+  "revision": "2026-12-30T14:20:25Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -169,10 +169,11 @@
     },
     {
       "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.50\n   🟢 Contra Anniversary Collection −60%",
+      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990 · 🎮 2 desde US$5.50\n   🟢 Contra Anniversary Collection −60%",
       "nombres": [
         "contra anniversary collection",
-        "contra operation galuga"
+        "contra operation galuga",
+        "contra rogue corps"
       ],
       "orden": 1,
       "slug": "contra"
@@ -223,7 +224,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $29.000 · 🎮 2 desde US$9.68\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.68\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -328,7 +329,7 @@
     },
     {
       "juego": "EA Sports FC",
-      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $7.990\n   🟢 EA SPORTS FC 26 −78%",
+      "linea": "🟢 <b>EA Sports FC</b> — 📦 3 desde $12.000\n   🟢 EA SPORTS FC 26 −78%",
       "nombres": [
         "ea sports fc 26",
         "ea sports fc 27"
@@ -407,15 +408,6 @@
       "slug": "fire-emblem"
     },
     {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
-    },
-    {
       "juego": "Hades",
       "linea": "🟢 <b>Hades</b> — 📦 2 desde $42.000 · 🎮 3 desde US$3.89\n   🟢 Hades −75%",
       "nombres": [
@@ -470,12 +462,13 @@
     },
     {
       "juego": "Just Dance",
-      "linea": "🟢 <b>Just Dance</b> — 📦 6 desde $12.000\n   🟢 Just Dance 2024 Edition −20%",
+      "linea": "🟢 <b>Just Dance</b> — 📦 7 desde $12.000\n   🟢 Just Dance 2024 Edition −20%",
       "nombres": [
         "just dance 2017",
         "just dance 2021",
         "just dance 2024 edition",
         "just dance 2025",
+        "just dance decades of hits edicion limitada",
         "just dance decades of hits limited edition"
       ],
       "orden": 1,
@@ -1261,8 +1254,9 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $52.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
+        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1703,5 +1697,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1035
+  "total": 1036
 }
