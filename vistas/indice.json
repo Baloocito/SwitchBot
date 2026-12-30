@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 49,
+    "Lider": 50,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 934,
+  "fisicos": 933,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-30T08:21:21Z",
+  "revision": "2026-12-30T09:40:52Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -765,7 +765,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $24.000 · 🎮 461 desde US$1.93\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 7 desde $24.000 · 🎮 460 desde US$1.93\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a jugglers tale",
@@ -995,7 +995,6 @@
         "ninja five o",
         "ninja gaiden master collection",
         "ninja gaiden master collection deluxe edition",
-        "no mans sky",
         "no mans sky nintendo switch 2 edition",
         "norn9 last era",
         "norn9 var commons",
@@ -1693,5 +1692,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1032
+  "total": 1031
 }
