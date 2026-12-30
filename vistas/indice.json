@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 53,
+    "Lider": 54,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 935,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-30T14:20:25Z",
+  "revision": "2026-12-30T15:20:35Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -169,11 +169,10 @@
     },
     {
       "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990 · 🎮 2 desde US$5.50\n   🟢 Contra Anniversary Collection −60%",
+      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.50\n   🟢 Contra Anniversary Collection −60%",
       "nombres": [
         "contra anniversary collection",
-        "contra operation galuga",
-        "contra rogue corps"
+        "contra operation galuga"
       ],
       "orden": 1,
       "slug": "contra"
@@ -310,7 +309,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 11 desde $34.990 · 🎮 12 desde US$3.54\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 12 desde US$3.54\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -1254,9 +1253,8 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $52.990\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
-        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1697,5 +1695,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1036
+  "total": 1035
 }
