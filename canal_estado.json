@@ -155,24 +155,15 @@
     },
     "2026-12-31": {
       "bombazos": 2,
-      "posts": 4,
+      "posts": 5,
       "slots": [
         "top",
-        "proximos"
+        "proximos",
+        "pack"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-12-02T18:35-03:00",
-      "ids": [
-        "1bbcf87c6e",
-        "e5b3564dee",
-        "9d9184d655"
-      ],
-      "message_id": 308,
-      "slot": "fisicos"
-    },
     {
       "fecha": "2026-12-02T20:05-03:00",
       "ids": [],
@@ -1882,6 +1873,18 @@
       "ids": [],
       "message_id": 512,
       "slot": "proximos"
+    },
+    {
+      "fecha": "2026-12-31T13:35-03:00",
+      "ids": [
+        "9d08ae58b3",
+        "6ec890672a",
+        "13e39c55d3",
+        "b93b61a6a8",
+        "1e642f089f"
+      ],
+      "message_id": 513,
+      "slot": "pack"
     }
   ],
   "publicados": {
@@ -1986,7 +1989,7 @@
       "slot": "pack"
     },
     "13e39c55d3": {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-31",
       "precio": 18450,
       "slot": "pack"
     },
@@ -2061,7 +2064,7 @@
       "slot": "top"
     },
     "1e642f089f": {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-31",
       "precio": 3250,
       "slot": "pack"
     },
@@ -2441,7 +2444,7 @@
       "slot": "bombazo"
     },
     "6ec890672a": {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-31",
       "precio": 3200,
       "slot": "pack"
     },
@@ -2641,9 +2644,9 @@
       "slot": "pack"
     },
     "9d08ae58b3": {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-31",
       "precio": 9620,
-      "slot": "top"
+      "slot": "pack"
     },
     "9d3e862be7": {
       "fecha": "2026-12-02",
@@ -2766,7 +2769,7 @@
       "slot": "pack"
     },
     "b93b61a6a8": {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-31",
       "precio": 4980,
       "slot": "pack"
     },
@@ -3494,5 +3497,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-31T12:05:54.621062-03:00"
+  "ultimo_post": "2026-12-31T13:35:33.708590-03:00"
 }
