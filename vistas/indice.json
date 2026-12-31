@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 65,
+    "Lider": 66,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 990,
+  "fisicos": 992,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-31T07:19:38Z",
+  "revision": "2026-12-31T08:18:19Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -81,8 +81,11 @@
     },
     {
       "juego": "Batman",
-      "linea": "🟢 <b>Batman</b> — 🎮 1 desde US$31.65\n   🟢 LEGO Batman: Legacy of the Dark Knight −40%",
+      "linea": "🟢 <b>Batman</b> — 🎮 4 desde US$7.40\n   🟢 Batman: Arkham Asylum −60%",
       "nombres": [
+        "batman arkham asylum",
+        "batman arkham city",
+        "batman arkham knight",
         "lego batman legacy of the dark knight"
       ],
       "orden": 1,
@@ -223,7 +226,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.67\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $29.000 · 🎮 2 desde US$9.67\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -407,6 +410,15 @@
       "slug": "fire-emblem"
     },
     {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
+    },
+    {
       "juego": "Hades",
       "linea": "🟢 <b>Hades</b> — 📦 1 desde $44.990 · 🎮 3 desde US$3.85\n   🟢 Hades −75%",
       "nombres": [
@@ -431,7 +443,7 @@
     },
     {
       "juego": "Hogwarts Legacy",
-      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.000 · 🎮 2 desde US$4.67\n   🟢 Hogwarts Legacy −90%",
+      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.000\n   🟢 Hogwarts Legacy −21%",
       "nombres": [
         "hogwarts legacy"
       ],
@@ -507,17 +519,17 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $8.000 · 🎮 9 desde US$1.94\n   🟢 The LEGO Movie 2 Videogame −90%",
+      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $8.000 · 🎮 9 desde US$1.94\n   🟢 LEGO NINJAGO Movie Video Game −95%",
       "nombres": [
         "lego bricktales",
-        "lego city undercover",
         "lego dc super villains",
         "lego harry potter collection",
-        "lego jurassic world",
+        "lego ninjago movie video game",
         "lego party",
         "lego party nintendo switch 2 edition",
         "lego the incredibles",
         "lego voyagers",
+        "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
         "the lego movie 2 videogame"
       ],
@@ -607,9 +619,9 @@
     },
     {
       "juego": "Marvel",
-      "linea": "🟢 <b>Marvel</b> — 📦 1 desde $39.990 · 🎮 3 desde US$4.38\n   🟢 LEGO Marvel Super Heroes −85%",
+      "linea": "🟢 <b>Marvel</b> — 📦 1 desde $39.990 · 🎮 3 desde US$3.26\n   🟢 LEGO Marvel Super Heroes 2 −85%",
       "nombres": [
-        "lego marvel super heroes",
+        "lego marvel super heroes 2",
         "marvel cosmic invasion",
         "marvel vs capcom fighting collection arcade classics"
       ],
@@ -693,7 +705,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 4 desde $19.000 · 🎮 3 desde US$5.25\n   🟢 Mortal Kombat 1 −85%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 4 desde $19.000 · 🎮 3 desde US$7.03\n   🟢 Mortal Kombat 11 −80%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat 11",
@@ -1311,7 +1323,7 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $69.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
         "pikmin 4",
         "pikmin 4 dandori academy"
@@ -1522,7 +1534,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $12.000 · 🎮 14 desde US$4.04\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $12.000 · 🎮 13 desde US$5.45\n   🟢 LEGO Star Wars: The Skywalker Saga −70%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1757,5 +1769,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1097
+  "total": 1100
 }
