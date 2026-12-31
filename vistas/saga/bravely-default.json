@@ -51,6 +51,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:e3d345396f",
+        "text": "⚙️ BRAVELY DEFAULT II · $49.990"
+      },
+      "id": "e3d345396f",
+      "nivel": "normal",
+      "nombre": "BRAVELY DEFAULT II",
+      "pct": 0,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>BRAVELY DEFAULT II (import)</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$49.990</b> en 8 Bits\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $49.990 (31 dic, 8 Bits) · máximo $49.990\n   Historial recién empezando: en 7 días sabré su precio típico\n🎮 Digital: US$58.03 ≈ $59.611 en 🇧🇷 Brasil\n   ➜ El físico te ahorra $9.621 y además se puede revender\n🔎 Confianza baja: una sola tienda y 1 día de historial\n🛒 <a href=\"https://8-bits.cl/products/bravely-default-ii-nsw-euro-import\">Ir a comprar en 8 Bits</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:075afa0b3b",
         "text": "⚙️ BRAVELY DEFAULT FLYING FAIRY … S2 · $46.990"
       },
@@ -63,5 +75,5 @@
     }
   ],
   "juego": "Bravely Default",
-  "revision": "2026-12-31T15:45:46Z"
+  "revision": "2026-12-31T17:20:37Z"
 }

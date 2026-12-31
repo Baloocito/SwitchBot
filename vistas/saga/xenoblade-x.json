@@ -2,6 +2,18 @@
   "items": [
     {
       "boton": {
+        "callback_data": "a:7ab2425de7",
+        "text": "⚙️ Xenoblade Chronicles X: Defin… S2 · $79.990"
+      },
+      "id": "7ab2425de7",
+      "nivel": "normal",
+      "nombre": "Xenoblade Chronicles X: Definitive Edition",
+      "pct": -8.1,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>Xenoblade Chronicles X: Definitive Edition</b>\n🕹️ Switch 2 · 📦 Físico · Xenoblade X\n💰 <b>$79.990</b> en MegaGames\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $73.990 (3 nov, MegaGames) · típico $73.990 · máximo $123.990\n   ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁██  últimos 30 días\n🎮 Digital: US$62.41 ≈ $64.110 en 🇨🇦 Canadá\n   ➜ El digital es $15.880 más barato, pero no se puede revender\n📅 Antes de Ofertas de fin de año eShop estaba a $73.990: ¡hoy está MÁS CARO!\n🔎 Confianza media: 1 tienda y 62 días de historial\n🛒 <a href=\"https://megagames.cl/producto/switch/juegos-nsw/xenoblade-chronicles-x-definitive-edition-nsw2/\">Ir a comprar en MegaGames</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:7667e75601",
         "text": "⚙️ Xenoblade Chronicles X: Defin… · $62.990"
       },
@@ -14,5 +26,5 @@
     }
   ],
   "juego": "Xenoblade X",
-  "revision": "2026-12-31T15:45:46Z"
+  "revision": "2026-12-31T17:20:37Z"
 }
