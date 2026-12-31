@@ -840,6 +840,12 @@
     {
       "avisos": [
         {
+          "precio": 33990.0,
+          "tienda": "Paris",
+          "titulo": "Tarjeta Kingston de Memoria Micro SD 128GB",
+          "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
+        },
+        {
           "precio": 34990.0,
           "tienda": "Falabella",
           "titulo": "Microsd Select Plus 128Gb",
@@ -850,13 +856,13 @@
       "marca": "Kingston",
       "min_hist": 24990.0,
       "nombre": "microSD 128 GB · Kingston",
-      "pct": -34.6,
-      "por_gb": 273,
-      "precio": 34990.0,
+      "pct": -30.8,
+      "por_gb": 266,
+      "precio": 33990.0,
       "ref_tipo": "tipico",
-      "tienda": "Falabella",
+      "tienda": "Paris",
       "tipo": "normal",
-      "url": "https://www.falabella.com/falabella-cl/product/16839129/Microsd-Select-Plus-128Gb-Kingston"
+      "url": "https://www.paris.cl/tarjeta-kingston-de-memoria-micro-sd-128gb-373478999.html"
     },
     {
       "avisos": [
@@ -901,7 +907,7 @@
       "url": "https://www.falabella.com/falabella-cl/product/80890203/micro-sd-sandisk-512gb-extreme"
     }
   ],
-  "revision": "2026-12-31T18:19:13Z",
+  "revision": "2026-12-31T19:19:16Z",
   "seguimientos": [
     {
       "avisos": [
