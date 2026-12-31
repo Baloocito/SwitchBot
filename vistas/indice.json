@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 64,
+    "Lider": 65,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 993,
+  "fisicos": 990,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-31T06:19:35Z",
+  "revision": "2026-12-31T07:19:38Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -81,7 +81,7 @@
     },
     {
       "juego": "Batman",
-      "linea": "🟢 <b>Batman</b> — 📦 1 desde $58.000 · 🎮 1 desde US$31.65\n   🟢 LEGO Batman: Legacy of the Dark Knight −40%",
+      "linea": "🟢 <b>Batman</b> — 🎮 1 desde US$31.65\n   🟢 LEGO Batman: Legacy of the Dark Knight −40%",
       "nombres": [
         "lego batman legacy of the dark knight"
       ],
@@ -223,7 +223,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $29.000 · 🎮 2 desde US$9.67\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.67\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -309,7 +309,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 13 desde $34.990 · 🎮 12 desde US$3.50\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 11 desde $34.990 · 🎮 12 desde US$3.50\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest builders",
         "dragon quest i ii hd 2d remake",
@@ -589,7 +589,7 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.990",
+      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $77.990",
       "nombres": [
         "mario kart world"
       ],
@@ -1513,7 +1513,7 @@
     },
     {
       "juego": "Star Fox",
-      "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $59.000",
+      "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $57.990",
       "nombres": [
         "star fox"
       ],
@@ -1585,7 +1585,7 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $62.990",
+      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $59.990",
       "nombres": [
         "super smash bros ultimate"
       ],
@@ -1757,5 +1757,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1101
+  "total": 1097
 }
