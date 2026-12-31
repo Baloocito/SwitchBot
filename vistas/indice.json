@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 75,
+    "Lider": 76,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 1000,
+  "fisicos": 997,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-31T20:21:27Z",
+  "revision": "2026-12-31T22:09:24Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -172,11 +172,10 @@
     },
     {
       "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990 · 🎮 2 desde US$5.45\n   🟢 Contra Anniversary Collection −60%",
+      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.45\n   🟢 Contra Anniversary Collection −60%",
       "nombres": [
         "contra anniversary collection",
-        "contra operation galuga",
-        "contra rogue corps"
+        "contra operation galuga"
       ],
       "orden": 1,
       "slug": "contra"
@@ -227,7 +226,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $29.000 · 🎮 2 desde US$9.67\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.67\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -409,15 +408,6 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
-    },
-    {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -611,7 +601,7 @@
     },
     {
       "juego": "Mario Kart World",
-      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $77.990",
+      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $79.990",
       "nombres": [
         "mario kart world"
       ],
@@ -1339,7 +1329,7 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $69.990\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
         "pikmin 4",
         "pikmin 4 dandori academy"
@@ -1794,5 +1784,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1112
+  "total": 1108
 }
