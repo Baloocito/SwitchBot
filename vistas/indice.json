@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 74,
+    "Lider": 75,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 995,
+  "fisicos": 1000,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-31T19:19:16Z",
+  "revision": "2026-12-31T20:21:27Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -172,10 +172,11 @@
     },
     {
       "juego": "Contra",
-      "linea": "🟢 <b>Contra</b> — 🎮 2 desde US$5.45\n   🟢 Contra Anniversary Collection −60%",
+      "linea": "🟢 <b>Contra</b> — 📦 1 desde $32.990 · 🎮 2 desde US$5.45\n   🟢 Contra Anniversary Collection −60%",
       "nombres": [
         "contra anniversary collection",
-        "contra operation galuga"
+        "contra operation galuga",
+        "contra rogue corps"
       ],
       "orden": 1,
       "slug": "contra"
@@ -226,7 +227,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.67\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $29.000 · 🎮 2 desde US$9.67\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -410,6 +411,15 @@
       "slug": "fire-emblem"
     },
     {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
+    },
+    {
       "juego": "Hades",
       "linea": "🟢 <b>Hades</b> — 📦 1 desde $44.990 · 🎮 3 desde US$3.85\n   🟢 Hades −75%",
       "nombres": [
@@ -577,7 +587,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 15 desde $39.990 · 🎮 1 desde US$7.53\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 16 desde $39.990 · 🎮 1 desde US$7.53\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -590,6 +600,7 @@
         "mario vs donkey kong",
         "new super mario bros u deluxe",
         "paper mario the thousand year door",
+        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario party jamboree",
         "super mario party jamboree jamboree tv",
@@ -778,7 +789,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 524 desde US$1.93\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 527 desde US$1.93\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a jugglers tale",
@@ -893,11 +904,13 @@
         "doomsday hunters",
         "dr fetus mean meat machine",
         "dragon quest hd 2d erdrick trilogy collection",
+        "dragons dogma 2 dark arisen",
         "dredge",
         "dungeon encounters",
         "dynasty warriors 8 xtreme legends definitive edition",
         "dynasty warriors 9 empires",
         "dynasty warriors origins",
+        "efootball kick off",
         "enter the gungeon",
         "etrange overlord",
         "etrian odyssey hd",
@@ -1052,6 +1065,7 @@
         "onimusha 1 2 pack",
         "onimusha 2 samurais destiny",
         "onimusha warlords",
+        "onimusha way of the sword",
         "oninaki",
         "open roads",
         "operation scorpion take down",
@@ -1325,7 +1339,7 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $69.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
         "pikmin 4",
         "pikmin 4 dandori academy"
@@ -1738,12 +1752,12 @@
     },
     {
       "juego": "Yoshi",
-      "linea": "🟠 <b>Yoshi</b> — 📦 2 desde $70.990",
+      "linea": "⚪ <b>Yoshi</b> — 📦 2 desde $70.990",
       "nombres": [
         "sw yoshi",
         "yoshi and the mysterious book"
       ],
-      "orden": 3,
+      "orden": 4,
       "slug": "yoshi"
     },
     {
@@ -1780,5 +1794,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1104
+  "total": 1112
 }
