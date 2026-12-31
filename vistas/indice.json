@@ -11,10 +11,10 @@
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 997,
+  "fisicos": 999,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-31T22:09:24Z",
+  "revision": "2026-12-31T22:24:09Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -577,7 +577,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 16 desde $39.990 · 🎮 1 desde US$7.53\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 15 desde $39.990 · 🎮 1 desde US$7.53\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -590,7 +590,6 @@
         "mario vs donkey kong",
         "new super mario bros u deluxe",
         "paper mario the thousand year door",
-        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario party jamboree",
         "super mario party jamboree jamboree tv",
@@ -1493,9 +1492,10 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 9 desde US$4.67\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000 · 🎮 9 desde US$4.67\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
+        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1784,5 +1784,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1108
+  "total": 1109
 }
