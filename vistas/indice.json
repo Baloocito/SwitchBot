@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 62,
+    "Lider": 63,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 959,
+  "fisicos": 981,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-31T02:30:23Z",
+  "revision": "2026-12-31T04:22:56Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -223,7 +223,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $29.000 · 🎮 2 desde US$9.67\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.67\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -293,7 +293,7 @@
     },
     {
       "juego": "Dragon Ball",
-      "linea": "🟢 <b>Dragon Ball</b> — 📦 5 desde $29.990 · 🎮 6 desde US$2.12\n   🟢 DRAGON BALL: THE BREAKERS −85%",
+      "linea": "🟢 <b>Dragon Ball</b> — 📦 6 desde $29.990 · 🎮 6 desde US$2.12\n   🟢 DRAGON BALL: THE BREAKERS −85%",
       "nombres": [
         "dragon ball fighterz",
         "dragon ball sparking zero",
@@ -357,7 +357,7 @@
     },
     {
       "juego": "Final Fantasy",
-      "linea": "🟢 <b>Final Fantasy</b> — 📦 13 desde $34.990 · 🎮 21 desde US$4.62\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
+      "linea": "🟢 <b>Final Fantasy</b> — 📦 14 desde $34.990 · 🎮 21 desde US$4.62\n   🟢 FINAL FANTASY VII REMAKE INTERGRADE −80%",
       "nombres": [
         "collection of saga final fantasy legend",
         "crisis core final fantasy vii reunion",
@@ -407,17 +407,8 @@
       "slug": "fire-emblem"
     },
     {
-      "juego": "Game Builder / Labo",
-      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
-      "nombres": [
-        "game builder garage"
-      ],
-      "orden": 1,
-      "slug": "game-builder-labo"
-    },
-    {
       "juego": "Hades",
-      "linea": "🟢 <b>Hades</b> — 📦 2 desde $42.000 · 🎮 3 desde US$3.85\n   🟢 Hades −75%",
+      "linea": "🟢 <b>Hades</b> — 📦 1 desde $44.990 · 🎮 3 desde US$3.85\n   🟢 Hades −75%",
       "nombres": [
         "hades",
         "hades ii",
@@ -470,13 +461,12 @@
     },
     {
       "juego": "Just Dance",
-      "linea": "🟢 <b>Just Dance</b> — 📦 7 desde $12.000\n   🟢 Just Dance 2024 Edition −20%",
+      "linea": "🟢 <b>Just Dance</b> — 📦 5 desde $12.000\n   🟢 Just Dance 2024 Edition −20%",
       "nombres": [
         "just dance 2017",
         "just dance 2021",
         "just dance 2024 edition",
         "just dance 2025",
-        "just dance decades of hits edicion limitada",
         "just dance decades of hits limited edition"
       ],
       "orden": 1,
@@ -576,7 +566,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 14 desde $39.990 · 🎮 1 desde US$7.53\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 16 desde $39.990 · 🎮 1 desde US$7.53\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -589,6 +579,7 @@
         "mario vs donkey kong",
         "new super mario bros u deluxe",
         "paper mario the thousand year door",
+        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario party jamboree",
         "super mario party jamboree jamboree tv",
@@ -628,7 +619,7 @@
     },
     {
       "juego": "Mega Man",
-      "linea": "🟢 <b>Mega Man</b> — 📦 3 desde $30.000 · 🎮 6 desde US$3.37\n   🟢 Mega Man 11 −85%",
+      "linea": "🟢 <b>Mega Man</b> — 📦 4 desde $30.000 · 🎮 6 desde US$3.37\n   🟢 Mega Man 11 −85%",
       "nombres": [
         "mega man 11",
         "mega man battle network legacy collection vol 1",
@@ -637,6 +628,7 @@
         "mega man legacy collection",
         "mega man legacy collection 2",
         "mega man star force legacy collection",
+        "mega man x legacy collection 2",
         "mega man zero zx legacy collection"
       ],
       "orden": 1,
@@ -775,7 +767,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 488 desde US$1.93\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 3 desde $24.000 · 🎮 512 desde US$1.93\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a jugglers tale",
@@ -804,6 +796,7 @@
         "balatro",
         "barn finders",
         "baten kaitos i ii hd remaster",
+        "bear and breakfast",
         "between horizons",
         "bioshock 2 legacy edition",
         "bioshock infinite legacy edition",
@@ -856,7 +849,9 @@
         "crime busters strike area",
         "crisis core final fantasy vii reunion digital deluxe edition",
         "crymachina",
+        "crypt of the necrodancer nintendo switch edition",
         "cuddly forest friends",
+        "cursed to golf",
         "cyanide happiness freakpocalypse episode 1",
         "dairoku agents of sakuratani",
         "darkest dungeon",
@@ -866,6 +861,7 @@
         "dawn of the monsters",
         "dead by daylight",
         "deadcraft",
+        "death kid",
         "deaths door",
         "deltarune",
         "demon slayer kimetsu no yaiba the hinokami chronicles",
@@ -925,10 +921,12 @@
         "gun fire ai rebellion",
         "gundam breaker 4",
         "hack g u last recode",
+        "hakuoki chronicles of wind and blossom",
         "harvestella",
         "haunted zombie slaughter",
         "haunted zombie slaughter 2",
         "hell pie",
+        "hero must die again",
         "hindsight",
         "horgihugh and friends",
         "hotline miami collection",
@@ -995,6 +993,8 @@
         "monark",
         "monster hunter stories deluxe collection",
         "monster menu the scavengers cookbook",
+        "monster rancher 1 2 dx",
+        "moonglow bay",
         "moonlighter",
         "mortal shell complete edition",
         "mosaic",
@@ -1009,6 +1009,7 @@
         "neon white",
         "new monopoly",
         "nexomon nexomon extinction complete collection",
+        "nhra championship drag racing speed for all",
         "ni no kuni wrath of the white witch",
         "nice disc the last hot blood",
         "nickelodeon all star brawl 2",
@@ -1021,8 +1022,11 @@
         "ninja gaiden master collection deluxe edition",
         "no mans sky nintendo switch 2 edition",
         "no place like home",
+        "no son of mine",
         "norn9 last era",
         "norn9 var commons",
+        "nurse love addiction",
+        "nurse love syndrome",
         "olliolli world",
         "olympia soiree",
         "onimusha 1 2 pack",
@@ -1040,6 +1044,7 @@
         "paranormasight the seven mysteries of honjo",
         "patapon 1 2 replay",
         "pentiment",
+        "perseverance complete edition",
         "persona 3 portable persona 4 golden bundle",
         "pga tour 2k25",
         "phantom brave the lost hero",
@@ -1061,6 +1066,7 @@
         "prince of persia the lost crown",
         "prinny presents nis classics volume 3 la pucelle ragnarok rhapsody a musical adventure",
         "process of elimination",
+        "project nightmares case 36 henrietta kedward",
         "pups purrs animal hospital",
         "pups purrs pet shop",
         "pure chase 80s",
@@ -1075,10 +1081,12 @@
         "railgrade",
         "red dead redemption",
         "red dead redemption nintendo switch 2 edition",
+        "remorse the list",
         "return to monkey island",
         "reynatis",
         "rhapsody marl kingdom chronicles",
         "rico london",
+        "rift of the necrodancer",
         "risk of rain 2",
         "ritual crown of horns",
         "ritual of raven",
@@ -1150,11 +1158,11 @@
         "super robot wars y",
         "survival kids",
         "sword art online fractured daydream",
+        "swordship",
         "symphonia",
         "tactics ogre reborn",
         "taiko no tatsujin rhythm festival",
         "tales from toyotoki arrival of the witch",
-        "team sonic racing",
         "teenage mutant ninja turtles shredders revenge",
         "teenage mutant ninja turtles the cowabunga collection",
         "telling lies",
@@ -1163,6 +1171,7 @@
         "that time i got reincarnated as a slime isekai chronicles",
         "the adventures of elliot the millennium tales",
         "the artful escape",
+        "the bridge curse road to salvation",
         "the centennial case a shijima story",
         "the church in the darkness",
         "the coma 2b catacomb",
@@ -1180,11 +1189,13 @@
         "the legend of heroes trails into reverie",
         "the legend of heroes trails through daybreak",
         "the legend of shadow mask of the force",
+        "the letter a horror visual novel",
         "the lightbringer",
         "the messenger",
         "the pathless",
         "the plucky squire",
         "the rogue prince of persia",
+        "the spirit and the mouse",
         "the swords of ditto mormos curse",
         "the talos principle deluxe edition",
         "the walking dead the complete first season",
@@ -1195,7 +1206,7 @@
         "tin kuna",
         "tinkertown",
         "to a t",
-        "toki",
+        "togges",
         "tokyo xanadu ex",
         "tony hawks pro skater 1 2",
         "tony hawks pro skater 1 4 standard edition bundle",
@@ -1246,6 +1257,7 @@
         "white day a labyrinth named school",
         "wild hearts s",
         "winters wish spirits of edo",
+        "witchy life story",
         "wo long fallen dynasty complete edition",
         "wolfenstein ii the new colossus",
         "wonder boy the dragons trap",
@@ -1258,6 +1270,8 @@
         "yu gi oh early days collection",
         "yu gi oh legacy of the duelist link evolution",
         "yu gi oh rush duel dawn of the battle royale",
+        "yumeutsutsu re after",
+        "yumeutsutsu re master",
         "zero to dance hero"
       ],
       "orden": 1,
@@ -1441,7 +1455,7 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 9 desde US$4.67\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $24.000 · 🎮 9 desde US$4.67\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
         "sonic forces",
@@ -1453,7 +1467,8 @@
         "sonic pico park",
         "sonic racing crossworlds",
         "sonic racing crossworlds nintendo switch 2 edition",
-        "sonic superstars"
+        "sonic superstars",
+        "team sonic racing"
       ],
       "orden": 1,
       "slug": "sonic"
@@ -1497,7 +1512,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 5 desde $12.000 · 🎮 14 desde US$4.04\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $12.000 · 🎮 14 desde US$4.04\n   🟢 LEGO Star Wars: The Skywalker Saga −90%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1506,6 +1521,7 @@
         "star wars dark forces remaster",
         "star wars episode i jedi power battles",
         "star wars episode i racer",
+        "star wars jedi knight collection europeo",
         "star wars jedi knight jedi academy",
         "star wars knights of the old republic",
         "star wars knights of the old republic ii the sith lords",
@@ -1680,7 +1696,7 @@
     },
     {
       "juego": "Xenoblade X",
-      "linea": "⚪ <b>Xenoblade X</b> — 📦 1 desde $62.990",
+      "linea": "⚪ <b>Xenoblade X</b> — 📦 2 desde $62.990",
       "nombres": [
         "xenoblade chronicles x definitive edition"
       ],
@@ -1731,5 +1747,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1063
+  "total": 1088
 }
