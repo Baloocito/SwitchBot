@@ -6461,6 +6461,22 @@
     },
     {
       "boton": {
+        "callback_data": "a:fa2e35c314",
+        "text": "⚙️ No Man's Sky · US$21.10"
+      },
+      "con_fisico": true,
+      "id": "fa2e35c314",
+      "juego": "🔍 Otros juegos",
+      "nivel": "compra",
+      "nombre": "No Man's Sky",
+      "orden": 1,
+      "pct": 60.0,
+      "precio_usd": 21.1,
+      "texto": "🟢 <b>COMPRA YA</b> · −60%\n<b>No Man's Sky</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$21.10</b> ≈ $21.675 en 🇧🇷 Brasil\n   Precio en la tienda: R$119,96 BRL\n💡 Es el precio más bajo que he visto\n🏷️ Normal US$52.75 → ahorras US$31.65 · ⏳ termina el 4 ene (en 4 días)\n🌎 <b>Por país</b>\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/no-mans-sky-switch/\">US$21.10</a> ← el más barato\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/no-mans-sky-switch/\">US$21.22</a>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/no-mans-sky-switch/\">US$22.19</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/no-mans-sky-switch/\">US$23.99</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/no-mans-sky-switch/\">US$27.39</a>\n   El más caro: 🇨🇴 US$30.43\n📦 Físico: $39.990 en MegaGames → el digital te ahorra $18.315\n📈 Mínimo US$21.10 (30 dic en 🇧🇷 Brasil)\n   ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁  últimos 27 días\n🛒 <a href=\"https://www.nintendo.com/pt-br/store/products/no-mans-sky-switch/\">Ver en la eShop de Brasil</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:68aed1e32e",
         "text": "⚙️ PowerWash Simulator · US$8.76"
       },
@@ -15452,6 +15468,22 @@
     },
     {
       "boton": {
+        "callback_data": "a:5457e4d93d",
+        "text": "⚙️ DYNASTY WARRIORS: ORIGINS S2 · US$41.60"
+      },
+      "con_fisico": false,
+      "id": "5457e4d93d",
+      "juego": "🔍 Otros juegos",
+      "nivel": "bueno",
+      "nombre": "DYNASTY WARRIORS: ORIGINS",
+      "orden": 2,
+      "pct": 25.0,
+      "precio_usd": 41.6,
+      "texto": "🟡 <b>BUEN PRECIO</b> · −25%\n<b>DYNASTY WARRIORS: ORIGINS</b>\n🕹️ Switch 2 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$41.60</b> ≈ $42.733 en 🇨🇦 Canadá\n   Precio en la tienda: CA$59,99 CAD\n💡 Oferta de −25% en la eShop\n🏷️ Normal US$55.48 → ahorras US$13.88 · ⏳ termina el 5 ene (en 5 días)\n🌎 <b>Por país</b>\n   🇨🇦 <a href=\"https://www.nintendo.com/en-ca/store/products/dynasty-warriors-origins-switch-2/\">US$41.60</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/dynasty-warriors-origins-switch-2/\">US$44.84</a>\n   🇺🇸 <a href=\"https://www.nintendo.com/us/store/products/dynasty-warriors-origins-switch-2/\">US$44.99</a>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/dynasty-warriors-origins-switch-2/\">US$51.10</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/dynasty-warriors-origins-switch-2/\">US$52.50</a>\n   El más caro: 🇨🇴 US$64.06\n📈 Mínimo US$41.55 (18 dic en 🇨🇦 Canadá)\n   ███▆▆▆▆▅▄▄▄▄▄▄▃▃▁▁▁▁▂▂▂▂▂▂▂▂▁▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/en-ca/store/products/dynasty-warriors-origins-switch-2/\">Ver en la eShop de Canadá</a>",
+      "tipo": "digital"
+    },
+    {
+      "boton": {
         "callback_data": "a:5257865872",
         "text": "⚙️ Yakuza Kiwami 2 S2 · $39.000"
       },
@@ -15602,5 +15634,5 @@
       "tipo": "fisico"
     }
   ],
-  "revision": "2026-12-31T09:19:17Z"
+  "revision": "2026-12-31T10:21:05Z"
 }

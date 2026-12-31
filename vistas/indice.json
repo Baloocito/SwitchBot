@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 67,
+    "Lider": 68,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 990,
+  "fisicos": 992,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2026-12-31T09:19:17Z",
+  "revision": "2026-12-31T10:21:05Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -769,7 +769,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 522 desde US$1.93\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 524 desde US$1.93\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a jugglers tale",
@@ -888,6 +888,7 @@
         "dungeon encounters",
         "dynasty warriors 8 xtreme legends definitive edition",
         "dynasty warriors 9 empires",
+        "dynasty warriors origins",
         "enter the gungeon",
         "etrange overlord",
         "etrian odyssey hd",
@@ -1029,6 +1030,7 @@
         "ninja five o",
         "ninja gaiden master collection",
         "ninja gaiden master collection deluxe edition",
+        "no mans sky",
         "no mans sky nintendo switch 2 edition",
         "no place like home",
         "no son of mine",
@@ -1760,5 +1762,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1097
+  "total": 1099
 }
