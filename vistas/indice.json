@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 80,
+    "Lider": 81,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 939,
+  "fisicos": 940,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2027-01-01T05:20:11Z",
+  "revision": "2027-01-01T06:20:22Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -518,7 +518,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 3 desde $8.000 · 🎮 9 desde US$1.94\n   🟢 LEGO NINJAGO Movie Video Game −95%",
+      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $8.000 · 🎮 9 desde US$1.94\n   🟢 LEGO NINJAGO Movie Video Game −95%",
       "nombres": [
         "lego bricktales",
         "lego dc super villains",
@@ -778,7 +778,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 4 desde $24.000 · 🎮 479 desde US$1.92\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 479 desde US$1.92\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a jugglers tale",
@@ -943,6 +943,7 @@
         "inside",
         "into the breach",
         "is it wrong to try to pick up girls in a dungeon familia myth infinite combate",
+        "it takes two",
         "jack jeanne",
         "jojos bizarre adventure all star battle r",
         "jujutsu kaisen cursed clash",
@@ -1287,8 +1288,9 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 4 desde $69.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $59.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
+        "pokemon legends z a",
         "pokemon legends za 2",
         "pokemon scarlet",
         "pokemon violet"
@@ -1472,11 +1474,11 @@
     },
     {
       "juego": "Split Fiction / It Takes Two",
-      "linea": "🟢 <b>Split Fiction / It Takes Two</b> — 📦 2 desde $39.000\n   🟢 It Takes Two −22%",
+      "linea": "⚪ <b>Split Fiction / It Takes Two</b> — 📦 1 desde $44.990",
       "nombres": [
         "it takes two"
       ],
-      "orden": 1,
+      "orden": 4,
       "slug": "split-fiction-it-takes-two"
     },
     {
@@ -1725,5 +1727,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1050
+  "total": 1052
 }
