@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 94,
+    "Lider": 95,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 920,
+  "fisicos": 919,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2027-01-01T22:18:49Z",
+  "revision": "2027-01-01T23:19:43Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -311,7 +311,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 12 desde US$2.61\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 11 desde $34.990 · 🎮 12 desde US$2.61\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest",
         "dragon quest builders",
@@ -778,7 +778,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 463 desde US$1.92\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 462 desde US$1.92\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a jugglers tale",
@@ -1037,7 +1037,6 @@
         "piofiore episodio 1926",
         "piofiore fated memories",
         "pizza tower",
-        "plateup",
         "portal companion collection",
         "possessor s",
         "powerwash simulator",
@@ -1262,8 +1261,9 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $52.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
+        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1711,5 +1711,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1033
+  "total": 1032
 }

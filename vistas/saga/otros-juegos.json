@@ -1874,19 +1874,6 @@
     },
     {
       "boton": {
-        "callback_data": "a:40e299d865",
-        "text": "⚙️ PlateUp! · US$2.56"
-      },
-      "con_fisico": true,
-      "id": "40e299d865",
-      "nivel": "compra",
-      "nombre": "PlateUp!",
-      "pct": 75.0,
-      "texto": "🟢 <b>COMPRA YA</b> · −75%\n<b>PlateUp!</b>\n🕹️ Switch 1 · 🎮 Digital (eShop) · 🔍 Otros juegos\n💰 <b>US$2.56</b> ≈ $2.621 en 🇨🇱 Chile\n   Precio en la tienda: $2.625 CLP\n💡 Oferta de −75% en la eShop\n🏷️ Normal US$10.26 → ahorras US$7.70 · ⏳ termina el 1 ene (¡hoy!)\n🌎 <b>Por país</b>\n   🇨🇱 <a href=\"https://www.nintendo.com/es-cl/store/products/plateup-switch/\">US$2.56</a> ← el más barato\n   🇧🇷 <a href=\"https://www.nintendo.com/pt-br/store/products/plateup-switch/\">US$2.62</a>\n   🇲🇽 <a href=\"https://www.nintendo.com/es-mx/store/products/plateup-switch/\">US$2.85</a>\n   🇵🇪 <a href=\"https://www.nintendo.com/es-pe/store/products/plateup-switch/\">US$3.07</a>\n   🇨🇴 <a href=\"https://www.nintendo.com/es-co/store/products/plateup-switch/\">US$3.43</a>\n   El más caro: 🇺🇸 US$4.99\n📦 Físico: $70.990 en Lider → el digital te ahorra $68.369\n📈 Mínimo US$2.53 (12 dic en 🇨🇱 Chile)\n   ▂▂▂▂▂▂▂█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁  últimos 30 días\n🛒 <a href=\"https://www.nintendo.com/es-cl/store/products/plateup-switch/\">Ver en la eShop de Chile</a>",
-      "tipo": "digital"
-    },
-    {
-      "boton": {
         "callback_data": "a:ffc578c261",
         "text": "⚙️ SPY×ANYA: Operation Memories · US$9.65"
       },
@@ -6081,5 +6068,5 @@
     }
   ],
   "juego": "🔍 Otros juegos",
-  "revision": "2027-01-01T22:18:49Z"
+  "revision": "2027-01-01T23:19:43Z"
 }
