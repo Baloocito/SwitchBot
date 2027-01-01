@@ -155,25 +155,18 @@
     },
     "2026-12-31": {
       "bombazos": 2,
-      "posts": 7,
+      "posts": 8,
       "slots": [
         "top",
         "proximos",
         "pack",
         "tarde",
-        "fisicos"
+        "fisicos",
+        "ultima"
       ]
     }
   },
   "posts": [
-    {
-      "fecha": "2026-12-03T08:35-03:00",
-      "ids": [
-        "5811645384"
-      ],
-      "message_id": 311,
-      "slot": "bombazo"
-    },
     {
       "fecha": "2026-12-03T09:05-03:00",
       "ids": [
@@ -1885,6 +1878,18 @@
       ],
       "message_id": 515,
       "slot": "fisicos"
+    },
+    {
+      "fecha": "2026-12-31T21:05-03:00",
+      "ids": [
+        "d4e2871c4c",
+        "b2f054b18b",
+        "cedf04d79d",
+        "0ef0c57b49",
+        "02a1dcb016"
+      ],
+      "message_id": 516,
+      "slot": "ultima"
     }
   ],
   "publicados": {
@@ -3136,9 +3141,19 @@
     "d4354ed88e|4000": "2026-12-29"
   },
   "ultima_llamada": {
+    "02a1dcb016": {
+      "fecha": "2026-12-31",
+      "precio": 36240,
+      "slot": "ultima"
+    },
     "0a68d1ad46": {
       "fecha": "2026-12-12",
       "precio": 1990,
+      "slot": "ultima"
+    },
+    "0ef0c57b49": {
+      "fecha": "2026-12-31",
+      "precio": 38530,
       "slot": "ultima"
     },
     "12796e9962": {
@@ -3426,6 +3441,11 @@
       "precio": 11900,
       "slot": "ultima"
     },
+    "b2f054b18b": {
+      "fecha": "2026-12-31",
+      "precio": 3940,
+      "slot": "ultima"
+    },
     "b328e0b004": {
       "fecha": "2026-12-30",
       "precio": 3310,
@@ -3476,6 +3496,16 @@
       "precio": 7690,
       "slot": "ultima"
     },
+    "cedf04d79d": {
+      "fecha": "2026-12-31",
+      "precio": 8550,
+      "slot": "ultima"
+    },
+    "d4e2871c4c": {
+      "fecha": "2026-12-31",
+      "precio": 38930,
+      "slot": "ultima"
+    },
     "d68f4ecbd8": {
       "fecha": "2026-12-30",
       "precio": 9520,
@@ -3507,5 +3537,5 @@
       "slot": "ultima"
     }
   },
-  "ultimo_post": "2026-12-31T18:35:33.097803-03:00"
+  "ultimo_post": "2026-12-31T21:05:33.244407-03:00"
 }
