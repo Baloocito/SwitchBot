@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 83,
+    "Lider": 84,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 930,
+  "fisicos": 931,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2027-01-01T08:19:56Z",
+  "revision": "2027-01-01T09:19:02Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -311,7 +311,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 11 desde $34.990 · 🎮 12 desde US$2.61\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 12 desde US$2.61\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest",
         "dragon quest builders",
@@ -576,7 +576,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 14 desde $39.990 · 🎮 1 desde US$7.56\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 15 desde $39.990 · 🎮 1 desde US$7.56\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -589,6 +589,7 @@
         "mario vs donkey kong",
         "new super mario bros u deluxe",
         "paper mario the thousand year door",
+        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario party jamboree",
         "super mario party jamboree jamboree tv"
@@ -1429,9 +1430,10 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 8 desde US$6.65\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000 · 🎮 8 desde US$6.65\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
+        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1719,5 +1721,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1040
+  "total": 1043
 }
