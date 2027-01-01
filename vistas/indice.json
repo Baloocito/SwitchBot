@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 84,
+    "Lider": 85,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 931,
+  "fisicos": 933,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2027-01-01T09:19:02Z",
+  "revision": "2027-01-01T10:19:37Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -225,7 +225,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.62\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $29.000 · 🎮 2 desde US$9.62\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -311,7 +311,7 @@
     },
     {
       "juego": "Dragon Quest",
-      "linea": "🟢 <b>Dragon Quest</b> — 📦 12 desde $34.990 · 🎮 12 desde US$2.61\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
+      "linea": "🟢 <b>Dragon Quest</b> — 📦 11 desde $34.990 · 🎮 12 desde US$2.61\n   🟢 DRAGON QUEST MONSTERS: The Dark Prince −85%",
       "nombres": [
         "dragon quest",
         "dragon quest builders",
@@ -408,6 +408,15 @@
       "slug": "fire-emblem"
     },
     {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
+    },
+    {
       "juego": "Hades",
       "linea": "🟢 <b>Hades</b> — 📦 1 desde $44.990 · 🎮 3 desde US$3.87\n   🟢 Hades −75%",
       "nombres": [
@@ -471,12 +480,13 @@
     },
     {
       "juego": "Just Dance",
-      "linea": "🟢 <b>Just Dance</b> — 📦 5 desde $12.000\n   🟢 Just Dance 2024 Edition −20%",
+      "linea": "🟢 <b>Just Dance</b> — 📦 6 desde $12.000\n   🟢 Just Dance 2024 Edition −20%",
       "nombres": [
         "just dance 2017",
         "just dance 2021",
         "just dance 2024 edition",
         "just dance 2025",
+        "just dance decades of hits edicion limitada",
         "just dance decades of hits limited edition"
       ],
       "orden": 1,
@@ -576,7 +586,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 15 desde $39.990 · 🎮 1 desde US$7.56\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 14 desde $39.990 · 🎮 1 desde US$7.56\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -589,7 +599,6 @@
         "mario vs donkey kong",
         "new super mario bros u deluxe",
         "paper mario the thousand year door",
-        "super mario 3d world bowsers fury",
         "super mario bros wonder",
         "super mario party jamboree",
         "super mario party jamboree jamboree tv"
@@ -944,6 +953,7 @@
         "jujutsu kaisen cursed clash",
         "katana zero",
         "kathy rain directors cut",
+        "kena bridge of spirits",
         "kentucky route zero tv edition",
         "kingdom hearts collection i iii",
         "kingdom two crowns",
@@ -1011,7 +1021,6 @@
         "ninja five o",
         "ninja gaiden master collection",
         "ninja gaiden master collection deluxe edition",
-        "no mans sky",
         "no mans sky nintendo switch 2 edition",
         "no place like home",
         "no son of mine",
@@ -1272,7 +1281,7 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $69.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
         "pikmin 4",
         "pikmin 4 dandori academy"
@@ -1282,8 +1291,9 @@
     },
     {
       "juego": "Pokémon",
-      "linea": "🟢 <b>Pokémon</b> — 📦 4 desde $69.990\n   🟢 Pokemon Legends ZA | 2",
+      "linea": "🟢 <b>Pokémon</b> — 📦 5 desde $59.990\n   🟢 Pokemon Legends ZA | 2",
       "nombres": [
+        "pokemon legends z a",
         "pokemon legends za 2",
         "pokemon scarlet",
         "pokemon violet"
@@ -1396,7 +1406,7 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 2 desde US$6.73\n   🟢 Shantae: Half-Genie Hero −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$6.73\n   🟢 Shantae: Half-Genie Hero −50%",
       "nombres": [
         "shantae half genie hero",
         "shantae half genie hero ultimate edition"
@@ -1430,10 +1440,9 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000 · 🎮 8 desde US$6.65\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 8 desde US$6.65\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
-        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1721,5 +1730,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1043
+  "total": 1046
 }
