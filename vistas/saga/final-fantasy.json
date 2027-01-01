@@ -369,6 +369,18 @@
     },
     {
       "boton": {
+        "callback_data": "a:1b1c236dc3",
+        "text": "⚙️ FINAL FANTASY X/X-2 HD Remast… · $38.990"
+      },
+      "id": "1b1c236dc3",
+      "nivel": "normal",
+      "nombre": "FINAL FANTASY X/X-2 HD Remaster",
+      "pct": -2.6,
+      "texto": "⚪ <b>PRECIO NORMAL</b>\n<b>FINAL FANTASY X/X-2 HD Remaster</b>\n🕹️ Switch 1 · 📦 Físico\n💰 <b>$38.990</b> en MegaGames\n💡 Está a su precio de siempre\n🏬 Solo lo encontré en esta tienda\n📈 Mínimo $34.990 (19 oct, MegaGames) · típico $37.990 · máximo $40.990\n   ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▆███████████▃▃▃  últimos 30 días\n🎮 Digital: US$20.77 ≈ $21.262 en 🇨🇦 Canadá (−50%)\n   ➜ El digital es $17.728 más barato, pero no se puede revender\n📅 Antes de Ofertas de fin de año eShop estaba a $37.990: ¡hoy está MÁS CARO!\n🔎 Confianza media: 1 tienda y 80 días de historial\n🛒 <a href=\"https://megagames.cl/producto/switch/juegos-nsw/final-fantasy-x-x-2-hd-remaster-nsw/\">Ir a comprar en MegaGames</a>",
+      "tipo": "fisico"
+    },
+    {
+      "boton": {
         "callback_data": "a:a33043e2bd",
         "text": "⚙️ FINAL FANTASY XII THE ZODIAC … · $39.990"
       },
@@ -405,5 +417,5 @@
     }
   ],
   "juego": "Final Fantasy",
-  "revision": "2027-01-01T14:29:52Z"
+  "revision": "2027-01-01T16:20:19Z"
 }
