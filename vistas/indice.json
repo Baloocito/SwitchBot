@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 82,
+    "Lider": 83,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 941,
+  "fisicos": 930,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2027-01-01T07:19:42Z",
+  "revision": "2027-01-01T08:19:56Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -203,12 +203,11 @@
     },
     {
       "juego": "Cyberpunk 2077",
-      "linea": "🟢 <b>Cyberpunk 2077</b> — 📦 2 desde $39.990 · 🎮 4 desde US$3.23\n   🟢 Sense - A Cyberpunk Ghost Story −75%",
+      "linea": "🟢 <b>Cyberpunk 2077</b> — 📦 2 desde $39.990 · 🎮 3 desde US$4.23\n   🟢 Cyberpunk Speed Assassin −60%",
       "nombres": [
         "cyberpunk 2077 ultimate edition",
         "cyberpunk speed assassin",
         "keylocker turn based cyberpunk action",
-        "sense a cyberpunk ghost story",
         "va 11 hall a cyberpunk bartender action"
       ],
       "orden": 1,
@@ -577,7 +576,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 15 desde $39.990 · 🎮 1 desde US$7.56\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 14 desde $39.990 · 🎮 1 desde US$7.56\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -592,8 +591,7 @@
         "paper mario the thousand year door",
         "super mario bros wonder",
         "super mario party jamboree",
-        "super mario party jamboree jamboree tv",
-        "super mario rpg"
+        "super mario party jamboree jamboree tv"
       ],
       "orden": 1,
       "slug": "mario"
@@ -704,7 +702,7 @@
     },
     {
       "juego": "Mortal Kombat",
-      "linea": "🟢 <b>Mortal Kombat</b> — 📦 4 desde $19.000 · 🎮 3 desde US$6.99\n   🟢 Mortal Kombat 11 −80%",
+      "linea": "🟢 <b>Mortal Kombat</b> — 📦 4 desde $19.000 · 🎮 1 desde US$6.99\n   🟢 Mortal Kombat 11 −80%",
       "nombres": [
         "mortal kombat 1",
         "mortal kombat 11",
@@ -778,7 +776,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 479 desde US$1.92\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 474 desde US$1.92\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a jugglers tale",
@@ -809,10 +807,6 @@
         "barn finders",
         "baten kaitos i ii hd remaster",
         "between horizons",
-        "bioshock 2 legacy edition",
-        "bioshock infinite legacy edition",
-        "bioshock legacy collection",
-        "bioshock legacy edition",
         "blasphemous",
         "blazing strike",
         "bleak sword dx",
@@ -1239,7 +1233,6 @@
         "wolfenstein ii the new colossus",
         "wolfstride",
         "wonder boy the dragons trap",
-        "woodle tree 2 deluxe",
         "worms armageddon anniversary edition",
         "xcom 2 collection",
         "yohane the parhelion blaze in the deepblue",
@@ -1402,7 +1395,7 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$6.73\n   🟢 Shantae: Half-Genie Hero −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 2 desde US$6.73\n   🟢 Shantae: Half-Genie Hero −50%",
       "nombres": [
         "shantae half genie hero",
         "shantae half genie hero ultimate edition"
@@ -1436,10 +1429,9 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000 · 🎮 8 desde US$6.65\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 8 desde US$6.65\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
-        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1483,7 +1475,7 @@
     },
     {
       "juego": "Star Fox",
-      "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $57.990",
+      "linea": "⚪ <b>Star Fox</b> — 📦 1 desde $59.000",
       "nombres": [
         "star fox"
       ],
@@ -1492,7 +1484,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $12.000 · 🎮 13 desde US$5.47\n   🟢 LEGO Star Wars: The Skywalker Saga −70%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $12.000 · 🎮 12 desde US$5.47\n   🟢 LEGO Star Wars: The Skywalker Saga −70%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1727,5 +1719,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1052
+  "total": 1040
 }
