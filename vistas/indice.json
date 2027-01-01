@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 89,
+    "Lider": 90,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 934,
+  "fisicos": 919,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2027-01-01T16:20:19Z",
+  "revision": "2027-01-01T17:18:57Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -777,7 +777,7 @@
     },
     {
       "juego": "🔍 Otros juegos",
-      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 476 desde US$1.92\n   🟢 The Talos Principle: Deluxe Edition −91%",
+      "linea": "🟢 <b>🔍 Otros juegos</b> — 📦 5 desde $24.000 · 🎮 461 desde US$1.92\n   🟢 The Talos Principle: Deluxe Edition −91%",
       "nombres": [
         "7scarlet",
         "a jugglers tale",
@@ -800,9 +800,7 @@
         "assassins creed anniversary edition mega bundle",
         "assassins creed shadows",
         "atelier ryza secret trilogy deluxe pack",
-        "atomicrops",
         "b project ryusei fantasia",
-        "bad north",
         "balan wonderworld",
         "balatro",
         "barn finders",
@@ -824,7 +822,6 @@
         "capcom fighting collection 1 2 bundle",
         "capcom fighting collection 2",
         "carrion",
-        "cassette beasts",
         "castle of heart retold",
         "castlevania collections bundle",
         "cat quest ii",
@@ -850,7 +847,6 @@
         "cuddly forest friends",
         "cursed to golf",
         "dairoku agents of sakuratani",
-        "dandara trials of fear edition",
         "darkest dungeon",
         "darkest dungeon ii",
         "darwins paradox",
@@ -910,7 +906,6 @@
         "god eater 3",
         "golf story",
         "gone home",
-        "gonner2",
         "gorogoa",
         "gradius origins",
         "greyhill incident re probed edition",
@@ -944,7 +939,6 @@
         "jojos bizarre adventure all star battle r",
         "jujutsu kaisen cursed clash",
         "katana zero",
-        "kathy rain directors cut",
         "kena bridge of spirits",
         "kentucky route zero tv edition",
         "kingdom hearts collection i iii",
@@ -990,9 +984,7 @@
         "moonglow bay",
         "moonlighter",
         "mortal shell complete edition",
-        "mosaic",
         "moving out 2",
-        "mr suns hatbox",
         "mundaun",
         "mutazione",
         "my friend pedro",
@@ -1007,7 +999,6 @@
         "ni no kuni wrath of the white witch",
         "nice disc the last hot blood",
         "nickelodeon all star brawl 2",
-        "night call",
         "night in the woods",
         "nine sols",
         "ninja five o",
@@ -1117,7 +1108,6 @@
         "square brain puzzle",
         "star ocean first departure r",
         "star ocean the second story r",
-        "star renegades",
         "star wars outlaws gold edition",
         "stardust galaxy warriors stellar climax",
         "starseeker astroneer expeditions",
@@ -1141,7 +1131,6 @@
         "swordship",
         "tactics ogre reborn",
         "taiko no tatsujin rhythm festival",
-        "tails noir",
         "tales from toyotoki arrival of the witch",
         "team sonic racing",
         "teenage mutant ninja turtles shredders revenge",
@@ -1186,7 +1175,6 @@
         "tormented souls",
         "touken ranbu warriors",
         "towa and the guardians of the sacred tree",
-        "townscaper",
         "tristia chronicles",
         "trivial pursuit live 2",
         "tunic",
@@ -1202,7 +1190,6 @@
         "uno",
         "unpacking",
         "untitled goose game",
-        "uurnog uurnlimited",
         "valkyria chronicles",
         "vampire survivors",
         "vampyr",
@@ -1224,7 +1211,6 @@
         "warhammer age of sigmar storm ground",
         "warriors abyss",
         "wavetale",
-        "west of dead",
         "what remains of edith finch",
         "where the water tastes like wine",
         "whisker waters",
@@ -1234,7 +1220,6 @@
         "winters wish spirits of edo",
         "wo long fallen dynasty complete edition",
         "wolfenstein ii the new colossus",
-        "wolfstride",
         "wonder boy the dragons trap",
         "worms armageddon anniversary edition",
         "xcom 2 collection",
@@ -1722,5 +1707,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1045
+  "total": 1030
 }
