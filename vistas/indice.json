@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 103,
+    "Lider": 104,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 908,
+  "fisicos": 907,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2027-01-02T10:19:55Z",
+  "revision": "2027-01-02T11:20:24Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -1472,7 +1472,7 @@
     },
     {
       "juego": "Star Wars",
-      "linea": "🟢 <b>Star Wars</b> — 📦 7 desde $12.000 · 🎮 12 desde US$5.47\n   🟢 LEGO Star Wars: The Skywalker Saga −70%",
+      "linea": "🟢 <b>Star Wars</b> — 📦 6 desde $12.000 · 🎮 12 desde US$5.47\n   🟢 LEGO Star Wars: The Skywalker Saga −70%",
       "nombres": [
         "lego star wars the skywalker saga",
         "monopoly star wars heroes vs villains",
@@ -1481,7 +1481,6 @@
         "star wars dark forces remaster",
         "star wars episode i jedi power battles",
         "star wars episode i racer",
-        "star wars heritage pack",
         "star wars jedi knight collection europeo",
         "star wars jedi knight jedi academy",
         "star wars knights of the old republic",
@@ -1708,5 +1707,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1019
+  "total": 1018
 }
