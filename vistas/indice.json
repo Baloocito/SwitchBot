@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 95,
+    "Lider": 96,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 919,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2027-01-01T23:19:43Z",
+  "revision": "2027-01-02T00:18:24Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -462,7 +462,7 @@
     },
     {
       "juego": "Indiana Jones",
-      "linea": "🟡 <b>Indiana Jones</b> — 🎮 1 desde US$47.20\n   🟡 Indiana Jones and the Great Circle −20%",
+      "linea": "🟡 <b>Indiana Jones</b> — 🎮 1 desde US$47.21\n   🟡 Indiana Jones and the Great Circle −20%",
       "nombres": [
         "indiana jones and the great circle"
       ],
@@ -495,7 +495,7 @@
     },
     {
       "juego": "Kingdom Hearts",
-      "linea": "🟢 <b>Kingdom Hearts</b> — 📦 2 desde $62.000 · 🎮 4 desde US$20.98\n   🟢 KINGDOM HEARTS Melody of Memory −60%",
+      "linea": "🟢 <b>Kingdom Hearts</b> — 📦 2 desde $62.000 · 🎮 4 desde US$20.97\n   🟢 KINGDOM HEARTS Melody of Memory −60%",
       "nombres": [
         "kingdom hearts collection i iii",
         "kingdom hearts collection i iii europeo",
@@ -1249,7 +1249,7 @@
     },
     {
       "juego": "Persona",
-      "linea": "🟢 <b>Persona</b> — 📦 5 desde $34.990 · 🎮 2 desde US$15.27\n   🟢 Persona 5 Royal −70%",
+      "linea": "🟢 <b>Persona</b> — 📦 5 desde $34.990 · 🎮 2 desde US$15.26\n   🟢 Persona 5 Royal −70%",
       "nombres": [
         "persona 3 reload",
         "persona 5 royal",
@@ -1261,9 +1261,8 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $52.990\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
-        "pikmin 1",
         "pikmin 4",
         "pikmin 4 dandori academy"
       ],
@@ -1364,7 +1363,7 @@
     },
     {
       "juego": "Rune Factory",
-      "linea": "🟢 <b>Rune Factory</b> — 📦 6 desde $16.000 · 🎮 6 desde US$4.39\n   🟢 Rune Factory 3 Special −78%",
+      "linea": "🟢 <b>Rune Factory</b> — 📦 6 desde $16.000 · 🎮 6 desde US$4.40\n   🟢 Rune Factory 3 Special −78%",
       "nombres": [
         "piczle cross rune factory",
         "rune factory 3 special",
@@ -1439,7 +1438,7 @@
     },
     {
       "juego": "Soul Reaver",
-      "linea": "🟢 <b>Soul Reaver</b> — 📦 1 desde $42.990 · 🎮 1 desde US$6.84\n   🟢 Legacy of Kain Soul Reaver 1&amp;2 Remastered −75%",
+      "linea": "🟢 <b>Soul Reaver</b> — 📦 1 desde $42.990 · 🎮 1 desde US$6.85\n   🟢 Legacy of Kain Soul Reaver 1&amp;2 Remastered −75%",
       "nombres": [
         "legacy of kain soul reaver 1 2 remastered"
       ],
@@ -1600,7 +1599,7 @@
     },
     {
       "juego": "Trails / Kiseki",
-      "linea": "🟢 <b>Trails / Kiseki</b> — 📦 8 desde $44.000 · 🎮 4 desde US$24.97\n   🟢 Trails in the Sky 1st Chapter −50%",
+      "linea": "🟢 <b>Trails / Kiseki</b> — 📦 8 desde $44.000 · 🎮 4 desde US$24.96\n   🟢 Trails in the Sky 1st Chapter −50%",
       "nombres": [
         "legend of heroes trails beyond horizon deluxe eu",
         "legend of heroes trails of cold steel iii sniper",
@@ -1711,5 +1710,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1032
+  "total": 1031
 }
