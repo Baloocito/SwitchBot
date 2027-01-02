@@ -6,7 +6,7 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 104,
+    "Lider": 105,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
@@ -14,7 +14,7 @@
   "fisicos": 907,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2027-01-02T11:20:24Z",
+  "revision": "2027-01-02T12:19:41Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -431,7 +431,7 @@
     },
     {
       "juego": "Hogwarts Legacy",
-      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 2 desde $59.000\n   🟢 Hogwarts Legacy −21%",
+      "linea": "🟢 <b>Hogwarts Legacy</b> — 📦 1 desde $60.000\n   🟢 Hogwarts Legacy",
       "nombres": [
         "hogwarts legacy"
       ],
@@ -517,7 +517,7 @@
     },
     {
       "juego": "LEGO",
-      "linea": "🟢 <b>LEGO</b> — 📦 3 desde $8.000 · 🎮 10 desde US$1.94\n   🟢 LEGO NINJAGO Movie Video Game −95%",
+      "linea": "🟢 <b>LEGO</b> — 📦 4 desde $8.000 · 🎮 10 desde US$1.94\n   🟢 LEGO NINJAGO Movie Video Game −95%",
       "nombres": [
         "lego bricktales",
         "lego dc super villains",
@@ -526,6 +526,7 @@
         "lego ninjago movie video game",
         "lego party",
         "lego party nintendo switch 2 edition",
+        "lego the incredibles",
         "lego voyagers",
         "lego worlds",
         "nintendo lego horizon aventuras sniper cl",
@@ -1544,7 +1545,7 @@
     },
     {
       "juego": "Switch Sports",
-      "linea": "🟢 <b>Switch Sports</b> — 📦 9 desde $14.990\n   🟢 EA SPORTS FC26 −65%",
+      "linea": "🟢 <b>Switch Sports</b> — 📦 8 desde $14.990\n   🟢 EA SPORTS FC26 −65%",
       "nombres": [
         "40 sports games in 1 snipercl",
         "ea sports fc26",
@@ -1707,5 +1708,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1018
+  "total": 1017
 }
