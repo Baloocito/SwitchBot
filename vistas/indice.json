@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 100,
+    "Lider": 101,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 933,
+  "fisicos": 934,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2027-01-02T05:21:33Z",
+  "revision": "2027-01-02T07:19:02Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -577,7 +577,7 @@
     },
     {
       "juego": "Mario",
-      "linea": "🟢 <b>Mario</b> — 📦 14 desde $39.990 · 🎮 1 desde US$7.56\n   🟢 Mario + Rabbids Kingdom Battle −75%",
+      "linea": "🟢 <b>Mario</b> — 📦 15 desde $39.990 · 🎮 1 desde US$7.56\n   🟢 Mario + Rabbids Kingdom Battle −75%",
       "nombres": [
         "horipad turbo wireless for n universe mario",
         "mario golf super rush",
@@ -593,14 +593,15 @@
         "super mario bros wonder",
         "super mario galaxy 2",
         "super mario party jamboree",
-        "super mario party jamboree jamboree tv"
+        "super mario party jamboree jamboree tv",
+        "super mario rpg"
       ],
       "orden": 1,
       "slug": "mario"
     },
     {
       "juego": "Mario Kart World",
-      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $814.990",
+      "linea": "⚪ <b>Mario Kart World</b> — 📦 1 desde $82.990",
       "nombres": [
         "mario kart world"
       ],
@@ -1432,9 +1433,10 @@
     },
     {
       "juego": "Sonic",
-      "linea": "🟢 <b>Sonic</b> — 📦 6 desde $28.000 · 🎮 8 desde US$6.65\n   🟢 Sonic Origins −70%",
+      "linea": "🟢 <b>Sonic</b> — 📦 7 desde $28.000 · 🎮 8 desde US$6.65\n   🟢 Sonic Origins −70%",
       "nombres": [
         "sonic classic collection",
+        "sonic colors ultimate",
         "sonic forces",
         "sonic frontiers",
         "sonic frontiers definitive edition",
@@ -1550,7 +1552,7 @@
     },
     {
       "juego": "Super Smash Bros",
-      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $62.990",
+      "linea": "⚪ <b>Super Smash Bros</b> — 📦 1 desde $59.990",
       "nombres": [
         "super smash bros ultimate"
       ],
@@ -1722,5 +1724,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1043
+  "total": 1045
 }
