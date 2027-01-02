@@ -6,15 +6,15 @@
     "nota": "fechas estimadas"
   },
   "fallos": {
-    "Lider": 96,
+    "Lider": 97,
     "PC Factory": 12,
     "SP Digital": 12,
     "Weplay": 11
   },
-  "fisicos": 919,
+  "fisicos": 922,
   "pendientes": 0,
   "proximo": null,
-  "revision": "2027-01-02T00:18:24Z",
+  "revision": "2027-01-02T01:19:47Z",
   "sagas": [
     {
       "juego": "Ace Attorney",
@@ -225,7 +225,7 @@
     },
     {
       "juego": "Dave the Diver",
-      "linea": "🟢 <b>Dave the Diver</b> — 🎮 2 desde US$9.62\n   🟢 DAVE THE DIVER −45%",
+      "linea": "🟢 <b>Dave the Diver</b> — 📦 1 desde $29.000 · 🎮 2 desde US$9.62\n   🟢 DAVE THE DIVER −45%",
       "nombres": [
         "dave the diver",
         "dave the diver nintendo switch 2 edition"
@@ -406,6 +406,15 @@
       ],
       "orden": 1,
       "slug": "fire-emblem"
+    },
+    {
+      "juego": "Game Builder / Labo",
+      "linea": "🟢 <b>Game Builder / Labo</b> — 📦 1 desde $17.990\n   🟢 Game Builder Garage",
+      "nombres": [
+        "game builder garage"
+      ],
+      "orden": 1,
+      "slug": "game-builder-labo"
     },
     {
       "juego": "Hades",
@@ -1261,7 +1270,7 @@
     },
     {
       "juego": "Pikmin",
-      "linea": "🟢 <b>Pikmin</b> — 📦 2 desde $74.990\n   🟢 Pikmin 4 + Dandori Academy",
+      "linea": "🟢 <b>Pikmin</b> — 📦 3 desde $69.990\n   🟢 Pikmin 4 + Dandori Academy",
       "nombres": [
         "pikmin 4",
         "pikmin 4 dandori academy"
@@ -1386,7 +1395,7 @@
     },
     {
       "juego": "Shantae",
-      "linea": "🟢 <b>Shantae</b> — 📦 1 desde $44.990 · 🎮 2 desde US$6.73\n   🟢 Shantae: Half-Genie Hero −50%",
+      "linea": "🟢 <b>Shantae</b> — 📦 2 desde $44.990 · 🎮 2 desde US$6.73\n   🟢 Shantae: Half-Genie Hero −50%",
       "nombres": [
         "shantae half genie hero",
         "shantae half genie hero ultimate edition"
@@ -1710,5 +1719,5 @@
       "slug": "zelda"
     }
   ],
-  "total": 1031
+  "total": 1035
 }
